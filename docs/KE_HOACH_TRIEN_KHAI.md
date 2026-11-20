@@ -20,6 +20,22 @@
 | 04/2027 | Thực nghiệm chính thức, đo Precision/Recall/F1/FPR/thời gian, ablation | Phân tích trường hợp đúng/nhầm/bỏ sót | Bảng số liệu và biểu đồ có nguồn |
 | 05/2027 | Hoàn thiện web, tài liệu, báo cáo, slide | Tự demo, giải thích các quyết định nghiên cứu | Hồ sơ và mã chạy lại được |
 
+## Chỉ mục kế hoạch chi tiết 7 mục tiêu — đã phân rã đủ
+
+Tất cả 7 mục tiêu có tài liệu riêng về **kết quả dùng được, công việc con theo ID, tiêu chí `done`, kiểm thử và cổng nghiệm thu**. Đây là tài liệu triển khai kế hoạch, **không phải bằng chứng các mục tiêu đã hoàn thành**:
+
+| Mốc | Tài liệu kế hoạch chi tiết | Sản phẩm phải bàn giao |
+|---|---|---|
+| M0 | [MUC_TIEU_M0_CHI_TIET.md](MUC_TIEU_M0_CHI_TIET.md) | Parser AST, đặc tả sơ bộ, tổng quan tài liệu và phản hồi GVHD |
+| M1 | [MUC_TIEU_M1_CHI_TIET.md](MUC_TIEU_M1_CHI_TIET.md) | Baseline AST/APTED so hai hàm chạy được |
+| M2 | [MUC_TIEU_M2_CHI_TIET.md](MUC_TIEU_M2_CHI_TIET.md) | R1–R3, bộ chuẩn hóa có điều kiện và kiểm thử |
+| M3 | [MUC_TIEU_M3_CHI_TIET.md](MUC_TIEU_M3_CHI_TIET.md) | Dữ liệu gán nhãn/chia tập và Streamlit |
+| M4 | [MUC_TIEU_M4_CHI_TIET.md](MUC_TIEU_M4_CHI_TIET.md) | 8 cấu hình AST + JPlag, metrics, ngưỡng validation |
+| M5 | [MUC_TIEU_M5_CHI_TIET.md](MUC_TIEU_M5_CHI_TIET.md) | Test chính thức, ablation, FP/FN, thời gian, biểu đồ |
+| M6 | [MUC_TIEU_M6_CHI_TIET.md](MUC_TIEU_M6_CHI_TIET.md) | Sản phẩm hoàn thiện, tái lập, báo cáo, slide và nghiệm thu |
+
+**Sau khi phân rã xong M0–M6, không lập M7 hoặc tiếp tục tăng task nếu không có khoảng trống thực tế.** Trước khi triển khai phải chạy `python scripts/progress.py check`, `status`, `next`, `gate` và kiểm tra Git. Tại lượt rà soát ngày 20/11/2026, hai ID có thể bắt đầu là **M0-05** (đặc tả sơ bộ R1–R3) và **M1-01** (thiết kế biểu diễn AST); sau M0-05 có thể làm M0-08/M3-01. **M0-06** đang bị chặn bởi phản hồi GVHD; không bắt đầu lập trình chính thức M2 khi chưa chốt điều kiện và hoàn thành M1-05. Trạng thái thực tế về sau luôn lấy từ tracker, không dựa trên đoạn ghi chú ngày này.
+
 ## Chu trình làm việc cho mỗi chức năng
 
 1. Nêu mục tiêu và ví dụ đầu vào/đầu ra.
