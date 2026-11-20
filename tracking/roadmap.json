@@ -7,8 +7,8 @@
   "milestones": [
     {
       "id": "M0", "month": "11/2026", "title": "Khởi tạo & đặc tả bài toán",
-      "exit": "Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ đầu tiên.",
-      "gate": ["Demo AST và kiểm thử parser đạt", "Đặc tả R1–R3 nêu tiền điều kiện/phản ví dụ; chưa coi là đặc tả cuối", "Lưu bản gốc trên Git cục bộ; có thể quay lại phiên bản", "Phản hồi GVHD chưa có thì giữ M0-06 bị chặn, không tự duyệt"],
+      "exit": "Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ, tổng quan tài liệu/nguồn tham khảo; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ.",
+      "gate": ["Demo AST và kiểm thử parser đạt", "Đặc tả R1–R3 nêu tiền điều kiện/phản ví dụ; chưa coi là đặc tả cuối", "Tổng quan tài liệu hỗ trợ khoảng trống nghiên cứu và RQ1–RQ3, không bịa kết quả", "Lưu bản gốc trên Git cục bộ; có thể quay lại phiên bản", "Phản hồi GVHD chưa có thì giữ M0-06 bị chặn, không tự duyệt"],
       "tasks": [
         {"id":"M0-01","title":"Kiểm kê môi trường Python, Git, VS Code","lead":"Cả nhóm + AI","depends":[],"output":"Ghi nhận phiên bản công cụ trên máy","accept":"Đã chạy lệnh kiểm tra Python/Git/VS Code; không cài đặt thêm nếu chưa cần","artifacts":["README.md"]},
         {"id":"M0-02","title":"Khởi tạo thư mục dự án, Git và README","lead":"Huân + AI","depends":["M0-01"],"output":"Thư mục dự án và repository Git cục bộ","accept":"Có Git, README, .gitignore và cấu trúc thử nghiệm; chưa đẩy mạng","artifacts":["README.md",".gitignore",".git"]},
@@ -16,7 +16,8 @@
         {"id":"M0-04","title":"Kiểm thử tự động parser cơ bản","lead":"Thông + AI","depends":["M0-03"],"output":"Bộ kiểm thử parser","accept":"Tối thiểu 5 test chạy thành công với unittest; bao gồm trường hợp cú pháp sai và không thực thi mã","artifacts":["tests/test_parser.py"]},
         {"id":"M0-05","title":"Viết câu hỏi nghiên cứu và đặc tả R1–R3 sơ bộ","lead":"Cả nhóm + AI","depends":["M0-04"],"output":"Đặc tả đầu vào, tiền điều kiện, ngoại lệ và dữ liệu minh họa","accept":"Có ví dụ hợp lệ và phản ví dụ cho từng R1/R2/R3; không khẳng định tương đương Python tổng quát","artifacts":["docs/DAC_TA_R1_R2_R3.md"]},
         {"id":"M0-06","title":"Ghi nhận phản hồi duyệt đề cương từ giảng viên","lead":"Cả nhóm","depends":[],"output":"Nhật ký quyết định duyệt/sửa đề cương","accept":"Có ngày phản hồi, nội dung và quyết định giữ/sửa phạm vi; không đánh dấu khi đang chờ duyệt","artifacts":["docs/PHAN_HOI_GVHD.md"]},
-        {"id":"M0-07","title":"Chốt checkpoint Git đầu tiên và cách khôi phục dự án","lead":"Huân + AI","depends":["M0-04"],"output":"Commit Git cục bộ và hướng dẫn ghi phiên bản/khôi phục","accept":"Git có HEAD commit, kiểm thử đạt, ghi hash commit và lệnh khôi phục an toàn vào tài liệu; không push GitHub khi chưa được phép","artifacts":["docs/PHIEN_BAN_NEN.md",".git"]}
+        {"id":"M0-07","title":"Chốt checkpoint Git đầu tiên và cách khôi phục dự án","lead":"Huân + AI","depends":["M0-04"],"output":"Commit Git cục bộ và hướng dẫn ghi phiên bản/khôi phục","accept":"Git có HEAD commit, kiểm thử đạt, ghi hash commit và lệnh khôi phục an toàn vào tài liệu; không push GitHub khi chưa được phép","artifacts":["docs/PHIEN_BAN_NEN.md",".git"]},
+        {"id":"M0-08","title":"Khảo sát công trình liên quan và lập bảng khoảng trống nghiên cứu","lead":"Cả nhóm + AI","depends":["M0-05"],"output":"Tổng quan tài liệu khoa học liên kết với RQ1–RQ3 và đóng góp dự kiến","accept":"Tóm tắt và kiểm tra tối thiểu 5 tài liệu nền tảng từ nguồn gốc (code clone, DECKARD, Tree Edit Distance/APTED, JPlag); phân biệt phương pháp sẵn có với đóng góp chuẩn hóa R1–R3; không tuyên bố chưa ai làm khi chưa có bằng chứng","artifacts":["docs/TONG_QUAN_TAI_LIEU.md"]}
       ]
     },
     {
@@ -90,7 +91,7 @@
         {"id":"M6-02","title":"Đóng gói lệnh tái lập và tài liệu kỹ thuật","lead":"Thông + AI","depends":["M5-05"],"output":"README, cấu hình dependency, bước chạy thực nghiệm","accept":"Ghi phiên bản và lệnh cài môi trường riêng, tái tạo số liệu bằng dữ liệu có quyền sử dụng; thử quy trình trên môi trường sạch và lập bản sao lưu Git/dữ liệu","artifacts":["docs/TAI_LAP.md"]},
         {"id":"M6-03","title":"Viết báo cáo tổng kết 4 chương + kết luận","lead":"Cả nhóm + AI","depends":["M5-05"],"output":"Bản báo cáo đầy đủ nội dung đề cương","accept":"Có tài liệu tham khảo, phương pháp, số liệu, đánh giá hạn chế; không bịa hiệu quả","artifacts":["reports/BAO_CAO_TONG_KET.md"]},
         {"id":"M6-04","title":"Chuẩn bị slide, kịch bản demo và hỏi đáp","lead":"Cả nhóm + AI","depends":["M6-01","M6-03"],"output":"Slide và kịch bản trình diễn","accept":"Mỗi thành viên tự giải thích AST, R1–R3, APTED và kết quả","artifacts":["reports/DE_CUONG_SLIDE.md"]},
-        {"id":"M6-05","title":"Rà soát toàn bộ và chốt bàn giao","lead":"Cả nhóm","depends":["M6-02","M6-04"],"output":"Checklist nghiệm thu cuối","accept":"Kiểm thử đạt, dữ liệu nguồn/giấy phép rõ, các bảng tái lập và người phụ trách xác nhận","artifacts":["docs/CHECKLIST_NGHIEM_THU.md"]}
+        {"id":"M6-05","title":"Rà soát toàn bộ và chốt bàn giao","lead":"Cả nhóm","depends":["M6-02","M6-04"],"output":"Checklist nghiệm thu cuối","accept":"Kiểm thử đạt, dữ liệu nguồn/giấy phép rõ, các bảng tái lập, kinh phí (nếu có) đối chiếu với phê duyệt theo quy định và các thành viên xác nhận","artifacts":["docs/CHECKLIST_NGHIEM_THU.md"]}
       ]
     }
   ]

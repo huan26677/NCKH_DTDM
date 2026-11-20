@@ -6,7 +6,7 @@
 
 | Mốc | Hạn | Sản phẩm có thể kiểm chứng | Điểm cần chốt |
 |---|---|---|---|
-| M0 | 30/11/2026 | Git + parser AST + 5 test + đặc tả sơ bộ R1–R3 + checkpoint cục bộ | Phê duyệt đề cương vẫn đang chờ; M0-06 bị chặn thì **chưa thể seal M0**, các việc độc lập vẫn làm tiếp |
+| M0 | 30/11/2026 | Git + parser AST + 5 test + đặc tả R1–R3 + tổng quan tài liệu + checkpoint cục bộ | Phê duyệt đề cương vẫn đang chờ; M0-06 bị chặn thì **chưa thể seal M0**, các việc độc lập vẫn làm tiếp |
 | M1 | 31/12/2026 | Demo so 2 hàm Python bằng AST gốc + APTED; kiểm thử | Quy ước gán nhãn AST và cách chuẩn hóa khoảng cách |
 | M2 | 31/01/2027 | R1/R2/R3 + log bỏ qua + kiểm thử các ngoại lệ | Chỉ triển khai phạm vi đã được GVHD xác nhận |
 | M3 | 28/02/2027 | 120–180 hàm gốc; >=250 cặp dương, >=250 cặp âm; web thử nghiệm | Kiểm tra nguồn dữ liệu và rò rỉ train/validation/test |

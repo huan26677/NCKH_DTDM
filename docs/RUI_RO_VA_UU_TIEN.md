@@ -19,6 +19,7 @@
 | R-08 | Mất tệp hoặc AI làm lại/làm sai nhiệm vụ | Commit Git cục bộ có kiểm thử, lưu trạng thái & log, không reset/push; làm theo task ID | Huân + AI |
 | R-09 | Nhóm không đủ khả năng trình bày dù AI viết code | Cuối mỗi gói có phiên chạy lại và giải thích 10–15 phút/người | Cả nhóm |
 | R-10 | Dữ liệu thực tế hoặc upload có mã nguy hiểm | Chỉ parse trong ứng dụng; không exec, eval, import/pytest mã người dùng upload; test hành vi chỉ offline nguồn tin cậy | Cả nhóm |
+| R-11 | Dự toán đề cương 4.990.000 đồng (loại C) chưa có bảng chi được phê duyệt | Chỉ chi theo phê duyệt đơn vị; giữ chứng từ/kế hoạch kinh phí phù hợp, không tự giả định được cấp ngân sách | Huân |
 
 ## Thứ tự ưu tiên bắt buộc
 

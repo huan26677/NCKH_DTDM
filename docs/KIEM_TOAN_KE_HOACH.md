@@ -11,6 +11,7 @@ Tuy nhiên **không được coi là hoàn chỉnh về quản trị** trước 
 | Vấn đề | Mức độ | Bổ sung/khắc phục | Mục kiểm soát |
 |---|---|---|---|
 | Chưa có commit Git đầu tiên; trạng thái có thể mất nếu thư mục lỗi | Cao | Thêm checkpoint cục bộ và hướng dẫn khôi phục; không tự push | M0-07 |
+| Chưa có đầu ra riêng cho rà soát công trình và khoảng trống nghiên cứu | Cao | Bổ sung bảng tổng quan nguồn gốc, đối chiếu RQ1–RQ3 và giới hạn đóng góp mới | M0-08 |
 | Nhầm 10% số việc với 10% khối lượng | Trung bình | Bảng tiến độ ghi **tỷ lệ theo đầu việc**, thêm số **mốc nghiệm thu đã chốt** | tracking / TIEN_DO.md |
 | Chỉ kiểm các đầu việc, chưa có cổng nghiệm thu mốc lớn | Cao | Mỗi M0–M6 có điều kiện nhận bàn giao; có lệnh gate và seal | tracking/roadmap.json |
 | Chờ GVHD có thể chặn việc cài R1–R3 | Cao | M0-06 blocked; làm độc lập M1 và thiết kế dữ liệu sơ bộ; nếu phê duyệt muộn, không bỏ qua chốt đặc tả | M0-06, M2-01, đăng ký rủi ro |
@@ -45,7 +46,8 @@ Nhóm có thể học đồng thời với cách AI triển khai, nhưng mọi g
 ## Việc quan trọng tiếp theo
 
 - **M0-05**: hoàn thành tài liệu đặc tả sơ bộ và ví dụ hợp lệ/ngoại lệ R1–R3.
-- **M0-07**: có checkpoint Git cục bộ; hướng dẫn phục hồi từ đó.
+- **M0-07**: đã có checkpoint Git cục bộ và hướng dẫn phục hồi (xem tracker).
+- **M0-08**: rà soát tài liệu và khoảng trống nghiên cứu sau M0-05.
 - **M1-01**: chốt cách gán nhãn cây và chi phí để baseline công bằng.
 - **M0-06**: giữ blocked đến khi có phản hồi thật từ GVHD.
 

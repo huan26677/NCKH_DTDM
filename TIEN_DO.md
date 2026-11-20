@@ -3,12 +3,12 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 5/39 đầu việc (12% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
+**Hoàn thành: 5/40 đầu việc (12% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
 **Mốc bàn giao được xác nhận: 0/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
 |---|---|---|---|---|
-| M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ đầu tiên. | **5/7** | Chưa đạt |
+| M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ, tổng quan tài liệu/nguồn tham khảo; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ. | **5/8** | Chưa đạt |
 | M1 — Mô đun AST gốc + APTED hoàn chỉnh | 12/2026 | Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn. | **0/5** | Chưa đạt |
 | M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **0/6** | Chưa đạt |
 | M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **0/6** | Chưa đạt |
@@ -29,11 +29,12 @@
 
 ### M0 — Khởi tạo & đặc tả bài toán (11/2026)
 
-**Điều kiện bàn giao mốc:** Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ đầu tiên.
+**Điều kiện bàn giao mốc:** Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ, tổng quan tài liệu/nguồn tham khảo; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ.
 
 **Cổng nghiệm thu:**
 - Demo AST và kiểm thử parser đạt
 - Đặc tả R1–R3 nêu tiền điều kiện/phản ví dụ; chưa coi là đặc tả cuối
+- Tổng quan tài liệu hỗ trợ khoảng trống nghiên cứu và RQ1–RQ3, không bịa kết quả
 - Lưu bản gốc trên Git cục bộ; có thể quay lại phiên bản
 - Phản hồi GVHD chưa có thì giữ M0-06 bị chặn, không tự duyệt
 
@@ -69,6 +70,10 @@
   - **Nghiệm thu:** Git có HEAD commit, kiểm thử đạt, ghi hash commit và lệnh khôi phục an toàn vào tài liệu; không push GitHub khi chưa được phép
   - **Điều kiện trước:** M0-04
   - **Bằng chứng (2026-11-20T20:22:26+07:00):** Đã tạo commit Git cục bộ 7c6b479, sau 16/16 unittest PASS, kiểm tra tracker PASS và git diff --cached --check PASS; không push GitHub; xem docs/PHIEN_BAN_NEN.md.
+- [ ] **M0-08 — Khảo sát công trình liên quan và lập bảng khoảng trống nghiên cứu** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** Tổng quan tài liệu khoa học liên kết với RQ1–RQ3 và đóng góp dự kiến
+  - **Nghiệm thu:** Tóm tắt và kiểm tra tối thiểu 5 tài liệu nền tảng từ nguồn gốc (code clone, DECKARD, Tree Edit Distance/APTED, JPlag); phân biệt phương pháp sẵn có với đóng góp chuẩn hóa R1–R3; không tuyên bố chưa ai làm khi chưa có bằng chứng
+  - **Điều kiện trước:** M0-05
 
 ### M1 — Mô đun AST gốc + APTED hoàn chỉnh (12/2026)
 
@@ -259,7 +264,7 @@
   - **Điều kiện trước:** M6-01, M6-03
 - [ ] **M6-05 — Rà soát toàn bộ và chốt bàn giao** · Chưa làm · Phụ trách: Cả nhóm
   - **Bàn giao:** Checklist nghiệm thu cuối
-  - **Nghiệm thu:** Kiểm thử đạt, dữ liệu nguồn/giấy phép rõ, các bảng tái lập và người phụ trách xác nhận
+  - **Nghiệm thu:** Kiểm thử đạt, dữ liệu nguồn/giấy phép rõ, các bảng tái lập, kinh phí (nếu có) đối chiếu với phê duyệt theo quy định và các thành viên xác nhận
   - **Điều kiện trước:** M6-02, M6-04
 
 ## Lệnh sử dụng
