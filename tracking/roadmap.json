@@ -1,0 +1,97 @@
+{
+  "project": "NCKH Nhóm 10 — AST normalization + APTED",
+  "baseline": "2026-11-20",
+  "deadline": "2027-05-31",
+  "scope": "Hàm Python; R1 đảo nhánh if/else, R2 if lồng nhau/and, R3 return sớm/else; Tree Edit Distance; JPlag đối chứng",
+  "planning_note": "Đây là lịch mục tiêu theo đề cương, không phải cam kết tiến độ. Giả định làm theo gói có AI hỗ trợ, 3 thành viên tự kiểm tra. Phạm vi R1–R3 chỉ chốt sau GVHD duyệt; không thêm nhiệm vụ ngoài phạm vi.",
+  "milestones": [
+    {
+      "id": "M0", "month": "11/2026", "title": "Khởi tạo & đặc tả bài toán",
+      "exit": "Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ đầu tiên.",
+      "gate": ["Demo AST và kiểm thử parser đạt", "Đặc tả R1–R3 nêu tiền điều kiện/phản ví dụ; chưa coi là đặc tả cuối", "Lưu bản gốc trên Git cục bộ; có thể quay lại phiên bản", "Phản hồi GVHD chưa có thì giữ M0-06 bị chặn, không tự duyệt"],
+      "tasks": [
+        {"id":"M0-01","title":"Kiểm kê môi trường Python, Git, VS Code","lead":"Cả nhóm + AI","depends":[],"output":"Ghi nhận phiên bản công cụ trên máy","accept":"Đã chạy lệnh kiểm tra Python/Git/VS Code; không cài đặt thêm nếu chưa cần","artifacts":["README.md"]},
+        {"id":"M0-02","title":"Khởi tạo thư mục dự án, Git và README","lead":"Huân + AI","depends":["M0-01"],"output":"Thư mục dự án và repository Git cục bộ","accept":"Có Git, README, .gitignore và cấu trúc thử nghiệm; chưa đẩy mạng","artifacts":["README.md",".gitignore",".git"]},
+        {"id":"M0-03","title":"Nguyên mẫu parse và trích xuất hàm Python","lead":"Huân + AI","depends":["M0-02"],"output":"Mô đun ast_clone/parser.py và ví dụ chạy","accept":"Đọc mã hợp lệ; phát hiện SyntaxError; lấy các hàm cấp tệp; không thực thi mã đầu vào","artifacts":["ast_clone/parser.py","examples/demo_ast.py"]},
+        {"id":"M0-04","title":"Kiểm thử tự động parser cơ bản","lead":"Thông + AI","depends":["M0-03"],"output":"Bộ kiểm thử parser","accept":"Tối thiểu 5 test chạy thành công với unittest; bao gồm trường hợp cú pháp sai và không thực thi mã","artifacts":["tests/test_parser.py"]},
+        {"id":"M0-05","title":"Viết câu hỏi nghiên cứu và đặc tả R1–R3 sơ bộ","lead":"Cả nhóm + AI","depends":["M0-04"],"output":"Đặc tả đầu vào, tiền điều kiện, ngoại lệ và dữ liệu minh họa","accept":"Có ví dụ hợp lệ và phản ví dụ cho từng R1/R2/R3; không khẳng định tương đương Python tổng quát","artifacts":["docs/DAC_TA_R1_R2_R3.md"]},
+        {"id":"M0-06","title":"Ghi nhận phản hồi duyệt đề cương từ giảng viên","lead":"Cả nhóm","depends":[],"output":"Nhật ký quyết định duyệt/sửa đề cương","accept":"Có ngày phản hồi, nội dung và quyết định giữ/sửa phạm vi; không đánh dấu khi đang chờ duyệt","artifacts":["docs/PHAN_HOI_GVHD.md"]},
+        {"id":"M0-07","title":"Chốt checkpoint Git đầu tiên và cách khôi phục dự án","lead":"Huân + AI","depends":["M0-04"],"output":"Commit Git cục bộ và hướng dẫn ghi phiên bản/khôi phục","accept":"Git có HEAD commit, kiểm thử đạt, ghi hash commit và lệnh khôi phục an toàn vào tài liệu; không push GitHub khi chưa được phép","artifacts":["docs/PHIEN_BAN_NEN.md",".git"]}
+      ]
+    },
+    {
+      "id": "M1", "month": "12/2026", "title": "Mô đun AST gốc + APTED hoàn chỉnh",
+      "exit": "Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn.",
+      "gate": ["Tài liệu nhãn nút, thứ tự con, thuộc tính bỏ/giữ, chi phí edit rõ ràng", "Hai AST giống nhau có distance 0; có kiểm thử cây khác nhau và đầu vào sai", "Phiên bản Python/APTED và lệnh chạy mẫu được ghi; demo chạy lại thành công"],
+      "tasks": [
+        {"id":"M1-01","title":"Chốt biểu diễn cây có thứ tự và nhãn nút","lead":"Huân + AI","depends":["M0-04"],"output":"Tài liệu về node labels, attributes, edit costs","accept":"Quy tắc bỏ thuộc tính vị trí nhất quán giữa baseline và các biến thể; nêu rõ điều gì giữ/bỏ","artifacts":["docs/BIEU_DIEN_AST.md"]},
+        {"id":"M1-02","title":"Chuyển AST thành cây có nhãn cho APTED","lead":"Huân + AI","depends":["M1-01"],"output":"Module chuyển cây và unit tests","accept":"Chuyển được cây FunctionDef thành cây có thứ tự; cấu trúc và nhãn có test","artifacts":["ast_clone/tree.py","tests/test_tree.py"]},
+        {"id":"M1-03","title":"Tích hợp thư viện APTED và kiểm thử khoảng cách","lead":"Huân + AI","depends":["M1-02"],"output":"Module so khớp và dependencies","accept":"Kiểm tra tương thích Python 3.14 hoặc sử dụng môi trường Python riêng được ghi rõ; cố định phiên bản phụ thuộc; cây giống nhau có khoảng cách 0, các edit cost được test và công bố","artifacts":["ast_clone/matcher.py","tests/test_matcher.py"]},
+        {"id":"M1-04","title":"Chuẩn hóa khoảng cách thành điểm tương đồng baseline","lead":"Tín + AI","depends":["M1-03"],"output":"Công thức điểm và test ở trường hợp biên","accept":"Điểm và cách diễn giải được mô tả; không lấy cỡ cây làm điểm tương đồng","artifacts":["docs/DIEM_TUONG_DONG.md","tests/test_matcher.py"]},
+        {"id":"M1-05","title":"Bàn giao demo baseline end-to-end","lead":"Cả nhóm + AI","depends":["M1-04"],"output":"CLI/demo so 2 hàm, log và hướng dẫn chạy","accept":"Chạy được một lệnh so 2 hàm; kiểm thử xanh; nhóm tự tái hiện được","artifacts":["examples/compare_baseline.py","README.md"]}
+      ]
+    },
+    {
+      "id": "M2", "month": "01/2027", "title": "Chuẩn hóa có điều kiện R1–R3",
+      "exit": "Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc.",
+      "gate": ["GVHD đã phản hồi và nhóm chốt phạm vi/ngoại lệ", "R1–R3 có các ca hợp lệ/bất hợp lệ; không đổi ngoài phạm vi", "Kết hợp quy tắc theo thứ tự xác định và kiểm thử tính ổn định/idempotence", "Kiểm thử hành vi chỉ chạy offline trên mã tin cậy nhóm kiểm soát"],
+      "tasks": [
+        {"id":"M2-01","title":"Xác nhận đặc tả an toàn R1–R3 sau phản hồi GVHD","lead":"Cả nhóm","depends":["M0-05","M0-06"],"output":"Đặc tả quy tắc được cập nhật","accept":"Mỗi quy tắc có tiền điều kiện, ngoại lệ, ca kiểm thử; nhóm xác nhận phạm vi cuối","artifacts":["docs/DAC_TA_R1_R2_R3.md"]},
+        {"id":"M2-02","title":"Cài R1 đảo nhánh if/else có điều kiện","lead":"Huân + AI","depends":["M2-01","M1-05"],"output":"Mô đun R1 cùng unit tests","accept":"Ca đảo nhánh hợp lệ chuẩn hóa; ngoài phạm vi giữ nguyên; test đối chứng","artifacts":["ast_clone/rules.py","tests/test_rules.py"]},
+        {"id":"M2-03","title":"Cài R2 if lồng trực tiếp ↔ and","lead":"Thông + AI","depends":["M2-02"],"output":"Bổ sung R2 và unit tests","accept":"Không gộp khi có else/câu lệnh trung gian; có các ca test của R2","artifacts":["ast_clone/rules.py","tests/test_rules.py"]},
+        {"id":"M2-04","title":"Cài R3 return sớm ↔ if/else","lead":"Thông + AI","depends":["M2-03"],"output":"Bổ sung R3 và unit tests","accept":"Chỉ biến đổi đúng mẫu return sớm rồi return liền kề cùng khối; có phản ví dụ","artifacts":["ast_clone/rules.py","tests/test_rules.py"]},
+        {"id":"M2-05","title":"Cấu hình quy tắc độc lập/tổ hợp và ghi log","lead":"Huân + AI","depends":["M2-04"],"output":"Bộ chuẩn hóa lựa chọn R1/R2/R3 có log","accept":"Bật/tắt từng quy tắc; thứ tự chuẩn hóa xác định và dừng, kiểm thử idempotence; log áp dụng/bỏ qua; không tự thực thi mã người dùng","artifacts":["ast_clone/normalizer.py","tests/test_normalizer.py"]},
+        {"id":"M2-06","title":"Kiểm thử hành vi ngoại tuyến trên mã nhóm kiểm soát","lead":"Thông + AI","depends":["M2-05"],"output":"Test hành vi và báo cáo giới hạn","accept":"Test đầu ra/ngoại lệ và các ca sát ranh giới trên mã tin cậy offline; lưu trường hợp không an toàn; không coi kiểm thử là chứng minh tương đương tổng quát","artifacts":["tests/test_behavior.py","docs/GIOI_HAN_QUY_TAC.md"]}
+      ]
+    },
+    {
+      "id": "M3", "month": "02/2027", "title": "Bộ dữ liệu có nhãn và giao diện web",
+      "exit": "120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit.",
+      "gate": ["Có giấy phép/nguồn gốc và bảng kiểm nhãn; tối thiểu 250 cặp dương, 250 cặp âm sau chia", "Các gia đình nguồn gốc không xuất hiện chéo train/validation/test; các cặp được đặt trong cùng split", "Web chạy cục bộ, nhận mã lỗi an toàn và không thực thi mã upload"],
+      "tasks": [
+        {"id":"M3-01","title":"Định nghĩa lược đồ dữ liệu/nguồn gốc và giấy phép","lead":"Tín + AI","depends":["M0-05"],"output":"Quy ước ID nguồn gốc, nhãn, giấy phép","accept":"Schema chứa source_family_id, cặp dương/âm, phép biến đổi, giấy phép/quyền sử dụng, seed, kết quả kiểm thử và split; không dùng dữ liệu sinh viên thật không phép","artifacts":["docs/DATASET_SCHEMA.md"]},
+        {"id":"M3-02","title":"Bộ sinh cặp dương R1/R2/R3 và kiểm tra","lead":"Thông + AI","depends":["M2-06","M3-01"],"output":"Mã tạo biến thể với seed cố định","accept":"Nhận diện được nguồn gốc và kiểu biến đổi; ca không an toàn không được gán dương hợp lệ","artifacts":["experiments/generate_pairs.py"]},
+        {"id":"M3-03","title":"Tạo cặp âm gồm cả hard negatives","lead":"Tín + AI","depends":["M3-01"],"output":"Quy trình lấy cặp âm độc lập nguồn gốc","accept":"Có trường hợp tương đồng cấu trúc cao nhưng khác nguồn, kiểm tra nhãn và nguồn","artifacts":["docs/NEGATIVE_PAIRS.md"]},
+        {"id":"M3-04","title":"Hoàn thiện số lượng và rà soát nhãn","lead":"Cả nhóm + AI","depends":["M3-02","M3-03"],"output":"Manifest dataset kèm thống kê và kiểm tra","accept":"Có 120–180 hàm gốc, >=250 cặp dương và >=250 cặp âm có nguồn gốc; kiểm tra thủ công mẫu nhãn/âm khó và ghi các trường hợp không rõ","artifacts":["data/manifest.json","experiments/validate_dataset.py"]},
+        {"id":"M3-05","title":"Chia 60/20/20 theo nhóm nguồn gốc, chống rò rỉ","lead":"Tín + AI","depends":["M3-04"],"output":"Chương trình split và kiểm tra trùng nhóm","accept":"Chia gia đình nguồn gốc 60/20/20 trước khi tạo/giữ cặp trong từng tập; cặp âm chéo tập phải loại hoặc tạo lại; kiểm thử không rò rỉ và rà soát số lượng sau split; chỉ chọn ngưỡng trên validation","artifacts":["experiments/split_dataset.py","tests/test_dataset_split.py"]},
+        {"id":"M3-06","title":"Streamlit nhập mã và hiển thị so khớp","lead":"Tín + AI","depends":["M1-05","M2-05"],"output":"Web chạy cục bộ","accept":"Nhập hai mã hoặc tệp .py; hiển thị hàm, điểm, log quy tắc; tuyệt đối không exec mã upload","artifacts":["app.py"]}
+      ]
+    },
+    {
+      "id": "M4", "month": "03/2027", "title": "Thực nghiệm sơ bộ và JPlag đối chứng",
+      "exit": "Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation.",
+      "gate": ["Đủ 8 cấu hình AST + 1 JPlag (hoặc có biên bản loại trừ ca JPlag không chạy được)", "Các cấu hình dùng cùng cặp/nhãn/chia dữ liệu, cố định cách chuyển distance thành similarity", "Ngưỡng và phiên bản thư viện được khóa bằng validation trước test", "Chạy lại thí nghiệm sơ bộ cho kết quả đúng định dạng và không sai nhãn"],
+      "tasks": [
+        {"id":"M4-01","title":"Pipeline cho AST gốc, R1, R2, R3, full và ablation","lead":"Huân + AI","depends":["M2-06","M3-05"],"output":"8 cấu hình AST, lưu điểm và log cho cùng các cặp dữ liệu","accept":"AST gốc, R1, R2, R3, full, bỏ R1, bỏ R2, bỏ R3 chạy cùng dữ liệu, cùng cách gán nhãn AST/chi phí, chỉ khác bật tắt quy tắc","artifacts":["experiments/run_ast_variants.py"]},
+        {"id":"M4-02","title":"Tích hợp và cố định phiên bản JPlag","lead":"Huân + AI","depends":["M3-05"],"output":"Wrapper JPlag và log trường hợp không đủ điều kiện","accept":"Kiểm tra phiên bản Java/JPlag; đóng gói mỗi hàm thành bài nộp độc lập; log số ca đủ/không đủ đầu vào; dùng cùng nhãn, so chỉ số chung chứ không so thang điểm thô","artifacts":["experiments/run_jplag.py"]},
+        {"id":"M4-03","title":"Tính Precision, Recall, F1, FPR và thời gian","lead":"Tín + AI","depends":["M4-01","M4-02"],"output":"Mô đun metrics với kiểm thử","accept":"Có confusion matrix TP/FP/FN/TN, Precision, Recall, F1, FPR=FP/(FP+TN); xử lý mẫu số 0, Recall theo từng nhóm R1–R3 và số cặp có thể đánh giá","artifacts":["experiments/metrics.py","tests/test_metrics.py"]},
+        {"id":"M4-04","title":"Chọn ngưỡng riêng trên tập validation","lead":"Tín + AI","depends":["M4-03"],"output":"Ngưỡng/phương án được cố định trước test","accept":"Không dùng nhãn test để chọn ngưỡng hoặc cấu hình","artifacts":["experiments/select_thresholds.py"]},
+        {"id":"M4-05","title":"Chạy thử end-to-end và tái lập kết quả sơ bộ","lead":"Cả nhóm + AI","depends":["M4-04","M3-06"],"output":"Log chạy thử, seed/versions, checklist lỗi","accept":"Tái chạy pipeline trên dữ liệu validation và ghi phiên bản, seed, số cặp, tỷ lệ thiếu dữ liệu, kết quả; khóa kế hoạch test trước khi mở test; JPlag thất bại thì ghi thật","artifacts":["docs/KET_QUA_SO_BO.md"]}
+      ]
+    },
+    {
+      "id": "M5", "month": "04/2027", "title": "Thực nghiệm chính thức và phân tích",
+      "exit": "Bảng số liệu tái lập được, đủ chỉ số đánh giá, thời gian chạy, lỗi FP/FN và đóng góp R1–R3.",
+      "gate": ["Tập test độc lập được chạy sau khi cố định ngưỡng và cấu hình", "Báo đủ Precision/Recall/F1/FPR, Recall theo biến đổi và điều kiện thiếu đầu vào", "Có phân tích FP/FN, ablation, thời gian chạy và giới hạn kết quả", "Kết quả/biểu đồ truy ngược được về dữ liệu, seed, phiên bản, commit"],
+      "tasks": [
+        {"id":"M5-01","title":"Khóa pipeline và chạy tập test độc lập","lead":"Cả nhóm + AI","depends":["M4-05"],"output":"Kết quả chính thức có metadata","accept":"Không chỉnh threshold theo test; lưu hash/phiên bản dữ liệu, seed, Python/APTED/JPlag, Git revision, số cặp và cấu hình; không bịa số liệu thiếu","artifacts":["results/official_results.json"]},
+        {"id":"M5-02","title":"Phân tích ablation và Recall từng quy tắc","lead":"Tín + AI","depends":["M5-01"],"output":"Bảng so AST gốc/R1/R2/R3/full/leave-one-out/JPlag","accept":"Nêu tác động thực đo; không ép kết quả phải tăng","artifacts":["results/ablation.csv"]},
+        {"id":"M5-03","title":"Phân tích FP/FN và trường hợp ngoại lệ","lead":"Thông + AI","depends":["M5-01"],"output":"Báo cáo trường hợp phát hiện nhầm và bỏ sót","accept":"Có ví dụ cụ thể, nêu nguyên nhân và giới hạn phương pháp","artifacts":["docs/PHAN_TICH_LOI.md"]},
+        {"id":"M5-04","title":"Đo thời gian parse/normalize/APTED theo cỡ cây","lead":"Huân + AI","depends":["M5-01"],"output":"Kết quả timing và điều kiện máy","accept":"Đo lặp lại, tách parse/normalize/APTED, lưu cấu hình máy, kích thước AST và thống kê độ biến thiên; không so thời gian thô khi cấu hình khác nhau","artifacts":["results/timing.csv"]},
+        {"id":"M5-05","title":"Tạo biểu đồ và thảo luận kết quả","lead":"Cả nhóm + AI","depends":["M5-02","M5-03","M5-04"],"output":"Các biểu đồ có dữ liệu nguồn và thảo luận RQ1–RQ3","accept":"Mỗi nhận định bám bảng số liệu; ghi nhận cả kết quả bất lợi","artifacts":["docs/THAO_LUAN_KET_QUA.md"]}
+      ]
+    },
+    {
+      "id": "M6", "month": "05/2027", "title": "Hoàn thiện sản phẩm và nghiệm thu",
+      "exit": "Repo, hướng dẫn, demo, báo cáo, slide và quy trình tái lập được nhóm tự chạy và giải thích.",
+      "gate": ["Bản demo Streamlit và bộ kiểm thử chạy trên môi trường được mô tả", "Báo cáo trả lời RQ1–RQ3 bằng số liệu thật; trích dẫn/cấp phép rõ", "Hướng dẫn tái lập trên môi trường sạch; snapshot Git và bản lưu dự phòng", "Ba thành viên tự demo và trả lời được các câu hỏi về R1–R3, AST, APTED và giới hạn"],
+      "tasks": [
+        {"id":"M6-01","title":"Kiểm tra lại web và an toàn đầu vào","lead":"Huân + AI","depends":["M3-06","M5-05"],"output":"Web hoàn thiện, tài liệu chạy","accept":"Demo hai hàm và quy tắc, báo lỗi đúng, không thực thi mã upload","artifacts":["app.py","README.md"]},
+        {"id":"M6-02","title":"Đóng gói lệnh tái lập và tài liệu kỹ thuật","lead":"Thông + AI","depends":["M5-05"],"output":"README, cấu hình dependency, bước chạy thực nghiệm","accept":"Ghi phiên bản và lệnh cài môi trường riêng, tái tạo số liệu bằng dữ liệu có quyền sử dụng; thử quy trình trên môi trường sạch và lập bản sao lưu Git/dữ liệu","artifacts":["docs/TAI_LAP.md"]},
+        {"id":"M6-03","title":"Viết báo cáo tổng kết 4 chương + kết luận","lead":"Cả nhóm + AI","depends":["M5-05"],"output":"Bản báo cáo đầy đủ nội dung đề cương","accept":"Có tài liệu tham khảo, phương pháp, số liệu, đánh giá hạn chế; không bịa hiệu quả","artifacts":["reports/BAO_CAO_TONG_KET.md"]},
+        {"id":"M6-04","title":"Chuẩn bị slide, kịch bản demo và hỏi đáp","lead":"Cả nhóm + AI","depends":["M6-01","M6-03"],"output":"Slide và kịch bản trình diễn","accept":"Mỗi thành viên tự giải thích AST, R1–R3, APTED và kết quả","artifacts":["reports/DE_CUONG_SLIDE.md"]},
+        {"id":"M6-05","title":"Rà soát toàn bộ và chốt bàn giao","lead":"Cả nhóm","depends":["M6-02","M6-04"],"output":"Checklist nghiệm thu cuối","accept":"Kiểm thử đạt, dữ liệu nguồn/giấy phép rõ, các bảng tái lập và người phụ trách xác nhận","artifacts":["docs/CHECKLIST_NGHIEM_THU.md"]}
+      ]
+    }
+  ]
+}

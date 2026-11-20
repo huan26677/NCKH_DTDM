@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "tasks": {
+    "M0-01": {
+      "status": "done",
+      "at": "2026-11-20",
+      "evidence": "Đã kiểm tra trong E:/Du_An/NCKH_DTDM: Python 3.14.7, Git 2.55.0.windows.5 và VS Code tìm thấy qua Get-Command."
+    },
+    "M0-02": {
+      "status": "done",
+      "at": "2026-11-20",
+      "evidence": "Đã khởi tạo .git nhánh main, tạo README.md và .gitignore; git remote -v không có remote. Chưa commit/push."
+    },
+    "M0-03": {
+      "status": "done",
+      "at": "2026-11-20",
+      "evidence": "Đã chạy python -m examples.demo_ast: phân tích hai hàm classify bằng ast.parse và in ast.dump; không chạy nội dung hàm."
+    },
+    "M0-04": {
+      "status": "done",
+      "at": "2026-11-20",
+      "evidence": "Đã chạy python -m unittest discover -s tests -v hai lần; 5/5 bài kiểm thử parser đạt."
+    },
+    "M0-06": {
+      "status": "blocked",
+      "at": "2026-11-20T19:57:07+07:00",
+      "reason": "Đề cương đang chờ giảng viên phê duyệt; chưa nhận phản hồi chính thức"
+    },
+    "M0-07": {
+      "status": "doing",
+      "at": "2026-11-20T20:19:50+07:00"
+    }
+  },
+  "history": [
+    {
+      "task": "M0-01",
+      "event": "completed_prior_to_tracker",
+      "date": "2026-11-20"
+    },
+    {
+      "task": "M0-02",
+      "event": "completed_prior_to_tracker",
+      "date": "2026-11-20"
+    },
+    {
+      "task": "M0-03",
+      "event": "completed_prior_to_tracker",
+      "date": "2026-11-20"
+    },
+    {
+      "task": "M0-04",
+      "event": "completed_prior_to_tracker",
+      "date": "2026-11-20"
+    },
+    {
+      "task": "M0-06",
+      "event": "started",
+      "date": "2026-11-20T19:57:07+07:00"
+    },
+    {
+      "task": "M0-06",
+      "event": "blocked",
+      "date": "2026-11-20T19:57:07+07:00",
+      "reason": "Đề cương đang chờ giảng viên phê duyệt; chưa nhận phản hồi chính thức"
+    },
+    {
+      "task": "M0-07",
+      "event": "started",
+      "date": "2026-11-20T20:19:50+07:00"
+    }
+  ]
+}

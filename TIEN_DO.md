@@ -1,0 +1,278 @@
+# TIẾN ĐỘ NCKH NHÓM 10
+
+> BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
+> Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
+
+**Hoàn thành: 4/39 đầu việc (10% theo số việc, KHÔNG phải khối lượng).** **Đang làm: M0-07.**
+**Mốc bàn giao được xác nhận: 0/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
+
+| Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
+|---|---|---|---|---|
+| M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ đầu tiên. | **4/7** | Chưa đạt |
+| M1 — Mô đun AST gốc + APTED hoàn chỉnh | 12/2026 | Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn. | **0/5** | Chưa đạt |
+| M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **0/6** | Chưa đạt |
+| M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **0/6** | Chưa đạt |
+| M4 — Thực nghiệm sơ bộ và JPlag đối chứng | 03/2027 | Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation. | **0/5** | Chưa đạt |
+| M5 — Thực nghiệm chính thức và phân tích | 04/2027 | Bảng số liệu tái lập được, đủ chỉ số đánh giá, thời gian chạy, lỗi FP/FN và đóng góp R1–R3. | **0/5** | Chưa đạt |
+| M6 — Hoàn thiện sản phẩm và nghiệm thu | 05/2027 | Repo, hướng dẫn, demo, báo cáo, slide và quy trình tái lập được nhóm tự chạy và giải thích. | **0/5** | Chưa đạt |
+
+## Quy tắc chống lặp và nghiệm thu
+
+1. Task `done` không được tự làm lại; muốn làm lại phải ghi lý do `reopen` và không được ảnh hưởng task phụ thuộc đã xong.
+2. Chỉ đánh dấu `done` khi đủ tiêu chí, đã kiểm thử, có bằng chứng và đường dẫn sản phẩm.
+3. Chỉ có tối đa 1 task `doing` để tránh mở nhiều đầu việc rồi bỏ dở. Gộp các chỉnh sửa cần thiết để giao một chức năng hoàn chỉnh.
+4. Chưa được coi đề cương đã phê duyệt. M2-01 phụ thuộc phản hồi thật của GVHD ở M0-06.
+5. Tuyệt đối không triển khai Winnowing / k-gram / truy vết Git của đề tài Nhóm 23.
+6. Trước khi công bố một mốc xong, kiểm tra cổng nghiệm thu rồi xác nhận riêng kèm biên bản.
+
+## Danh sách công việc và điều kiện hoàn thành
+
+### M0 — Khởi tạo & đặc tả bài toán (11/2026)
+
+**Điều kiện bàn giao mốc:** Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ đầu tiên.
+
+**Cổng nghiệm thu:**
+- Demo AST và kiểm thử parser đạt
+- Đặc tả R1–R3 nêu tiền điều kiện/phản ví dụ; chưa coi là đặc tả cuối
+- Lưu bản gốc trên Git cục bộ; có thể quay lại phiên bản
+- Phản hồi GVHD chưa có thì giữ M0-06 bị chặn, không tự duyệt
+
+- [x] **M0-01 — Kiểm kê môi trường Python, Git, VS Code** · Đã hoàn thành · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** Ghi nhận phiên bản công cụ trên máy
+  - **Nghiệm thu:** Đã chạy lệnh kiểm tra Python/Git/VS Code; không cài đặt thêm nếu chưa cần
+  - **Bằng chứng (2026-11-20):** Đã kiểm tra trong E:/Du_An/NCKH_DTDM: Python 3.14.7, Git 2.55.0.windows.5 và VS Code tìm thấy qua Get-Command.
+- [x] **M0-02 — Khởi tạo thư mục dự án, Git và README** · Đã hoàn thành · Phụ trách: Huân + AI
+  - **Bàn giao:** Thư mục dự án và repository Git cục bộ
+  - **Nghiệm thu:** Có Git, README, .gitignore và cấu trúc thử nghiệm; chưa đẩy mạng
+  - **Điều kiện trước:** M0-01
+  - **Bằng chứng (2026-11-20):** Đã khởi tạo .git nhánh main, tạo README.md và .gitignore; git remote -v không có remote. Chưa commit/push.
+- [x] **M0-03 — Nguyên mẫu parse và trích xuất hàm Python** · Đã hoàn thành · Phụ trách: Huân + AI
+  - **Bàn giao:** Mô đun ast_clone/parser.py và ví dụ chạy
+  - **Nghiệm thu:** Đọc mã hợp lệ; phát hiện SyntaxError; lấy các hàm cấp tệp; không thực thi mã đầu vào
+  - **Điều kiện trước:** M0-02
+  - **Bằng chứng (2026-11-20):** Đã chạy python -m examples.demo_ast: phân tích hai hàm classify bằng ast.parse và in ast.dump; không chạy nội dung hàm.
+- [x] **M0-04 — Kiểm thử tự động parser cơ bản** · Đã hoàn thành · Phụ trách: Thông + AI
+  - **Bàn giao:** Bộ kiểm thử parser
+  - **Nghiệm thu:** Tối thiểu 5 test chạy thành công với unittest; bao gồm trường hợp cú pháp sai và không thực thi mã
+  - **Điều kiện trước:** M0-03
+  - **Bằng chứng (2026-11-20):** Đã chạy python -m unittest discover -s tests -v hai lần; 5/5 bài kiểm thử parser đạt.
+- [ ] **M0-05 — Viết câu hỏi nghiên cứu và đặc tả R1–R3 sơ bộ** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** Đặc tả đầu vào, tiền điều kiện, ngoại lệ và dữ liệu minh họa
+  - **Nghiệm thu:** Có ví dụ hợp lệ và phản ví dụ cho từng R1/R2/R3; không khẳng định tương đương Python tổng quát
+  - **Điều kiện trước:** M0-04
+- [ ] **M0-06 — Ghi nhận phản hồi duyệt đề cương từ giảng viên** · Bị chặn · Phụ trách: Cả nhóm
+  - **Bàn giao:** Nhật ký quyết định duyệt/sửa đề cương
+  - **Nghiệm thu:** Có ngày phản hồi, nội dung và quyết định giữ/sửa phạm vi; không đánh dấu khi đang chờ duyệt
+  - **Lý do bị chặn:** Đề cương đang chờ giảng viên phê duyệt; chưa nhận phản hồi chính thức
+- [ ] **M0-07 — Chốt checkpoint Git đầu tiên và cách khôi phục dự án** · Đang làm · Phụ trách: Huân + AI
+  - **Bàn giao:** Commit Git cục bộ và hướng dẫn ghi phiên bản/khôi phục
+  - **Nghiệm thu:** Git có HEAD commit, kiểm thử đạt, ghi hash commit và lệnh khôi phục an toàn vào tài liệu; không push GitHub khi chưa được phép
+  - **Điều kiện trước:** M0-04
+
+### M1 — Mô đun AST gốc + APTED hoàn chỉnh (12/2026)
+
+**Điều kiện bàn giao mốc:** Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn.
+
+**Cổng nghiệm thu:**
+- Tài liệu nhãn nút, thứ tự con, thuộc tính bỏ/giữ, chi phí edit rõ ràng
+- Hai AST giống nhau có distance 0; có kiểm thử cây khác nhau và đầu vào sai
+- Phiên bản Python/APTED và lệnh chạy mẫu được ghi; demo chạy lại thành công
+
+- [ ] **M1-01 — Chốt biểu diễn cây có thứ tự và nhãn nút** · Chưa làm · Phụ trách: Huân + AI
+  - **Bàn giao:** Tài liệu về node labels, attributes, edit costs
+  - **Nghiệm thu:** Quy tắc bỏ thuộc tính vị trí nhất quán giữa baseline và các biến thể; nêu rõ điều gì giữ/bỏ
+  - **Điều kiện trước:** M0-04
+- [ ] **M1-02 — Chuyển AST thành cây có nhãn cho APTED** · Chưa làm · Phụ trách: Huân + AI
+  - **Bàn giao:** Module chuyển cây và unit tests
+  - **Nghiệm thu:** Chuyển được cây FunctionDef thành cây có thứ tự; cấu trúc và nhãn có test
+  - **Điều kiện trước:** M1-01
+- [ ] **M1-03 — Tích hợp thư viện APTED và kiểm thử khoảng cách** · Chưa làm · Phụ trách: Huân + AI
+  - **Bàn giao:** Module so khớp và dependencies
+  - **Nghiệm thu:** Kiểm tra tương thích Python 3.14 hoặc sử dụng môi trường Python riêng được ghi rõ; cố định phiên bản phụ thuộc; cây giống nhau có khoảng cách 0, các edit cost được test và công bố
+  - **Điều kiện trước:** M1-02
+- [ ] **M1-04 — Chuẩn hóa khoảng cách thành điểm tương đồng baseline** · Chưa làm · Phụ trách: Tín + AI
+  - **Bàn giao:** Công thức điểm và test ở trường hợp biên
+  - **Nghiệm thu:** Điểm và cách diễn giải được mô tả; không lấy cỡ cây làm điểm tương đồng
+  - **Điều kiện trước:** M1-03
+- [ ] **M1-05 — Bàn giao demo baseline end-to-end** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** CLI/demo so 2 hàm, log và hướng dẫn chạy
+  - **Nghiệm thu:** Chạy được một lệnh so 2 hàm; kiểm thử xanh; nhóm tự tái hiện được
+  - **Điều kiện trước:** M1-04
+
+### M2 — Chuẩn hóa có điều kiện R1–R3 (01/2027)
+
+**Điều kiện bàn giao mốc:** Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc.
+
+**Cổng nghiệm thu:**
+- GVHD đã phản hồi và nhóm chốt phạm vi/ngoại lệ
+- R1–R3 có các ca hợp lệ/bất hợp lệ; không đổi ngoài phạm vi
+- Kết hợp quy tắc theo thứ tự xác định và kiểm thử tính ổn định/idempotence
+- Kiểm thử hành vi chỉ chạy offline trên mã tin cậy nhóm kiểm soát
+
+- [ ] **M2-01 — Xác nhận đặc tả an toàn R1–R3 sau phản hồi GVHD** · Chưa làm · Phụ trách: Cả nhóm
+  - **Bàn giao:** Đặc tả quy tắc được cập nhật
+  - **Nghiệm thu:** Mỗi quy tắc có tiền điều kiện, ngoại lệ, ca kiểm thử; nhóm xác nhận phạm vi cuối
+  - **Điều kiện trước:** M0-05, M0-06
+- [ ] **M2-02 — Cài R1 đảo nhánh if/else có điều kiện** · Chưa làm · Phụ trách: Huân + AI
+  - **Bàn giao:** Mô đun R1 cùng unit tests
+  - **Nghiệm thu:** Ca đảo nhánh hợp lệ chuẩn hóa; ngoài phạm vi giữ nguyên; test đối chứng
+  - **Điều kiện trước:** M2-01, M1-05
+- [ ] **M2-03 — Cài R2 if lồng trực tiếp ↔ and** · Chưa làm · Phụ trách: Thông + AI
+  - **Bàn giao:** Bổ sung R2 và unit tests
+  - **Nghiệm thu:** Không gộp khi có else/câu lệnh trung gian; có các ca test của R2
+  - **Điều kiện trước:** M2-02
+- [ ] **M2-04 — Cài R3 return sớm ↔ if/else** · Chưa làm · Phụ trách: Thông + AI
+  - **Bàn giao:** Bổ sung R3 và unit tests
+  - **Nghiệm thu:** Chỉ biến đổi đúng mẫu return sớm rồi return liền kề cùng khối; có phản ví dụ
+  - **Điều kiện trước:** M2-03
+- [ ] **M2-05 — Cấu hình quy tắc độc lập/tổ hợp và ghi log** · Chưa làm · Phụ trách: Huân + AI
+  - **Bàn giao:** Bộ chuẩn hóa lựa chọn R1/R2/R3 có log
+  - **Nghiệm thu:** Bật/tắt từng quy tắc; thứ tự chuẩn hóa xác định và dừng, kiểm thử idempotence; log áp dụng/bỏ qua; không tự thực thi mã người dùng
+  - **Điều kiện trước:** M2-04
+- [ ] **M2-06 — Kiểm thử hành vi ngoại tuyến trên mã nhóm kiểm soát** · Chưa làm · Phụ trách: Thông + AI
+  - **Bàn giao:** Test hành vi và báo cáo giới hạn
+  - **Nghiệm thu:** Test đầu ra/ngoại lệ và các ca sát ranh giới trên mã tin cậy offline; lưu trường hợp không an toàn; không coi kiểm thử là chứng minh tương đương tổng quát
+  - **Điều kiện trước:** M2-05
+
+### M3 — Bộ dữ liệu có nhãn và giao diện web (02/2027)
+
+**Điều kiện bàn giao mốc:** 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit.
+
+**Cổng nghiệm thu:**
+- Có giấy phép/nguồn gốc và bảng kiểm nhãn; tối thiểu 250 cặp dương, 250 cặp âm sau chia
+- Các gia đình nguồn gốc không xuất hiện chéo train/validation/test; các cặp được đặt trong cùng split
+- Web chạy cục bộ, nhận mã lỗi an toàn và không thực thi mã upload
+
+- [ ] **M3-01 — Định nghĩa lược đồ dữ liệu/nguồn gốc và giấy phép** · Chưa làm · Phụ trách: Tín + AI
+  - **Bàn giao:** Quy ước ID nguồn gốc, nhãn, giấy phép
+  - **Nghiệm thu:** Schema chứa source_family_id, cặp dương/âm, phép biến đổi, giấy phép/quyền sử dụng, seed, kết quả kiểm thử và split; không dùng dữ liệu sinh viên thật không phép
+  - **Điều kiện trước:** M0-05
+- [ ] **M3-02 — Bộ sinh cặp dương R1/R2/R3 và kiểm tra** · Chưa làm · Phụ trách: Thông + AI
+  - **Bàn giao:** Mã tạo biến thể với seed cố định
+  - **Nghiệm thu:** Nhận diện được nguồn gốc và kiểu biến đổi; ca không an toàn không được gán dương hợp lệ
+  - **Điều kiện trước:** M2-06, M3-01
+- [ ] **M3-03 — Tạo cặp âm gồm cả hard negatives** · Chưa làm · Phụ trách: Tín + AI
+  - **Bàn giao:** Quy trình lấy cặp âm độc lập nguồn gốc
+  - **Nghiệm thu:** Có trường hợp tương đồng cấu trúc cao nhưng khác nguồn, kiểm tra nhãn và nguồn
+  - **Điều kiện trước:** M3-01
+- [ ] **M3-04 — Hoàn thiện số lượng và rà soát nhãn** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** Manifest dataset kèm thống kê và kiểm tra
+  - **Nghiệm thu:** Có 120–180 hàm gốc, >=250 cặp dương và >=250 cặp âm có nguồn gốc; kiểm tra thủ công mẫu nhãn/âm khó và ghi các trường hợp không rõ
+  - **Điều kiện trước:** M3-02, M3-03
+- [ ] **M3-05 — Chia 60/20/20 theo nhóm nguồn gốc, chống rò rỉ** · Chưa làm · Phụ trách: Tín + AI
+  - **Bàn giao:** Chương trình split và kiểm tra trùng nhóm
+  - **Nghiệm thu:** Chia gia đình nguồn gốc 60/20/20 trước khi tạo/giữ cặp trong từng tập; cặp âm chéo tập phải loại hoặc tạo lại; kiểm thử không rò rỉ và rà soát số lượng sau split; chỉ chọn ngưỡng trên validation
+  - **Điều kiện trước:** M3-04
+- [ ] **M3-06 — Streamlit nhập mã và hiển thị so khớp** · Chưa làm · Phụ trách: Tín + AI
+  - **Bàn giao:** Web chạy cục bộ
+  - **Nghiệm thu:** Nhập hai mã hoặc tệp .py; hiển thị hàm, điểm, log quy tắc; tuyệt đối không exec mã upload
+  - **Điều kiện trước:** M1-05, M2-05
+
+### M4 — Thực nghiệm sơ bộ và JPlag đối chứng (03/2027)
+
+**Điều kiện bàn giao mốc:** Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation.
+
+**Cổng nghiệm thu:**
+- Đủ 8 cấu hình AST + 1 JPlag (hoặc có biên bản loại trừ ca JPlag không chạy được)
+- Các cấu hình dùng cùng cặp/nhãn/chia dữ liệu, cố định cách chuyển distance thành similarity
+- Ngưỡng và phiên bản thư viện được khóa bằng validation trước test
+- Chạy lại thí nghiệm sơ bộ cho kết quả đúng định dạng và không sai nhãn
+
+- [ ] **M4-01 — Pipeline cho AST gốc, R1, R2, R3, full và ablation** · Chưa làm · Phụ trách: Huân + AI
+  - **Bàn giao:** 8 cấu hình AST, lưu điểm và log cho cùng các cặp dữ liệu
+  - **Nghiệm thu:** AST gốc, R1, R2, R3, full, bỏ R1, bỏ R2, bỏ R3 chạy cùng dữ liệu, cùng cách gán nhãn AST/chi phí, chỉ khác bật tắt quy tắc
+  - **Điều kiện trước:** M2-06, M3-05
+- [ ] **M4-02 — Tích hợp và cố định phiên bản JPlag** · Chưa làm · Phụ trách: Huân + AI
+  - **Bàn giao:** Wrapper JPlag và log trường hợp không đủ điều kiện
+  - **Nghiệm thu:** Kiểm tra phiên bản Java/JPlag; đóng gói mỗi hàm thành bài nộp độc lập; log số ca đủ/không đủ đầu vào; dùng cùng nhãn, so chỉ số chung chứ không so thang điểm thô
+  - **Điều kiện trước:** M3-05
+- [ ] **M4-03 — Tính Precision, Recall, F1, FPR và thời gian** · Chưa làm · Phụ trách: Tín + AI
+  - **Bàn giao:** Mô đun metrics với kiểm thử
+  - **Nghiệm thu:** Có confusion matrix TP/FP/FN/TN, Precision, Recall, F1, FPR=FP/(FP+TN); xử lý mẫu số 0, Recall theo từng nhóm R1–R3 và số cặp có thể đánh giá
+  - **Điều kiện trước:** M4-01, M4-02
+- [ ] **M4-04 — Chọn ngưỡng riêng trên tập validation** · Chưa làm · Phụ trách: Tín + AI
+  - **Bàn giao:** Ngưỡng/phương án được cố định trước test
+  - **Nghiệm thu:** Không dùng nhãn test để chọn ngưỡng hoặc cấu hình
+  - **Điều kiện trước:** M4-03
+- [ ] **M4-05 — Chạy thử end-to-end và tái lập kết quả sơ bộ** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** Log chạy thử, seed/versions, checklist lỗi
+  - **Nghiệm thu:** Tái chạy pipeline trên dữ liệu validation và ghi phiên bản, seed, số cặp, tỷ lệ thiếu dữ liệu, kết quả; khóa kế hoạch test trước khi mở test; JPlag thất bại thì ghi thật
+  - **Điều kiện trước:** M4-04, M3-06
+
+### M5 — Thực nghiệm chính thức và phân tích (04/2027)
+
+**Điều kiện bàn giao mốc:** Bảng số liệu tái lập được, đủ chỉ số đánh giá, thời gian chạy, lỗi FP/FN và đóng góp R1–R3.
+
+**Cổng nghiệm thu:**
+- Tập test độc lập được chạy sau khi cố định ngưỡng và cấu hình
+- Báo đủ Precision/Recall/F1/FPR, Recall theo biến đổi và điều kiện thiếu đầu vào
+- Có phân tích FP/FN, ablation, thời gian chạy và giới hạn kết quả
+- Kết quả/biểu đồ truy ngược được về dữ liệu, seed, phiên bản, commit
+
+- [ ] **M5-01 — Khóa pipeline và chạy tập test độc lập** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** Kết quả chính thức có metadata
+  - **Nghiệm thu:** Không chỉnh threshold theo test; lưu hash/phiên bản dữ liệu, seed, Python/APTED/JPlag, Git revision, số cặp và cấu hình; không bịa số liệu thiếu
+  - **Điều kiện trước:** M4-05
+- [ ] **M5-02 — Phân tích ablation và Recall từng quy tắc** · Chưa làm · Phụ trách: Tín + AI
+  - **Bàn giao:** Bảng so AST gốc/R1/R2/R3/full/leave-one-out/JPlag
+  - **Nghiệm thu:** Nêu tác động thực đo; không ép kết quả phải tăng
+  - **Điều kiện trước:** M5-01
+- [ ] **M5-03 — Phân tích FP/FN và trường hợp ngoại lệ** · Chưa làm · Phụ trách: Thông + AI
+  - **Bàn giao:** Báo cáo trường hợp phát hiện nhầm và bỏ sót
+  - **Nghiệm thu:** Có ví dụ cụ thể, nêu nguyên nhân và giới hạn phương pháp
+  - **Điều kiện trước:** M5-01
+- [ ] **M5-04 — Đo thời gian parse/normalize/APTED theo cỡ cây** · Chưa làm · Phụ trách: Huân + AI
+  - **Bàn giao:** Kết quả timing và điều kiện máy
+  - **Nghiệm thu:** Đo lặp lại, tách parse/normalize/APTED, lưu cấu hình máy, kích thước AST và thống kê độ biến thiên; không so thời gian thô khi cấu hình khác nhau
+  - **Điều kiện trước:** M5-01
+- [ ] **M5-05 — Tạo biểu đồ và thảo luận kết quả** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** Các biểu đồ có dữ liệu nguồn và thảo luận RQ1–RQ3
+  - **Nghiệm thu:** Mỗi nhận định bám bảng số liệu; ghi nhận cả kết quả bất lợi
+  - **Điều kiện trước:** M5-02, M5-03, M5-04
+
+### M6 — Hoàn thiện sản phẩm và nghiệm thu (05/2027)
+
+**Điều kiện bàn giao mốc:** Repo, hướng dẫn, demo, báo cáo, slide và quy trình tái lập được nhóm tự chạy và giải thích.
+
+**Cổng nghiệm thu:**
+- Bản demo Streamlit và bộ kiểm thử chạy trên môi trường được mô tả
+- Báo cáo trả lời RQ1–RQ3 bằng số liệu thật; trích dẫn/cấp phép rõ
+- Hướng dẫn tái lập trên môi trường sạch; snapshot Git và bản lưu dự phòng
+- Ba thành viên tự demo và trả lời được các câu hỏi về R1–R3, AST, APTED và giới hạn
+
+- [ ] **M6-01 — Kiểm tra lại web và an toàn đầu vào** · Chưa làm · Phụ trách: Huân + AI
+  - **Bàn giao:** Web hoàn thiện, tài liệu chạy
+  - **Nghiệm thu:** Demo hai hàm và quy tắc, báo lỗi đúng, không thực thi mã upload
+  - **Điều kiện trước:** M3-06, M5-05
+- [ ] **M6-02 — Đóng gói lệnh tái lập và tài liệu kỹ thuật** · Chưa làm · Phụ trách: Thông + AI
+  - **Bàn giao:** README, cấu hình dependency, bước chạy thực nghiệm
+  - **Nghiệm thu:** Ghi phiên bản và lệnh cài môi trường riêng, tái tạo số liệu bằng dữ liệu có quyền sử dụng; thử quy trình trên môi trường sạch và lập bản sao lưu Git/dữ liệu
+  - **Điều kiện trước:** M5-05
+- [ ] **M6-03 — Viết báo cáo tổng kết 4 chương + kết luận** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** Bản báo cáo đầy đủ nội dung đề cương
+  - **Nghiệm thu:** Có tài liệu tham khảo, phương pháp, số liệu, đánh giá hạn chế; không bịa hiệu quả
+  - **Điều kiện trước:** M5-05
+- [ ] **M6-04 — Chuẩn bị slide, kịch bản demo và hỏi đáp** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bàn giao:** Slide và kịch bản trình diễn
+  - **Nghiệm thu:** Mỗi thành viên tự giải thích AST, R1–R3, APTED và kết quả
+  - **Điều kiện trước:** M6-01, M6-03
+- [ ] **M6-05 — Rà soát toàn bộ và chốt bàn giao** · Chưa làm · Phụ trách: Cả nhóm
+  - **Bàn giao:** Checklist nghiệm thu cuối
+  - **Nghiệm thu:** Kiểm thử đạt, dữ liệu nguồn/giấy phép rõ, các bảng tái lập và người phụ trách xác nhận
+  - **Điều kiện trước:** M6-02, M6-04
+
+## Lệnh sử dụng
+
+```powershell
+python scripts/progress.py status
+python scripts/progress.py next
+python scripts/progress.py gate
+python scripts/progress.py show M0-05
+python scripts/progress.py start M0-05
+# Sau khi hoàn thành sản phẩm và kiểm thử:
+python scripts/progress.py done M0-05 --evidence "Đã viết đặc tả ba quy tắc và rà soát ví dụ/ngoại lệ"
+# Khi mọi task trong M0 hoàn thành, xác nhận mốc kèm biên bản:
+python scripts/progress.py seal M0 --evidence "Đã kiểm tra và nghiệm thu toàn bộ điều kiện M0"
+```
+
+**Quy trình thao tác:** `docs/QUY_TRINH_BAN_GIAO.md`. **Bản kế hoạch cho máy:** `tracking/roadmap.json`.
