@@ -27,8 +27,9 @@
       "reason": "Đề cương đang chờ giảng viên phê duyệt; chưa nhận phản hồi chính thức"
     },
     "M0-07": {
-      "status": "doing",
-      "at": "2026-11-20T20:19:50+07:00"
+      "status": "done",
+      "at": "2026-11-20T20:22:26+07:00",
+      "evidence": "Đã tạo commit Git cục bộ 7c6b479, sau 16/16 unittest PASS, kiểm tra tracker PASS và git diff --cached --check PASS; không push GitHub; xem docs/PHIEN_BAN_NEN.md."
     }
   },
   "history": [
@@ -67,6 +68,12 @@
       "task": "M0-07",
       "event": "started",
       "date": "2026-11-20T20:19:50+07:00"
+    },
+    {
+      "task": "M0-07",
+      "event": "completed",
+      "date": "2026-11-20T20:22:26+07:00",
+      "evidence": "Đã tạo commit Git cục bộ 7c6b479, sau 16/16 unittest PASS, kiểm tra tracker PASS và git diff --cached --check PASS; không push GitHub; xem docs/PHIEN_BAN_NEN.md."
     }
   ]
 }

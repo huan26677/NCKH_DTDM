@@ -3,12 +3,12 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 4/39 đầu việc (10% theo số việc, KHÔNG phải khối lượng).** **Đang làm: M0-07.**
+**Hoàn thành: 5/39 đầu việc (12% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
 **Mốc bàn giao được xác nhận: 0/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
 |---|---|---|---|---|
-| M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ đầu tiên. | **4/7** | Chưa đạt |
+| M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ đầu tiên. | **5/7** | Chưa đạt |
 | M1 — Mô đun AST gốc + APTED hoàn chỉnh | 12/2026 | Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn. | **0/5** | Chưa đạt |
 | M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **0/6** | Chưa đạt |
 | M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **0/6** | Chưa đạt |
@@ -64,10 +64,11 @@
   - **Bàn giao:** Nhật ký quyết định duyệt/sửa đề cương
   - **Nghiệm thu:** Có ngày phản hồi, nội dung và quyết định giữ/sửa phạm vi; không đánh dấu khi đang chờ duyệt
   - **Lý do bị chặn:** Đề cương đang chờ giảng viên phê duyệt; chưa nhận phản hồi chính thức
-- [ ] **M0-07 — Chốt checkpoint Git đầu tiên và cách khôi phục dự án** · Đang làm · Phụ trách: Huân + AI
+- [x] **M0-07 — Chốt checkpoint Git đầu tiên và cách khôi phục dự án** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** Commit Git cục bộ và hướng dẫn ghi phiên bản/khôi phục
   - **Nghiệm thu:** Git có HEAD commit, kiểm thử đạt, ghi hash commit và lệnh khôi phục an toàn vào tài liệu; không push GitHub khi chưa được phép
   - **Điều kiện trước:** M0-04
+  - **Bằng chứng (2026-11-20T20:22:26+07:00):** Đã tạo commit Git cục bộ 7c6b479, sau 16/16 unittest PASS, kiểm tra tracker PASS và git diff --cached --check PASS; không push GitHub; xem docs/PHIEN_BAN_NEN.md.
 
 ### M1 — Mô đun AST gốc + APTED hoàn chỉnh (12/2026)
 

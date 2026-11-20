@@ -1,21 +1,23 @@
 # Phiên bản nền và khôi phục dự án (M0-07)
 
-**Tình trạng khi lập kế hoạch:** repository Git đã được khởi tạo tại thư mục dự án, **nhưng chưa có commit đầu tiên**. Không đánh dấu M0-07 hoàn thành chỉ vì đã tạo tài liệu này.
+**Tình trạng:** đã tạo checkpoint Git cục bộ đầu tiên cho mã khởi động AST và kế hoạch nghiên cứu. Không push mã lên mạng. Sau checkpoint này cần kiểm thử lại trước khi đánh dấu M0-07 hoàn thành.
 
 ## Tiêu chí đóng M0-07
 
-1. `python -m unittest discover -s tests -v` chạy đạt.
-2. `python scripts/progress.py check` chạy đạt.
-3. Xem `git status --short` và chắc chắn chỉ có những tệp dự án được phép lưu (không có secret/dữ liệu riêng tư).
-4. Tạo một **commit cục bộ** với thông điệp phù hợp; không push lên GitHub.
-5. Ghi hash commit thật và cách phục hồi vào mục dưới đây.
+1. `python -m unittest discover -s tests -v` đã chạy 16/16 test trước checkpoint.
+2. `python scripts/progress.py check` đã xác nhận 39 task trong roadmap hợp lệ.
+3. `git diff --cached --check` đạt; chỉ commit tài liệu, mã nguồn và công cụ theo dõi trong dự án.
+4. Đã tạo **commit cục bộ** với thông điệp `chore: checkpoint research roadmap and AST starter`; không push lên GitHub.
+5. Ghi hash commit thật và cách xem/phục hồi an toàn vào mục dưới đây.
 
 ## Biên bản checkpoint
 
-- Ngày: **chưa chốt**
-- Commit: **chưa có**
-- Lệnh kiểm thử và kết quả: **chưa có checkpoint**
-- Nơi dự phòng ngoài thư mục dự án: **chưa thiết lập**, sẽ quyết định cùng nhóm nếu cần.
+- Ngày: **20/11/2026**
+- Commit ban đầu: **`7c6b479`** (root commit, nhánh `main`).
+- Bộ kiểm thử: **16/16 PASS** (`python -m unittest discover -s tests -v`).
+- Kiểm tra tracker: **PASS** (`python scripts/progress.py check`).
+- Kiểm tra Git: **PASS** (`git diff --cached --check`; `git status --short` trống ngay sau commit).
+- Nơi dự phòng ngoài thư mục dự án: **chưa thiết lập**; Git cục bộ **không** thay thế sao lưu ngoài ổ đĩa.
 
 ## Phục hồi an toàn (chỉ tham khảo)
 
