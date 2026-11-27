@@ -30,6 +30,10 @@
       "status": "done",
       "at": "2026-11-20T20:22:26+07:00",
       "evidence": "Đã tạo commit Git cục bộ 7c6b479, sau 16/16 unittest PASS, kiểm tra tracker PASS và git diff --cached --check PASS; không push GitHub; xem docs/PHIEN_BAN_NEN.md."
+    },
+    "M0-05": {
+      "status": "doing",
+      "at": "2026-11-27T23:29:11+07:00"
     }
   },
   "history": [
@@ -74,6 +78,11 @@
       "event": "completed",
       "date": "2026-11-20T20:22:26+07:00",
       "evidence": "Đã tạo commit Git cục bộ 7c6b479, sau 16/16 unittest PASS, kiểm tra tracker PASS và git diff --cached --check PASS; không push GitHub; xem docs/PHIEN_BAN_NEN.md."
+    },
+    {
+      "task": "M0-05",
+      "event": "started",
+      "date": "2026-11-27T23:29:11+07:00"
     }
   ]
 }

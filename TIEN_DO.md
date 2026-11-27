@@ -3,7 +3,7 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 5/40 đầu việc (12% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
+**Hoàn thành: 5/40 đầu việc (12% theo số việc, KHÔNG phải khối lượng).** **Đang làm: M0-05.**
 **Mốc bàn giao được xác nhận: 0/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
@@ -57,7 +57,7 @@
   - **Nghiệm thu:** Tối thiểu 5 test chạy thành công với unittest; bao gồm trường hợp cú pháp sai và không thực thi mã
   - **Điều kiện trước:** M0-03
   - **Bằng chứng (2026-11-20):** Đã chạy python -m unittest discover -s tests -v hai lần; 5/5 bài kiểm thử parser đạt.
-- [ ] **M0-05 — Viết câu hỏi nghiên cứu và đặc tả R1–R3 sơ bộ** · Chưa làm · Phụ trách: Cả nhóm + AI
+- [ ] **M0-05 — Viết câu hỏi nghiên cứu và đặc tả R1–R3 sơ bộ** · Đang làm · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Đặc tả đầu vào, tiền điều kiện, ngoại lệ và dữ liệu minh họa
   - **Nghiệm thu:** Có ví dụ hợp lệ và phản ví dụ cho từng R1/R2/R3; không khẳng định tương đương Python tổng quát
   - **Điều kiện trước:** M0-04
