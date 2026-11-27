@@ -3,7 +3,7 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 36/40 đầu việc (90% theo số việc, KHÔNG phải khối lượng).** **Đang làm: M6-02.**
+**Hoàn thành: 37/40 đầu việc (92% theo số việc, KHÔNG phải khối lượng).** **Đang làm: M6-03.**
 **Mốc bàn giao được xác nhận: 6/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
@@ -14,7 +14,7 @@
 | M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **6/6** | Đã xác nhận |
 | M4 — Thực nghiệm sơ bộ và JPlag đối chứng | 03/2027 | Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation. | **5/5** | Đã xác nhận |
 | M5 — Thực nghiệm chính thức và phân tích | 04/2027 | Bảng số liệu tái lập được, đủ chỉ số đánh giá, thời gian chạy, lỗi FP/FN và đóng góp R1–R3. | **5/5** | Đã xác nhận |
-| M6 — Hoàn thiện sản phẩm và nghiệm thu | 05/2027 | Repo, hướng dẫn, demo, báo cáo, slide và quy trình tái lập được nhóm tự chạy và giải thích. | **1/5** | Chưa đạt |
+| M6 — Hoàn thiện sản phẩm và nghiệm thu | 05/2027 | Repo, hướng dẫn, demo, báo cáo, slide và quy trình tái lập được nhóm tự chạy và giải thích. | **2/5** | Chưa đạt |
 
 ## Quy tắc chống lặp và nghiệm thu
 
@@ -292,11 +292,12 @@
   - **Nghiệm thu:** Demo hai hàm và quy tắc, báo lỗi đúng, không thực thi mã upload
   - **Điều kiện trước:** M3-06, M5-05
   - **Bằng chứng (2026-11-28T00:32:11+07:00):** Real browser R3 demo TED 4->0, score 0.9604->1.0000; UI R1/R2/R3 selector, AST dumps, no execution, invalid size/encoding tests; 127/127 unittest passed. File picker not manually exercised; upload adapter tested.
-- [ ] **M6-02 — Đóng gói lệnh tái lập và tài liệu kỹ thuật** · Đang làm · Phụ trách: Thông + AI
+- [x] **M6-02 — Đóng gói lệnh tái lập và tài liệu kỹ thuật** · Đã hoàn thành · Phụ trách: Thông + AI
   - **Bàn giao:** README, cấu hình dependency, bước chạy thực nghiệm
   - **Nghiệm thu:** Ghi phiên bản và lệnh cài môi trường riêng, tái tạo số liệu bằng dữ liệu có quyền sử dụng; thử quy trình trên môi trường sạch và lập bản sao lưu Git/dữ liệu
   - **Điều kiện trước:** M5-05
-- [ ] **M6-03 — Viết báo cáo tổng kết 4 chương + kết luận** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bằng chứng (2026-11-28T00:38:48+07:00):** Clean D: clone and isolated venv, pip check PASS, pytest 127 + 110 subtests PASS, exact dataset regeneration, 9 methods x 174 holdout repeat exact stable score fingerprint/metrics; initial bundle verified and restored, canonical manifest and official SHA match. docs/TAI_LAP.md and KET_QUA_TAI_LAP_M6.md.
+- [ ] **M6-03 — Viết báo cáo tổng kết 4 chương + kết luận** · Đang làm · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Bản báo cáo đầy đủ nội dung đề cương
   - **Nghiệm thu:** Có tài liệu tham khảo, phương pháp, số liệu, đánh giá hạn chế; không bịa hiệu quả
   - **Điều kiện trước:** M5-05

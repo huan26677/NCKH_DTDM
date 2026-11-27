@@ -182,8 +182,13 @@
       "evidence": "Real browser R3 demo TED 4->0, score 0.9604->1.0000; UI R1/R2/R3 selector, AST dumps, no execution, invalid size/encoding tests; 127/127 unittest passed. File picker not manually exercised; upload adapter tested."
     },
     "M6-02": {
+      "status": "done",
+      "at": "2026-11-28T00:38:48+07:00",
+      "evidence": "Clean D: clone and isolated venv, pip check PASS, pytest 127 + 110 subtests PASS, exact dataset regeneration, 9 methods x 174 holdout repeat exact stable score fingerprint/metrics; initial bundle verified and restored, canonical manifest and official SHA match. docs/TAI_LAP.md and KET_QUA_TAI_LAP_M6.md."
+    },
+    "M6-03": {
       "status": "doing",
-      "at": "2026-11-28T00:32:11+07:00"
+      "at": "2026-11-28T00:38:49+07:00"
     }
   },
   "history": [
@@ -610,6 +615,17 @@
       "task": "M6-02",
       "event": "started",
       "date": "2026-11-28T00:32:11+07:00"
+    },
+    {
+      "task": "M6-02",
+      "event": "completed",
+      "date": "2026-11-28T00:38:48+07:00",
+      "evidence": "Clean D: clone and isolated venv, pip check PASS, pytest 127 + 110 subtests PASS, exact dataset regeneration, 9 methods x 174 holdout repeat exact stable score fingerprint/metrics; initial bundle verified and restored, canonical manifest and official SHA match. docs/TAI_LAP.md and KET_QUA_TAI_LAP_M6.md."
+    },
+    {
+      "task": "M6-03",
+      "event": "started",
+      "date": "2026-11-28T00:38:49+07:00"
     }
   ],
   "milestones": {
