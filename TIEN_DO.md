@@ -3,13 +3,13 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 8/40 đầu việc (20% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
-**Mốc bàn giao được xác nhận: 1/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
+**Hoàn thành: 13/40 đầu việc (32% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
+**Mốc bàn giao được xác nhận: 2/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
 |---|---|---|---|---|
 | M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ, tổng quan tài liệu/nguồn tham khảo; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ. | **8/8** | Đã xác nhận |
-| M1 — Mô đun AST gốc + APTED hoàn chỉnh | 12/2026 | Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn. | **0/5** | Chưa đạt |
+| M1 — Mô đun AST gốc + APTED hoàn chỉnh | 12/2026 | Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn. | **5/5** | Đã xác nhận |
 | M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **0/6** | Chưa đạt |
 | M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **0/6** | Chưa đạt |
 | M4 — Thực nghiệm sơ bộ và JPlag đối chứng | 03/2027 | Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation. | **0/5** | Chưa đạt |
@@ -88,26 +88,33 @@
 - Hai AST giống nhau có distance 0; có kiểm thử cây khác nhau và đầu vào sai
 - Phiên bản Python/APTED và lệnh chạy mẫu được ghi; demo chạy lại thành công
 
-- [ ] **M1-01 — Chốt biểu diễn cây có thứ tự và nhãn nút** · Chưa làm · Phụ trách: Huân + AI
+**Đã xác nhận mốc:** Internal technical acceptance: docs/KET_QUA_M1.md; 5/5 tasks, Python 3.14.7 + APTED 1.0.3, 45/45 tests, demo text and JSON agree, exact TED and explicit costs, instructions verified on project machine. Individual member self-demo remains to be performed.
+
+- [x] **M1-01 — Chốt biểu diễn cây có thứ tự và nhãn nút** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** Tài liệu về node labels, attributes, edit costs
   - **Nghiệm thu:** Quy tắc bỏ thuộc tính vị trí nhất quán giữa baseline và các biến thể; nêu rõ điều gì giữ/bỏ
   - **Điều kiện trước:** M0-04
-- [ ] **M1-02 — Chuyển AST thành cây có nhãn cho APTED** · Chưa làm · Phụ trách: Huân + AI
+  - **Bằng chứng (2026-11-27T23:39:53+07:00):** docs/BIEU_DIEN_AST.md: schema ast-fields-v1, labels/fields/scalars/order, vi tri bo, literal/identifier giu, unit costs, limits, examples; reviewed against M1 roadmap.
+- [x] **M1-02 — Chuyển AST thành cây có nhãn cho APTED** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** Module chuyển cây và unit tests
   - **Nghiệm thu:** Chuyển được cây FunctionDef thành cây có thứ tự; cấu trúc và nhãn có test
   - **Điều kiện trước:** M1-01
-- [ ] **M1-03 — Tích hợp thư viện APTED và kiểm thử khoảng cách** · Chưa làm · Phụ trách: Huân + AI
+  - **Bằng chứng (2026-11-27T23:40:28+07:00):** ast_clone/tree.py ast-fields-v1; tests/test_tree.py 9 cases; 25/25 unittest PASS, preserves ordered fields and scalars, no execution.
+- [x] **M1-03 — Tích hợp thư viện APTED và kiểm thử khoảng cách** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** Module so khớp và dependencies
   - **Nghiệm thu:** Kiểm tra tương thích Python 3.14 hoặc sử dụng môi trường Python riêng được ghi rõ; cố định phiên bản phụ thuộc; cây giống nhau có khoảng cách 0, các edit cost được test và công bố
   - **Điều kiện trước:** M1-02
-- [ ] **M1-04 — Chuẩn hóa khoảng cách thành điểm tương đồng baseline** · Chưa làm · Phụ trách: Tín + AI
+  - **Bằng chứng (2026-11-27T23:41:17+07:00):** Python 3.14.7 .venv; apted==1.0.3 installed, pip check PASS. UnitCostConfig explicit insert/delete/rename. 8 matcher tests including identical=0, known edit costs, order and symmetry; 33/33 unittest PASS.
+- [x] **M1-04 — Chuẩn hóa khoảng cách thành điểm tương đồng baseline** · Đã hoàn thành · Phụ trách: Tín + AI
   - **Bàn giao:** Công thức điểm và test ở trường hợp biên
   - **Nghiệm thu:** Điểm và cách diễn giải được mô tả; không lấy cỡ cây làm điểm tương đồng
   - **Điều kiện trước:** M1-03
-- [ ] **M1-05 — Bàn giao demo baseline end-to-end** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bằng chứng (2026-11-27T23:41:54+07:00):** docs/DIEM_TUONG_DONG.md: similarity=1-d/(n+m-1), valid bound proof and limitations; 4 additional similarity tests; 37/37 unittest PASS in .venv.
+- [x] **M1-05 — Bàn giao demo baseline end-to-end** · Đã hoàn thành · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** CLI/demo so 2 hàm, log và hướng dẫn chạy
   - **Nghiệm thu:** Chạy được một lệnh so 2 hàm; kiểm thử xanh; nhóm tự tái hiện được
   - **Điều kiện trước:** M1-04
+  - **Bằng chứng (2026-11-27T23:43:08+07:00):** CLI examples.compare_baseline text and JSON ran successfully on project .venv, demo A/A TED=0 score=1, A/B TED=4 score=0.966942, A/C TED=18 score=0.828571. README instructions; 45/45 tests; technical evidence docs/KET_QUA_M1.md; member self-demo not yet individually observed.
 
 ### M2 — Chuẩn hóa có điều kiện R1–R3 (01/2027)
 

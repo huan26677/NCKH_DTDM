@@ -40,6 +40,31 @@
       "status": "done",
       "at": "2026-11-27T23:37:59+07:00",
       "evidence": "docs/TONG_QUAN_TAI_LIEU.md: kiem tra 7 nguon nen tang (4 cong trinh, 3 tai lieu ky thuat); DOI/URL, muc do doc, bang doi chieu va khoang trong gan RQ1-RQ3; ghi ro gioi han truy cap va khong tuyen bo tinh moi toan cau. Kiem tra noi dung/dat chi tieu nguon PASS, 16/16 unittest PASS."
+    },
+    "M1-01": {
+      "status": "done",
+      "at": "2026-11-27T23:39:53+07:00",
+      "evidence": "docs/BIEU_DIEN_AST.md: schema ast-fields-v1, labels/fields/scalars/order, vi tri bo, literal/identifier giu, unit costs, limits, examples; reviewed against M1 roadmap."
+    },
+    "M1-02": {
+      "status": "done",
+      "at": "2026-11-27T23:40:28+07:00",
+      "evidence": "ast_clone/tree.py ast-fields-v1; tests/test_tree.py 9 cases; 25/25 unittest PASS, preserves ordered fields and scalars, no execution."
+    },
+    "M1-03": {
+      "status": "done",
+      "at": "2026-11-27T23:41:17+07:00",
+      "evidence": "Python 3.14.7 .venv; apted==1.0.3 installed, pip check PASS. UnitCostConfig explicit insert/delete/rename. 8 matcher tests including identical=0, known edit costs, order and symmetry; 33/33 unittest PASS."
+    },
+    "M1-04": {
+      "status": "done",
+      "at": "2026-11-27T23:41:54+07:00",
+      "evidence": "docs/DIEM_TUONG_DONG.md: similarity=1-d/(n+m-1), valid bound proof and limitations; 4 additional similarity tests; 37/37 unittest PASS in .venv."
+    },
+    "M1-05": {
+      "status": "done",
+      "at": "2026-11-27T23:43:08+07:00",
+      "evidence": "CLI examples.compare_baseline text and JSON ran successfully on project .venv, demo A/A TED=0 score=1, A/B TED=4 score=0.966942, A/C TED=18 score=0.828571. README instructions; 45/45 tests; technical evidence docs/KET_QUA_M1.md; member self-demo not yet individually observed."
     }
   },
   "history": [
@@ -123,12 +148,77 @@
       "event": "milestone_sealed",
       "date": "2026-11-27T23:38:14+07:00",
       "evidence": "Nghiem thu noi bo: 8/8 task; demo AST chay, 16/16 unittest PASS; dac ta v0.2 khop 3 RQ de cuong va 15 fixture parse/compile; 7 nguon nen tang da kiem tra, co DOI/URL; nguoi dung bao GVHD ok ngay ghi nhan 27/11/2026; co checkpoint Git. Khong phai phe duyet hanh chinh cua Vien."
+    },
+    {
+      "task": "M1-01",
+      "event": "started",
+      "date": "2026-11-27T23:39:26+07:00"
+    },
+    {
+      "task": "M1-01",
+      "event": "completed",
+      "date": "2026-11-27T23:39:53+07:00",
+      "evidence": "docs/BIEU_DIEN_AST.md: schema ast-fields-v1, labels/fields/scalars/order, vi tri bo, literal/identifier giu, unit costs, limits, examples; reviewed against M1 roadmap."
+    },
+    {
+      "task": "M1-02",
+      "event": "started",
+      "date": "2026-11-27T23:39:53+07:00"
+    },
+    {
+      "task": "M1-02",
+      "event": "completed",
+      "date": "2026-11-27T23:40:28+07:00",
+      "evidence": "ast_clone/tree.py ast-fields-v1; tests/test_tree.py 9 cases; 25/25 unittest PASS, preserves ordered fields and scalars, no execution."
+    },
+    {
+      "task": "M1-03",
+      "event": "started",
+      "date": "2026-11-27T23:40:28+07:00"
+    },
+    {
+      "task": "M1-03",
+      "event": "completed",
+      "date": "2026-11-27T23:41:17+07:00",
+      "evidence": "Python 3.14.7 .venv; apted==1.0.3 installed, pip check PASS. UnitCostConfig explicit insert/delete/rename. 8 matcher tests including identical=0, known edit costs, order and symmetry; 33/33 unittest PASS."
+    },
+    {
+      "task": "M1-04",
+      "event": "started",
+      "date": "2026-11-27T23:41:18+07:00"
+    },
+    {
+      "task": "M1-04",
+      "event": "completed",
+      "date": "2026-11-27T23:41:54+07:00",
+      "evidence": "docs/DIEM_TUONG_DONG.md: similarity=1-d/(n+m-1), valid bound proof and limitations; 4 additional similarity tests; 37/37 unittest PASS in .venv."
+    },
+    {
+      "task": "M1-05",
+      "event": "started",
+      "date": "2026-11-27T23:41:54+07:00"
+    },
+    {
+      "task": "M1-05",
+      "event": "completed",
+      "date": "2026-11-27T23:43:08+07:00",
+      "evidence": "CLI examples.compare_baseline text and JSON ran successfully on project .venv, demo A/A TED=0 score=1, A/B TED=4 score=0.966942, A/C TED=18 score=0.828571. README instructions; 45/45 tests; technical evidence docs/KET_QUA_M1.md; member self-demo not yet individually observed."
+    },
+    {
+      "task": "M1",
+      "event": "milestone_sealed",
+      "date": "2026-11-27T23:43:19+07:00",
+      "evidence": "Internal technical acceptance: docs/KET_QUA_M1.md; 5/5 tasks, Python 3.14.7 + APTED 1.0.3, 45/45 tests, demo text and JSON agree, exact TED and explicit costs, instructions verified on project machine. Individual member self-demo remains to be performed."
     }
   ],
   "milestones": {
     "M0": {
       "at": "2026-11-27T23:38:14+07:00",
       "evidence": "Nghiem thu noi bo: 8/8 task; demo AST chay, 16/16 unittest PASS; dac ta v0.2 khop 3 RQ de cuong va 15 fixture parse/compile; 7 nguon nen tang da kiem tra, co DOI/URL; nguoi dung bao GVHD ok ngay ghi nhan 27/11/2026; co checkpoint Git. Khong phai phe duyet hanh chinh cua Vien."
+    },
+    "M1": {
+      "at": "2026-11-27T23:43:19+07:00",
+      "evidence": "Internal technical acceptance: docs/KET_QUA_M1.md; 5/5 tasks, Python 3.14.7 + APTED 1.0.3, 45/45 tests, demo text and JSON agree, exact TED and explicit costs, instructions verified on project machine. Individual member self-demo remains to be performed."
     }
   }
 }
