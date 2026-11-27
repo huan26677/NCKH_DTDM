@@ -15,7 +15,7 @@ python scripts/progress.py show M0-05
 
 Chỉ sửa trạng thái qua `scripts/progress.py`, không đánh dấu `TIEN_DO.md` bằng tay. **Mốc chỉ được coi là nghiệm thu sau khi mọi task hoàn thành và dùng lệnh `seal`**. Xem quy tắc trong `docs/QUY_TRINH_BAN_GIAO.md`, kiểm toán `docs/KIEM_TOAN_KE_HOACH.md` và kế hoạch chi tiết trong `tracking/roadmap.json`.
 
-**Phản hồi GVHD:** người dùng báo “ok” ngày 27/11/2026; xem `docs/PHAN_HOI_GVHD.md`. M2-01 vẫn cần chốt chi tiết quy tắc.
+**Phản hồi GVHD:** người dùng báo “ok” ngày 27/11/2026; xem `docs/PHAN_HOI_GVHD.md`. Đặc tả kỹ thuật rules-v1 đã triển khai; chưa suy diễn phê duyệt hành chính hoặc nghiệm thu hội đồng.
 
 ## Phạm vi nghiên cứu
 
@@ -66,7 +66,7 @@ Hiện có: parser, AST/APTED, R1–R3, CLI, dataset-v1, Streamlit, pipeline 8 c
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-Demo không truyền tệp mặc định thử từng rule riêng; với hai tệp mặc định bật Full. `--rules` không kèm ID tắt hết; `--left-function`/`--right-function` chọn hàm duy nhất trong tệp. Hiển thị TED và similarity trước/sau, log vị trí và lý do áp dụng/bỏ qua; JSON giữ cả sự kiện already_canonical. Chỉ phân tích cú pháp, không thực thi mã nhập. Tám cấu hình có cùng schema/cost/công thức M1; chuẩn hóa trên bản sao, thứ tự R2 → R3 → R1. Xem [đặc tả rules-v1](docs/DAC_TA_R1_R2_R3.md) mục 11 và [kiểm chứng/giới hạn](docs/GIOI_HAN_QUY_TAC.md). Chưa có ngưỡng phân loại hoặc đánh giá trên dataset. Test hành vi chỉ thực thi fixture tin cậy, cố định trong `tests/test_behavior.py`.
+Demo không truyền tệp mặc định thử từng rule riêng; với hai tệp mặc định bật Full. `--rules` không kèm ID tắt hết; `--left-function`/`--right-function` chọn hàm duy nhất trong tệp. Hiển thị TED và similarity trước/sau, log vị trí và lý do áp dụng/bỏ qua; JSON giữ cả sự kiện already_canonical. Chỉ phân tích cú pháp, không thực thi mã nhập. Tám cấu hình có cùng schema/cost/công thức M1; chuẩn hóa trên bản sao, thứ tự R2 → R3 → R1. Xem [đặc tả rules-v1](docs/DAC_TA_R1_R2_R3.md) mục 11 và [kiểm chứng/giới hạn](docs/GIOI_HAN_QUY_TAC.md). Ngưỡng nghiên cứu được khóa tại M4, không áp ngưỡng vào demo để kết luận đạo văn. Test hành vi chỉ thực thi fixture tin cậy, cố định trong `tests/test_behavior.py`.
 
 ## Bộ dữ liệu M3 và giao diện cục bộ
 
@@ -106,3 +106,12 @@ Runner M4 chỉ hỗ trợ train/validation; test được giữ cho M5. Kiểm 
 ## Kết quả chính thức M5
 
 174 cặp test, 87 dương/87 âm. AST gốc F1 94.55%, Full 100%, JPlag 69.52%; chỉ trong corpus đã khóa, không phải cam kết phát hiện hoàn hảo. Xem [thảo luận RQ1–RQ3](docs/THAO_LUAN_KET_QUA.md), [phân tích lỗi](docs/PHAN_TICH_LOI.md), `results/official_results.json`, `results/ablation.csv`, `results/timing.csv` và `results/figures/`. Không ghi đè các kết quả chính thức. Hướng dẫn tái lập trong bản sao riêng: [TAI_LAP.md](docs/TAI_LAP.md).
+
+## Hồ sơ bàn giao M6
+
+- [Báo cáo tổng kết 4 chương](reports/BAO_CAO_TONG_KET.md) (Markdown, bản thảo chờ nhóm rà soát và định dạng theo mẫu trường).
+- [Slide bảo vệ 13 trang](reports/SLIDE_BAO_VE.html) (mở bằng Chrome/Edge, không cần server; phím mũi tên/Space, toàn màn hình).
+- [Kịch bản demo và 18 câu hỏi phản biện](reports/DE_CUONG_SLIDE.md).
+- [Tái lập](docs/TAI_LAP.md), [bằng chứng môi trường sạch](docs/KET_QUA_TAI_LAP_M6.md), [checklist nghiệm thu](docs/CHECKLIST_NGHIEM_THU.md).
+
+127 unittest đạt, 127 pytest và 110 subtests đạt trên venv mới, manifest tái tạo khớp và toàn bộ test tái lập đúng fingerprint. Cài môi trường sạch với `requirements-lock.txt`. Không gọi dự án đã nghiệm thu cuối khi chưa có rà soát báo cáo/nhãn, tập dượt và xác nhận thật của ba thành viên. Bản sao trên ổ D không thay thế sao lưu ngoài thiết bị được phép.

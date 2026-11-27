@@ -3,7 +3,7 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 37/40 đầu việc (92% theo số việc, KHÔNG phải khối lượng).** **Đang làm: M6-03.**
+**Hoàn thành: 37/40 đầu việc (92% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
 **Mốc bàn giao được xác nhận: 6/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
@@ -297,10 +297,11 @@
   - **Nghiệm thu:** Ghi phiên bản và lệnh cài môi trường riêng, tái tạo số liệu bằng dữ liệu có quyền sử dụng; thử quy trình trên môi trường sạch và lập bản sao lưu Git/dữ liệu
   - **Điều kiện trước:** M5-05
   - **Bằng chứng (2026-11-28T00:38:48+07:00):** Clean D: clone and isolated venv, pip check PASS, pytest 127 + 110 subtests PASS, exact dataset regeneration, 9 methods x 174 holdout repeat exact stable score fingerprint/metrics; initial bundle verified and restored, canonical manifest and official SHA match. docs/TAI_LAP.md and KET_QUA_TAI_LAP_M6.md.
-- [ ] **M6-03 — Viết báo cáo tổng kết 4 chương + kết luận** · Đang làm · Phụ trách: Cả nhóm + AI
+- [ ] **M6-03 — Viết báo cáo tổng kết 4 chương + kết luận** · Bị chặn · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Bản báo cáo đầy đủ nội dung đề cương
   - **Nghiệm thu:** Có tài liệu tham khảo, phương pháp, số liệu, đánh giá hạn chế; không bịa hiệu quả
   - **Điều kiện trước:** M5-05
+  - **Lý do bị chặn:** Technical draft complete: 6204 words, four proposal chapters, all 9 metric rows verified against official JSON, 3 linked charts, 10 references. Detailed M6 plan requires actual team review; no independent confirmation yet. M6-04 slide HTML and script prepared, but rehearsal and M6-05 member sign-off pending.
 - [ ] **M6-04 — Chuẩn bị slide, kịch bản demo và hỏi đáp** · Chưa làm · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Slide và kịch bản trình diễn
   - **Nghiệm thu:** Mỗi thành viên tự giải thích AST, R1–R3, APTED và kết quả

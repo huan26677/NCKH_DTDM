@@ -187,8 +187,9 @@
       "evidence": "Clean D: clone and isolated venv, pip check PASS, pytest 127 + 110 subtests PASS, exact dataset regeneration, 9 methods x 174 holdout repeat exact stable score fingerprint/metrics; initial bundle verified and restored, canonical manifest and official SHA match. docs/TAI_LAP.md and KET_QUA_TAI_LAP_M6.md."
     },
     "M6-03": {
-      "status": "doing",
-      "at": "2026-11-28T00:38:49+07:00"
+      "status": "blocked",
+      "at": "2026-11-28T00:39:59+07:00",
+      "reason": "Technical draft complete: 6204 words, four proposal chapters, all 9 metric rows verified against official JSON, 3 linked charts, 10 references. Detailed M6 plan requires actual team review; no independent confirmation yet. M6-04 slide HTML and script prepared, but rehearsal and M6-05 member sign-off pending."
     }
   },
   "history": [
@@ -626,6 +627,12 @@
       "task": "M6-03",
       "event": "started",
       "date": "2026-11-28T00:38:49+07:00"
+    },
+    {
+      "task": "M6-03",
+      "event": "blocked",
+      "date": "2026-11-28T00:39:59+07:00",
+      "reason": "Technical draft complete: 6204 words, four proposal chapters, all 9 metric rows verified against official JSON, 3 linked charts, 10 references. Detailed M6 plan requires actual team review; no independent confirmation yet. M6-04 slide HTML and script prepared, but rehearsal and M6-05 member sign-off pending."
     }
   ],
   "milestones": {
