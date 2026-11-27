@@ -125,6 +125,31 @@
       "status": "done",
       "at": "2026-11-28T00:04:00+07:00",
       "evidence": "app.py with real AST/APTED R1-R3 backend; Streamlit 1.67.0 localhost health and app HTTP 200, 8 app/input tests PASS, full 98/98 unittest PASS; source never executed. See docs/KET_QUA_M3.md."
+    },
+    "M4-01": {
+      "status": "done",
+      "at": "2026-11-28T00:11:02+07:00",
+      "evidence": "Validation 156 pairs x 8=1248 scores, all ok, pair IDs/labels exact, 6 unit tests PASS; 333 exact APTED calls, 915 exact ordered-tree cache hits; no test scoring. results/m4/ast_validation.json."
+    },
+    "M4-02": {
+      "status": "done",
+      "at": "2026-11-28T00:11:02+07:00",
+      "evidence": "Java Temurin 17.0.20.1, JPlag 4.3.0 official JAR pinned SHA; real Python3 AVG report 109 submissions 5886 comparisons; all 156 requested pairs scored, no failures, zero vs missing report test PASS. results/m4/jplag_validation.json."
+    },
+    "M4-03": {
+      "status": "done",
+      "at": "2026-11-28T00:11:45+07:00",
+      "evidence": "8/8 metric unit tests pass: exact confusion matrix, P/R/F1/FPR, undefined denominator null, missing coverage, multi-rule recall, invalid labels/duplicate IDs and common cohort."
+    },
+    "M4-04": {
+      "status": "done",
+      "at": "2026-11-28T00:14:01+07:00",
+      "evidence": "Nine validation-only thresholds selected by exact max F1/min FPR/max threshold; 4 threshold tests pass; repeat produces same values and score fingerprint. threshold_lock.json verified code/data hashes and code commit 0311357."
+    },
+    "M4-05": {
+      "status": "done",
+      "at": "2026-11-28T00:15:19+07:00",
+      "evidence": "Two full validation runs: all 9 methods score all 156 pairs; exact same score/label/log fingerprint and thresholds/metrics; 117/117 unittest PASS; code, JAR, manifest lock verified. docs/KET_QUA_SO_BO.md and results/m4/reproducibility.json; test not scored; independent team review pending."
     }
   },
   "history": [
@@ -413,6 +438,67 @@
       "event": "milestone_sealed",
       "date": "2026-11-28T00:04:01+07:00",
       "evidence": "Technical acceptance: manifest 152 originals, 396+396 pairs after split, 180 hard negatives, 18/6/6 family split, exact reproducibility and validator PASS; 98/98 tests, Streamlit local HTTP 200 and AppTest PASS. docs/KET_QUA_M3.md; independent human review pending."
+    },
+    {
+      "task": "M4-01",
+      "event": "started",
+      "date": "2026-11-28T00:06:27+07:00"
+    },
+    {
+      "task": "M4-01",
+      "event": "completed",
+      "date": "2026-11-28T00:11:02+07:00",
+      "evidence": "Validation 156 pairs x 8=1248 scores, all ok, pair IDs/labels exact, 6 unit tests PASS; 333 exact APTED calls, 915 exact ordered-tree cache hits; no test scoring. results/m4/ast_validation.json."
+    },
+    {
+      "task": "M4-02",
+      "event": "started",
+      "date": "2026-11-28T00:11:02+07:00"
+    },
+    {
+      "task": "M4-02",
+      "event": "completed",
+      "date": "2026-11-28T00:11:02+07:00",
+      "evidence": "Java Temurin 17.0.20.1, JPlag 4.3.0 official JAR pinned SHA; real Python3 AVG report 109 submissions 5886 comparisons; all 156 requested pairs scored, no failures, zero vs missing report test PASS. results/m4/jplag_validation.json."
+    },
+    {
+      "task": "M4-03",
+      "event": "started",
+      "date": "2026-11-28T00:11:03+07:00"
+    },
+    {
+      "task": "M4-03",
+      "event": "completed",
+      "date": "2026-11-28T00:11:45+07:00",
+      "evidence": "8/8 metric unit tests pass: exact confusion matrix, P/R/F1/FPR, undefined denominator null, missing coverage, multi-rule recall, invalid labels/duplicate IDs and common cohort."
+    },
+    {
+      "task": "M4-04",
+      "event": "started",
+      "date": "2026-11-28T00:11:45+07:00"
+    },
+    {
+      "task": "M4-04",
+      "event": "completed",
+      "date": "2026-11-28T00:14:01+07:00",
+      "evidence": "Nine validation-only thresholds selected by exact max F1/min FPR/max threshold; 4 threshold tests pass; repeat produces same values and score fingerprint. threshold_lock.json verified code/data hashes and code commit 0311357."
+    },
+    {
+      "task": "M4-05",
+      "event": "started",
+      "date": "2026-11-28T00:14:02+07:00"
+    },
+    {
+      "task": "M4-05",
+      "event": "completed",
+      "date": "2026-11-28T00:15:19+07:00",
+      "evidence": "Two full validation runs: all 9 methods score all 156 pairs; exact same score/label/log fingerprint and thresholds/metrics; 117/117 unittest PASS; code, JAR, manifest lock verified. docs/KET_QUA_SO_BO.md and results/m4/reproducibility.json; test not scored; independent team review pending."
+    },
+    {
+      "task": "M4",
+      "event": "milestone_sealed",
+      "date": "2026-11-28T00:15:20+07:00",
+      "evidence": "Technical acceptance: 5/5 tasks, 8 AST + actual JPlag, validation-only 156 common pairs, 117 tests PASS, repeat identical scores/metrics, frozen threshold_lock.json and code checkpoint 0311357, report and limitations. No test scoring or administrative approval claimed."
     }
   ],
   "milestones": {
@@ -431,6 +517,10 @@
     "M3": {
       "at": "2026-11-28T00:04:01+07:00",
       "evidence": "Technical acceptance: manifest 152 originals, 396+396 pairs after split, 180 hard negatives, 18/6/6 family split, exact reproducibility and validator PASS; 98/98 tests, Streamlit local HTTP 200 and AppTest PASS. docs/KET_QUA_M3.md; independent human review pending."
+    },
+    "M4": {
+      "at": "2026-11-28T00:15:20+07:00",
+      "evidence": "Technical acceptance: 5/5 tasks, 8 AST + actual JPlag, validation-only 156 common pairs, 117 tests PASS, repeat identical scores/metrics, frozen threshold_lock.json and code checkpoint 0311357, report and limitations. No test scoring or administrative approval claimed."
     }
   }
 }

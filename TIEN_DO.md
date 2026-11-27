@@ -3,8 +3,8 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 25/40 đầu việc (62% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
-**Mốc bàn giao được xác nhận: 4/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
+**Hoàn thành: 30/40 đầu việc (75% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
+**Mốc bàn giao được xác nhận: 5/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@
 | M1 — Mô đun AST gốc + APTED hoàn chỉnh | 12/2026 | Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn. | **5/5** | Đã xác nhận |
 | M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **6/6** | Đã xác nhận |
 | M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **6/6** | Đã xác nhận |
-| M4 — Thực nghiệm sơ bộ và JPlag đối chứng | 03/2027 | Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation. | **0/5** | Chưa đạt |
+| M4 — Thực nghiệm sơ bộ và JPlag đối chứng | 03/2027 | Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation. | **5/5** | Đã xác nhận |
 | M5 — Thực nghiệm chính thức và phân tích | 04/2027 | Bảng số liệu tái lập được, đủ chỉ số đánh giá, thời gian chạy, lỗi FP/FN và đóng góp R1–R3. | **0/5** | Chưa đạt |
 | M6 — Hoàn thiện sản phẩm và nghiệm thu | 05/2027 | Repo, hướng dẫn, demo, báo cáo, slide và quy trình tái lập được nhóm tự chạy và giải thích. | **0/5** | Chưa đạt |
 
@@ -211,26 +211,33 @@
 - Ngưỡng và phiên bản thư viện được khóa bằng validation trước test
 - Chạy lại thí nghiệm sơ bộ cho kết quả đúng định dạng và không sai nhãn
 
-- [ ] **M4-01 — Pipeline cho AST gốc, R1, R2, R3, full và ablation** · Chưa làm · Phụ trách: Huân + AI
+**Đã xác nhận mốc:** Technical acceptance: 5/5 tasks, 8 AST + actual JPlag, validation-only 156 common pairs, 117 tests PASS, repeat identical scores/metrics, frozen threshold_lock.json and code checkpoint 0311357, report and limitations. No test scoring or administrative approval claimed.
+
+- [x] **M4-01 — Pipeline cho AST gốc, R1, R2, R3, full và ablation** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** 8 cấu hình AST, lưu điểm và log cho cùng các cặp dữ liệu
   - **Nghiệm thu:** AST gốc, R1, R2, R3, full, bỏ R1, bỏ R2, bỏ R3 chạy cùng dữ liệu, cùng cách gán nhãn AST/chi phí, chỉ khác bật tắt quy tắc
   - **Điều kiện trước:** M2-06, M3-05
-- [ ] **M4-02 — Tích hợp và cố định phiên bản JPlag** · Chưa làm · Phụ trách: Huân + AI
+  - **Bằng chứng (2026-11-28T00:11:02+07:00):** Validation 156 pairs x 8=1248 scores, all ok, pair IDs/labels exact, 6 unit tests PASS; 333 exact APTED calls, 915 exact ordered-tree cache hits; no test scoring. results/m4/ast_validation.json.
+- [x] **M4-02 — Tích hợp và cố định phiên bản JPlag** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** Wrapper JPlag và log trường hợp không đủ điều kiện
   - **Nghiệm thu:** Kiểm tra phiên bản Java/JPlag; đóng gói mỗi hàm thành bài nộp độc lập; log số ca đủ/không đủ đầu vào; dùng cùng nhãn, so chỉ số chung chứ không so thang điểm thô
   - **Điều kiện trước:** M3-05
-- [ ] **M4-03 — Tính Precision, Recall, F1, FPR và thời gian** · Chưa làm · Phụ trách: Tín + AI
+  - **Bằng chứng (2026-11-28T00:11:02+07:00):** Java Temurin 17.0.20.1, JPlag 4.3.0 official JAR pinned SHA; real Python3 AVG report 109 submissions 5886 comparisons; all 156 requested pairs scored, no failures, zero vs missing report test PASS. results/m4/jplag_validation.json.
+- [x] **M4-03 — Tính Precision, Recall, F1, FPR và thời gian** · Đã hoàn thành · Phụ trách: Tín + AI
   - **Bàn giao:** Mô đun metrics với kiểm thử
   - **Nghiệm thu:** Có confusion matrix TP/FP/FN/TN, Precision, Recall, F1, FPR=FP/(FP+TN); xử lý mẫu số 0, Recall theo từng nhóm R1–R3 và số cặp có thể đánh giá
   - **Điều kiện trước:** M4-01, M4-02
-- [ ] **M4-04 — Chọn ngưỡng riêng trên tập validation** · Chưa làm · Phụ trách: Tín + AI
+  - **Bằng chứng (2026-11-28T00:11:45+07:00):** 8/8 metric unit tests pass: exact confusion matrix, P/R/F1/FPR, undefined denominator null, missing coverage, multi-rule recall, invalid labels/duplicate IDs and common cohort.
+- [x] **M4-04 — Chọn ngưỡng riêng trên tập validation** · Đã hoàn thành · Phụ trách: Tín + AI
   - **Bàn giao:** Ngưỡng/phương án được cố định trước test
   - **Nghiệm thu:** Không dùng nhãn test để chọn ngưỡng hoặc cấu hình
   - **Điều kiện trước:** M4-03
-- [ ] **M4-05 — Chạy thử end-to-end và tái lập kết quả sơ bộ** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bằng chứng (2026-11-28T00:14:01+07:00):** Nine validation-only thresholds selected by exact max F1/min FPR/max threshold; 4 threshold tests pass; repeat produces same values and score fingerprint. threshold_lock.json verified code/data hashes and code commit 0311357.
+- [x] **M4-05 — Chạy thử end-to-end và tái lập kết quả sơ bộ** · Đã hoàn thành · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Log chạy thử, seed/versions, checklist lỗi
   - **Nghiệm thu:** Tái chạy pipeline trên dữ liệu validation và ghi phiên bản, seed, số cặp, tỷ lệ thiếu dữ liệu, kết quả; khóa kế hoạch test trước khi mở test; JPlag thất bại thì ghi thật
   - **Điều kiện trước:** M4-04, M3-06
+  - **Bằng chứng (2026-11-28T00:15:19+07:00):** Two full validation runs: all 9 methods score all 156 pairs; exact same score/label/log fingerprint and thresholds/metrics; 117/117 unittest PASS; code, JAR, manifest lock verified. docs/KET_QUA_SO_BO.md and results/m4/reproducibility.json; test not scored; independent team review pending.
 
 ### M5 — Thực nghiệm chính thức và phân tích (04/2027)
 

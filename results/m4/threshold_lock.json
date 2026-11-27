@@ -1,0 +1,89 @@
+{
+  "apted": "1.0.3",
+  "ast_configurations": {
+    "AST": [],
+    "Full": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "No_R1": [
+      "R2",
+      "R3"
+    ],
+    "No_R2": [
+      "R1",
+      "R3"
+    ],
+    "No_R3": [
+      "R1",
+      "R2"
+    ],
+    "R1": [
+      "R1"
+    ],
+    "R2": [
+      "R2"
+    ],
+    "R3": [
+      "R3"
+    ]
+  },
+  "code_commit": "03113577d7bb842cb06c208f2099eea3f2577c3c",
+  "code_sha256": {
+    "ast_clone/baseline.py": "04b853b21ef64ddab4152550b84e107644eed971cb5ce1b18bf1adc24e4401c5",
+    "ast_clone/matcher.py": "a41cc2c7332f0f3d2d749fb78d4b695e3b3106011f64c014df06af41a700e7ee",
+    "ast_clone/normalizer.py": "a0269cc9777ead39bc37ff60713b58b8c599c25c32d8b4f1377c1eb183e1237c",
+    "ast_clone/parser.py": "4f024eeebdbf51c2d72d75da70aa61b7e26d86dad8194d3e3f99025a0180b3a5",
+    "ast_clone/rules.py": "c6bfa358e8eed3f38c636bfa4b4949c8673a49e527ce4e55d5c40ff04018f7ad",
+    "ast_clone/tree.py": "81b3f2249d4038fe515d0f047a362f1fef2ff16574280814fa42dcff3ced9db0",
+    "experiments/evaluation_data.py": "c349c6c1e9962afb1f5f2ed1fd06917028dce57afedd119b209196f3f743d0ba",
+    "experiments/metrics.py": "04be7aab7395e2c04c893793fb3bf6747b4ac4eebe2096b1f208ddb5afe92c3b",
+    "experiments/run_ast_variants.py": "0decd294ab4ba1b734708584106a780c38c4acb9ff4b5d5d20111ec2b324799d",
+    "experiments/run_jplag.py": "56148214070eb6b5ab5538e8f570da913bc09592150ff6dc6d4121c53d97f4b8",
+    "experiments/select_thresholds.py": "8697b0702ec58cda42263a0d4a031096a216cf223f02cf892e06857216a72d64"
+  },
+  "comparison_policy": "own eligible calibration; report both own and all-method common cohorts",
+  "cost": "unit",
+  "dataset_sha256": "b2d332d2be2aad13b93321ab8d9a18efbf886b65753e94ef3149185a9e81e36a",
+  "formula": "1-d/(n+m-1)",
+  "jplag": {
+    "clustering": false,
+    "jar_sha256": "85925b179d6626f1e2d5ff1ce269e636f33a392a8b66e51cc8cf90a383021049",
+    "java": "openjdk version \"17.0.20.1\" 2026-08-18\nOpenJDK Runtime Environment Temurin-17.0.20.1+1 (build 17.0.20.1+1)\nOpenJDK 64-Bit Server VM Temurin-17.0.20.1+1 (build 17.0.20.1+1, mixed mode, sharing)",
+    "language": "python3",
+    "metric": "AVG",
+    "min_tokens": 3,
+    "report_cutoff": 0,
+    "report_limit": -1,
+    "version": "4.3.0"
+  },
+  "prediction": "score >= threshold",
+  "protocol": "validation-max-f1-then-min-fpr-then-max-threshold-v1",
+  "python": "3.14.7",
+  "rule_schema": "rules-v1",
+  "schema": "m4-lock-v1",
+  "seed": 20261127,
+  "selection_split": "validation",
+  "test_protocol": "M5 only after verifying data/code/env hashes; no threshold/config retuning; null scores excluded and coverage reported; report own and common eligible cohorts. Separate uncached timing benchmark.",
+  "thresholds": {
+    "AST": 0.9196787148594378,
+    "Full": 1.0,
+    "JPlag": 0.5714285714285714,
+    "No_R1": 0.9357429718875502,
+    "No_R2": 0.971671388101983,
+    "No_R3": 0.9196787148594378,
+    "R1": 0.9196787148594378,
+    "R2": 0.9196787148594378,
+    "R3": 0.9357429718875502
+  },
+  "tie_break": [
+    "max F1",
+    "min FPR",
+    "max threshold"
+  ],
+  "tree_schema": "ast-fields-v1",
+  "validation_pair_ids_sha256": "11e3ac9a6125dcb5192c416a43ffce83ef6f99c45629f8ff3bc84e1b15548a4d",
+  "validation_score_sha256": "32f859f9ec06df882a50fc26c6f11675d770c213cb1ca60ad15177430b2ea3e1",
+  "zero_denominator": "null"
+}

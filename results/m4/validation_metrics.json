@@ -1,0 +1,890 @@
+{
+  "common_ids_sha256": "11e3ac9a6125dcb5192c416a43ffce83ef6f99c45629f8ff3bc84e1b15548a4d",
+  "common_pairs": 156,
+  "metadata": {
+    "apted": "1.0.3",
+    "dataset_sha256": "b2d332d2be2aad13b93321ab8d9a18efbf886b65753e94ef3149185a9e81e36a",
+    "machine": "AMD64",
+    "pair_ids_sha256": "11e3ac9a6125dcb5192c416a43ffce83ef6f99c45629f8ff3bc84e1b15548a4d",
+    "platform": "Windows-10-10.0.19044-SP0",
+    "python": "3.14.7",
+    "seed": 20261127,
+    "split": "validation"
+  },
+  "metrics": {
+    "AST": {
+      "common_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 787.7849448718268,
+          "measured_pairs": 156,
+          "median": 684.8217000001569,
+          "sum": 122894.45140000498
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "eligible_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 787.7849448718268,
+          "measured_pairs": 156,
+          "median": 684.8217000001569,
+          "sum": 122894.45140000498
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "threshold": 0.9196787148594378
+    },
+    "Full": {
+      "common_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 53.9033038461849,
+          "measured_pairs": 156,
+          "median": 4.319099999975151,
+          "sum": 8408.915400004844
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "eligible_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 53.9033038461849,
+          "measured_pairs": 156,
+          "median": 4.319099999975151,
+          "sum": 8408.915400004844
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "threshold": 1.0
+    },
+    "JPlag": {
+      "common_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 0.88,
+        "fn": 1,
+        "fp": 20,
+        "fpr": 0.2564102564102564,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 0.7938144329896907,
+        "recall": 0.9871794871794872,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 0.9714285714285714,
+            "total": 35,
+            "tp": 34
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 0.9285714285714286,
+            "total": 14,
+            "tp": 13
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 0.9722222222222222,
+            "total": 36,
+            "tp": 35
+          }
+        },
+        "timing_ms": {
+          "mean": null,
+          "measured_pairs": 0,
+          "median": null,
+          "sum": null
+        },
+        "tn": 58,
+        "total": 156,
+        "tp": 77
+      },
+      "eligible_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 0.88,
+        "fn": 1,
+        "fp": 20,
+        "fpr": 0.2564102564102564,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 0.7938144329896907,
+        "recall": 0.9871794871794872,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 0.9714285714285714,
+            "total": 35,
+            "tp": 34
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 0.9285714285714286,
+            "total": 14,
+            "tp": 13
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 0.9722222222222222,
+            "total": 36,
+            "tp": 35
+          }
+        },
+        "timing_ms": {
+          "mean": null,
+          "measured_pairs": 0,
+          "median": null,
+          "sum": null
+        },
+        "tn": 58,
+        "total": 156,
+        "tp": 77
+      },
+      "threshold": 0.5714285714285714
+    },
+    "No_R1": {
+      "common_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 27.47905320510514,
+          "measured_pairs": 156,
+          "median": 3.785099999731756,
+          "sum": 4286.732299996402
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "eligible_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 27.47905320510514,
+          "measured_pairs": 156,
+          "median": 3.785099999731756,
+          "sum": 4286.732299996402
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "threshold": 0.9357429718875502
+    },
+    "No_R2": {
+      "common_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 31.337908333322655,
+          "measured_pairs": 156,
+          "median": 4.00069999977859,
+          "sum": 4888.713699998334
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "eligible_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 31.337908333322655,
+          "measured_pairs": 156,
+          "median": 4.00069999977859,
+          "sum": 4888.713699998334
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "threshold": 0.971671388101983
+    },
+    "No_R3": {
+      "common_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 4.2607673077059305,
+          "measured_pairs": 156,
+          "median": 4.042499999741267,
+          "sum": 664.6797000021252
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "eligible_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 4.2607673077059305,
+          "measured_pairs": 156,
+          "median": 4.042499999741267,
+          "sum": 664.6797000021252
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "threshold": 0.9196787148594378
+    },
+    "R1": {
+      "common_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 273.49399807698296,
+          "measured_pairs": 156,
+          "median": 5.99789999978384,
+          "sum": 42665.06370000934
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "eligible_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 273.49399807698296,
+          "measured_pairs": 156,
+          "median": 5.99789999978384,
+          "sum": 42665.06370000934
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "threshold": 0.9196787148594378
+    },
+    "R2": {
+      "common_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 185.4459705128379,
+          "measured_pairs": 156,
+          "median": 4.222200000185694,
+          "sum": 28929.571400002715
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "eligible_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 185.4459705128379,
+          "measured_pairs": 156,
+          "median": 4.222200000185694,
+          "sum": 28929.571400002715
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "threshold": 0.9196787148594378
+    },
+    "R3": {
+      "common_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 331.77712820516274,
+          "measured_pairs": 156,
+          "median": 6.868250000025,
+          "sum": 51757.23200000539
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "eligible_cohort": {
+        "coverage": 1.0,
+        "eligible": 156,
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "missing": 0,
+        "missing_negative": 0,
+        "missing_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_by_rule": {
+          "R1": {
+            "eligible": 35,
+            "recall": 1.0,
+            "total": 35,
+            "tp": 35
+          },
+          "R2": {
+            "eligible": 14,
+            "recall": 1.0,
+            "total": 14,
+            "tp": 14
+          },
+          "R3": {
+            "eligible": 36,
+            "recall": 1.0,
+            "total": 36,
+            "tp": 36
+          }
+        },
+        "timing_ms": {
+          "mean": 331.77712820516274,
+          "measured_pairs": 156,
+          "median": 6.868250000025,
+          "sum": 51757.23200000539
+        },
+        "tn": 78,
+        "total": 156,
+        "tp": 78
+      },
+      "threshold": 0.9357429718875502
+    }
+  },
+  "protocol": "validation-max-f1-then-min-fpr-then-max-threshold-v1",
+  "run_metadata": {
+    "ast_validation.json": {
+      "apted": "1.0.3",
+      "configurations": {
+        "AST": [],
+        "Full": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "No_R1": [
+          "R2",
+          "R3"
+        ],
+        "No_R2": [
+          "R1",
+          "R3"
+        ],
+        "No_R3": [
+          "R1",
+          "R2"
+        ],
+        "R1": [
+          "R1"
+        ],
+        "R2": [
+          "R2"
+        ],
+        "R3": [
+          "R3"
+        ]
+      },
+      "cost": "unit",
+      "dataset_sha256": "b2d332d2be2aad13b93321ab8d9a18efbf886b65753e94ef3149185a9e81e36a",
+      "elapsed_ms": 67169.5733000006,
+      "formula": "1-d/(n+m-1)",
+      "machine": "AMD64",
+      "pair_ids_sha256": "11e3ac9a6125dcb5192c416a43ffce83ef6f99c45629f8ff3bc84e1b15548a4d",
+      "platform": "Windows-10-10.0.19044-SP0",
+      "python": "3.14.7",
+      "rule_schema": "rules-v1",
+      "seed": 20261127,
+      "split": "validation",
+      "timing_scope": "per pair/config parse + preparation + APTED or exact same-tree-pair cache lookup; parallel wall timing not benchmark",
+      "tree_schema": "ast-fields-v1",
+      "workers": 4
+    },
+    "jplag_validation.json": {
+      "apted": "1.0.3",
+      "clustering": false,
+      "dataset_sha256": "b2d332d2be2aad13b93321ab8d9a18efbf886b65753e94ef3149185a9e81e36a",
+      "download_url": "https://github.com/jplag/JPlag/releases/download/v4.3.0/jplag-4.3.0-jar-with-dependencies.jar",
+      "elapsed_ms": 51136.85960000021,
+      "eligible_pairs": 156,
+      "failed_submissions": [],
+      "jar_sha256": "85925b179d6626f1e2d5ff1ce269e636f33a392a8b66e51cc8cf90a383021049",
+      "java": "openjdk version \"17.0.20.1\" 2026-08-18\nOpenJDK Runtime Environment Temurin-17.0.20.1+1 (build 17.0.20.1+1)\nOpenJDK 64-Bit Server VM Temurin-17.0.20.1+1 (build 17.0.20.1+1, mixed mode, sharing)",
+      "jplag_execution_ms": 181,
+      "jplag_version": "4.3.0",
+      "language": "python3",
+      "machine": "AMD64",
+      "min_tokens": 3,
+      "missing_pairs": 0,
+      "pair_ids_sha256": "11e3ac9a6125dcb5192c416a43ffce83ef6f99c45629f8ff3bc84e1b15548a4d",
+      "platform": "Windows-10-10.0.19044-SP0",
+      "python": "3.14.7",
+      "report_cutoff": 0,
+      "report_limit": -1,
+      "reported_comparisons": 5886,
+      "returncode": 0,
+      "seed": 20261127,
+      "similarity_metric": "AVG",
+      "split": "validation",
+      "submission_count": 109,
+      "timing_scope": "batch JVM + parse + all-pairs comparison + report; not per-pair AST timing",
+      "total_comparisons": 5886
+    }
+  },
+  "stable_score_sha256": "32f859f9ec06df882a50fc26c6f11675d770c213cb1ca60ad15177430b2ea3e1",
+  "thresholds": {
+    "AST": 0.9196787148594378,
+    "Full": 1.0,
+    "JPlag": 0.5714285714285714,
+    "No_R1": 0.9357429718875502,
+    "No_R2": 0.971671388101983,
+    "No_R3": 0.9196787148594378,
+    "R1": 0.9196787148594378,
+    "R2": 0.9196787148594378,
+    "R3": 0.9357429718875502
+  }
+}

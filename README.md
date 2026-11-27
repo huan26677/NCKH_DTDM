@@ -55,7 +55,7 @@ tests/              Kiểm thử tự động
 docs/               Kế hoạch và ghi chú nghiên cứu
 ```
 
-Hiện có: parser, chuyển cây AST có thứ tự, APTED unit cost, điểm tương đồng baseline, R1–R3 có điều kiện, CLI, bộ dữ liệu dataset-v1 và giao diện Streamlit. Chưa có: pipeline thực nghiệm M4, JPlag, ngưỡng phân loại và kết quả test chính thức. Tiến độ chính thức xem `TIEN_DO.md`.
+Hiện có: parser, AST/APTED, R1–R3, CLI, dataset-v1, Streamlit, pipeline 8 cấu hình AST + JPlag, metrics và ngưỡng validation đã khóa. Chưa có kết quả test chính thức M5. Tiến độ chính thức xem `TIEN_DO.md`.
 
 ## Chuẩn hóa M2
 
@@ -89,3 +89,16 @@ Mở http://127.0.0.1:8501 trên máy dự án. Chọn dán mã hoặc tải hai
 ```
 
 Không tự tái chia/thay manifest sau khi khóa thí nghiệm. Tập test chỉ dùng M5 sau khi đã khóa ngưỡng theo validation tại M4. Dữ liệu chủ yếu là synthetic; CPython ít, tập test có cặp dương CPython nhưng không có cặp âm tương thích; không suy rộng kết quả sang toàn bộ mã thực tế. Nhóm cần rà soát nhãn độc lập trước công bố.
+
+## Thực nghiệm sơ bộ M4
+
+Đã khóa kết quả trên 156 cặp validation; xem [biên bản](docs/KET_QUA_SO_BO.md), `results/m4/validation_metrics.json` và `results/m4/threshold_lock.json`. JPlag 4.3.0 dùng Java Temurin 17.0.20.1, JAR tại `.local-tools/jplag-4.3.0-jar-with-dependencies.jar` (tải bản phát hành chính thức, xác minh SHA256 trong biên bản). Không upload source. Để chạy lại, dùng thư mục repeat, không ghi đè khóa:
+
+```powershell
+.\.venv\Scripts\python.exe -m experiments.run_ast_variants --workers 4 --output results/m4/repeat/ast_validation.json
+.\.venv\Scripts\python.exe -m experiments.run_jplag --output results/m4/repeat/jplag_validation.json
+.\.venv\Scripts\python.exe -m experiments.select_thresholds --input results/m4/repeat --output results/m4/repeat/validation_metrics.json
+.\.venv\Scripts\python.exe -m unittest discover -s tests -q
+```
+
+Runner M4 chỉ hỗ trợ train/validation; test được giữ cho M5. Kiểm tra hash/phiên bản và tái sử dụng threshold đầy đủ, không chọn lại trên test. AST gốc và Full đều đạt F1 1 trên validation; không kết luận R1–R3 cải thiện F1 hoặc tổng quát hóa từ đó.
