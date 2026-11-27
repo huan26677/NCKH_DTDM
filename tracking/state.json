@@ -175,6 +175,15 @@
       "status": "done",
       "at": "2026-11-28T00:23:17+07:00",
       "evidence": "docs/THAO_LUAN_KET_QUA.md answers RQ1-RQ3 using frozen test results, ablation, four real error examples and 54 uncached timings; 3 source-derived SVG charts validated as XML; official fingerprint, lock and timing provenance verified; 124/124 tests passed."
+    },
+    "M6-01": {
+      "status": "done",
+      "at": "2026-11-28T00:32:11+07:00",
+      "evidence": "Real browser R3 demo TED 4->0, score 0.9604->1.0000; UI R1/R2/R3 selector, AST dumps, no execution, invalid size/encoding tests; 127/127 unittest passed. File picker not manually exercised; upload adapter tested."
+    },
+    "M6-02": {
+      "status": "doing",
+      "at": "2026-11-28T00:32:11+07:00"
     }
   },
   "history": [
@@ -585,6 +594,22 @@
       "event": "milestone_sealed",
       "date": "2026-11-28T00:23:18+07:00",
       "evidence": "Internal technical acceptance: five tasks completed; frozen M4 lock and 174 test pairs, all nine methods scored; metrics, ablation, FP/FN, uncached timing and charts traceable to raw artifacts; 124/124 tests passed. Independent human label review and full holdout rerun not yet performed; no administrative approval claimed."
+    },
+    {
+      "task": "M6-01",
+      "event": "started",
+      "date": "2026-11-28T00:30:03+07:00"
+    },
+    {
+      "task": "M6-01",
+      "event": "completed",
+      "date": "2026-11-28T00:32:11+07:00",
+      "evidence": "Real browser R3 demo TED 4->0, score 0.9604->1.0000; UI R1/R2/R3 selector, AST dumps, no execution, invalid size/encoding tests; 127/127 unittest passed. File picker not manually exercised; upload adapter tested."
+    },
+    {
+      "task": "M6-02",
+      "event": "started",
+      "date": "2026-11-28T00:32:11+07:00"
     }
   ],
   "milestones": {

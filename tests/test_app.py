@@ -77,3 +77,22 @@ class AppTests(unittest.TestCase):
         app.run()
         self.assertEqual(self.compare(app), ["0", "1.0000", "0", "1.0000"])
         self.assertTrue(len(app.dataframe) >= 2)
+
+    def test_all_demo_rules(self):
+        for rule in ("R1", "R2", "R3"):
+            with self.subTest(rule=rule):
+                app = self.fresh()
+                app.selectbox(key="function_A")  # confirm function selector present
+                next(s for s in app.selectbox if s.label == "Mẫu minh họa").set_value(rule).run()
+                self.assertEqual(self.compare(app)[2:], ["0", "1.0000"])
+
+    def test_too_large_tree_reports_error(self):
+        app = self.fresh()
+        app.text_area[0].set_value("def f():\n" + "    pass\n" * 1501).run()
+        app.button[0].click().run()
+        self.assertEqual(len(app.exception), 0)
+        self.assertGreater(len(app.error), 0)
+
+    def test_invalid_encoding(self):
+        with self.assertRaises((SyntaxError, UnicodeError, LookupError)):
+            decode_upload("bad.py", b"# coding: unknown-encoding\npass\n")

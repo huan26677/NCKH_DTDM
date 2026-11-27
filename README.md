@@ -55,7 +55,7 @@ tests/              Kiểm thử tự động
 docs/               Kế hoạch và ghi chú nghiên cứu
 ```
 
-Hiện có: parser, AST/APTED, R1–R3, CLI, dataset-v1, Streamlit, pipeline 8 cấu hình AST + JPlag, metrics và ngưỡng validation đã khóa. Chưa có kết quả test chính thức M5. Tiến độ chính thức xem `TIEN_DO.md`.
+Hiện có: parser, AST/APTED, R1–R3, CLI, dataset-v1, Streamlit, pipeline 8 cấu hình AST + JPlag, metrics và ngưỡng validation đã khóa, kết quả test M5. Tiến độ chính thức xem `TIEN_DO.md`.
 
 ## Chuẩn hóa M2
 
@@ -76,7 +76,7 @@ Demo không truyền tệp mặc định thử từng rule riêng; với hai t�
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Mở http://127.0.0.1:8501 trên máy dự án. Chọn dán mã hoặc tải hai tệp .py, chọn hàm cấp tệp theo tên duy nhất, bật/tắt R1–R3 rồi bấm **So sánh hai hàm**. Demo mặc định dùng cặp fixture R3 từ examples, không lấy tập test. Hai bảng TED/similarity trước/sau và mã/log chuẩn hóa dùng backend thật. App chỉ nghe loopback, tắt telemetry, không thực thi mã nhập và không kết luận đạo văn. Dừng server bằng Ctrl+C.
+Mở http://127.0.0.1:8501 trên máy dự án. Chọn dán mã hoặc tải hai tệp .py, chọn hàm cấp tệp theo tên duy nhất, bật/tắt R1–R3 rồi bấm **So sánh hai hàm**. Chọn mẫu R1/R2/R3 ở sidebar (đổi mẫu thay nội dung ô dán, không thay file tải). Demo dùng fixture từ examples, không lấy tập test. Hai bảng TED/similarity trước/sau, mã/log chuẩn hóa và cây cú pháp Python dạng văn bản dùng backend thật. App chỉ nghe loopback, tắt telemetry, không thực thi mã nhập và không kết luận đạo văn. Dừng server bằng Ctrl+C. Ngưỡng nghiên cứu đã khóa ở M4; giao diện không áp ngưỡng để kết luận đạo văn.
 
 `data/manifest.json` chứa 152 original, 396 variant, 792 cặp (396 dương/396 âm, 180 hard) và 30 nhóm nguồn gốc. 144 original là mẫu thuật toán có AI hỗ trợ, 8 excerpt CPython 3.14.7 đã đối chiếu nguồn và có giấy phép tại `data/licenses`. Train/validation/test chia nhóm 18/6/6 trước sinh lại cặp âm. Mã tạo dữ liệu ở `experiments/corpus.py`, `experiments/generate_pairs.py`, `experiments/negative_pairs.py`; nhãn không dùng matcher hoặc normalizer. Xem [schema](docs/DATASET_SCHEMA.md), [cặp âm](docs/NEGATIVE_PAIRS.md), [rà soát nhãn](docs/RA_SOAT_NHAN_M3.md).
 
@@ -102,3 +102,7 @@ Không tự tái chia/thay manifest sau khi khóa thí nghiệm. Tập test ch�
 ```
 
 Runner M4 chỉ hỗ trợ train/validation; test được giữ cho M5. Kiểm tra hash/phiên bản và tái sử dụng threshold đầy đủ, không chọn lại trên test. AST gốc và Full đều đạt F1 1 trên validation; không kết luận R1–R3 cải thiện F1 hoặc tổng quát hóa từ đó.
+
+## Kết quả chính thức M5
+
+174 cặp test, 87 dương/87 âm. AST gốc F1 94.55%, Full 100%, JPlag 69.52%; chỉ trong corpus đã khóa, không phải cam kết phát hiện hoàn hảo. Xem [thảo luận RQ1–RQ3](docs/THAO_LUAN_KET_QUA.md), [phân tích lỗi](docs/PHAN_TICH_LOI.md), `results/official_results.json`, `results/ablation.csv`, `results/timing.csv` và `results/figures/`. Không ghi đè các kết quả chính thức. Hướng dẫn tái lập trong bản sao riêng: [TAI_LAP.md](docs/TAI_LAP.md).
