@@ -1,0 +1,5613 @@
+{
+  "cases": [
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-0b25d1a3ef911109f0e97c3a",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=7",
+      "left_id": "S-clamp_lower-7",
+      "left_source": "def solve(x, y):\n    if x+y < -7:\n        return -7\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "AST",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=7",
+      "right_id": "S-clamp_lower-7-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -7:\n        return x + y\n    else:\n        return -7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [],
+        []
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-1fc03ba27decb03f22ed6911",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=5",
+      "left_id": "S-clamp_lower-5",
+      "left_source": "def solve(x, y):\n    if x+y < -5:\n        return -5\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "AST",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=5",
+      "right_id": "S-clamp_lower-5-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -5:\n        return x + y\n    else:\n        return -5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [],
+        []
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-486bd3093a9d6a9aad02d171",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "AST",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1+R3",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [],
+        []
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1+R3",
+      "witness": null
+    },
+    {
+      "distance": 26,
+      "hard_negative": false,
+      "id": "P-51932bf3e21e70ad126155ce",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "previous calendar month",
+      "left_id": "C-calendar-_prevmonth",
+      "left_source": "def _prevmonth(year, month):\n    if month == 1:\n        return year-1, 12\n    else:\n        return year, month-1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "AST",
+      "reason": null,
+      "right_contract": "previous calendar month",
+      "right_id": "C-calendar-_prevmonth-R1",
+      "right_source": "def _prevmonth(year, month):\n    if not month == 1:\n        return (year, month - 1)\n    else:\n        return (year - 1, 12)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": [
+        [],
+        []
+      ],
+      "score": 0.8790697674418605,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-5fc7e2db9b2a553b5cbfc1a4",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=3",
+      "left_id": "S-clamp_lower-3",
+      "left_source": "def solve(x, y):\n    if x+y < -3:\n        return -3\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "AST",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=3",
+      "right_id": "S-clamp_lower-3-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -3:\n        return x + y\n    else:\n        return -3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [],
+        []
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-7ff4abbefd57a4925d86c5bf",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "AST",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    else:\n        return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [],
+        []
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-978174c5179b41d9be375f58",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=6",
+      "left_id": "S-clamp_lower-6",
+      "left_source": "def solve(x, y):\n    if x+y < -6:\n        return -6\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "AST",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=6",
+      "right_id": "S-clamp_lower-6-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -6:\n        return x + y\n    else:\n        return -6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [],
+        []
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-e4f3c5dd3d41dcff1ee0fb86",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=4",
+      "left_id": "S-clamp_lower-4",
+      "left_source": "def solve(x, y):\n    if x+y < -4:\n        return -4\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "AST",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=4",
+      "right_id": "S-clamp_lower-4-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -4:\n        return x + y\n    else:\n        return -4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [],
+        []
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 26,
+      "hard_negative": false,
+      "id": "P-e573b0b2f77deae623454cb9",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "next calendar month",
+      "left_id": "C-calendar-_nextmonth",
+      "left_source": "def _nextmonth(year, month):\n    if month == 12:\n        return year+1, 1\n    else:\n        return year, month+1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "AST",
+      "reason": null,
+      "right_contract": "next calendar month",
+      "right_id": "C-calendar-_nextmonth-R1",
+      "right_source": "def _nextmonth(year, month):\n    if not month == 12:\n        return (year, month + 1)\n    else:\n        return (year + 1, 1)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": [
+        [],
+        []
+      ],
+      "score": 0.8790697674418605,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-486bd3093a9d6a9aad02d171",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R1",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1+R3",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1+R3",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-0b25d1a3ef911109f0e97c3a",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=7",
+      "left_id": "S-clamp_lower-7",
+      "left_source": "def solve(x, y):\n    if x+y < -7:\n        return -7\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R2",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=7",
+      "right_id": "S-clamp_lower-7-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -7:\n        return x + y\n    else:\n        return -7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-1fc03ba27decb03f22ed6911",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=5",
+      "left_id": "S-clamp_lower-5",
+      "left_source": "def solve(x, y):\n    if x+y < -5:\n        return -5\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R2",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=5",
+      "right_id": "S-clamp_lower-5-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -5:\n        return x + y\n    else:\n        return -5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-486bd3093a9d6a9aad02d171",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R2",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1+R3",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "not_direct_nested_if",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1+R3",
+      "witness": null
+    },
+    {
+      "distance": 26,
+      "hard_negative": false,
+      "id": "P-51932bf3e21e70ad126155ce",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "previous calendar month",
+      "left_id": "C-calendar-_prevmonth",
+      "left_source": "def _prevmonth(year, month):\n    if month == 1:\n        return year-1, 12\n    else:\n        return year, month-1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "R2",
+      "reason": null,
+      "right_contract": "previous calendar month",
+      "right_id": "C-calendar-_prevmonth-R1",
+      "right_source": "def _prevmonth(year, month):\n    if not month == 1:\n        return (year, month - 1)\n    else:\n        return (year - 1, 12)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8790697674418605,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-5fc7e2db9b2a553b5cbfc1a4",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=3",
+      "left_id": "S-clamp_lower-3",
+      "left_source": "def solve(x, y):\n    if x+y < -3:\n        return -3\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R2",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=3",
+      "right_id": "S-clamp_lower-3-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -3:\n        return x + y\n    else:\n        return -3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-7ff4abbefd57a4925d86c5bf",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R2",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    else:\n        return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-978174c5179b41d9be375f58",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=6",
+      "left_id": "S-clamp_lower-6",
+      "left_source": "def solve(x, y):\n    if x+y < -6:\n        return -6\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R2",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=6",
+      "right_id": "S-clamp_lower-6-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -6:\n        return x + y\n    else:\n        return -6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-e4f3c5dd3d41dcff1ee0fb86",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=4",
+      "left_id": "S-clamp_lower-4",
+      "left_source": "def solve(x, y):\n    if x+y < -4:\n        return -4\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R2",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=4",
+      "right_id": "S-clamp_lower-4-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -4:\n        return x + y\n    else:\n        return -4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 26,
+      "hard_negative": false,
+      "id": "P-e573b0b2f77deae623454cb9",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "next calendar month",
+      "left_id": "C-calendar-_nextmonth",
+      "left_source": "def _nextmonth(year, month):\n    if month == 12:\n        return year+1, 1\n    else:\n        return year, month+1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "R2",
+      "reason": null,
+      "right_contract": "next calendar month",
+      "right_id": "C-calendar-_nextmonth-R1",
+      "right_source": "def _nextmonth(year, month):\n    if not month == 12:\n        return (year, month + 1)\n    else:\n        return (year + 1, 1)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8790697674418605,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-0b25d1a3ef911109f0e97c3a",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=7",
+      "left_id": "S-clamp_lower-7",
+      "left_source": "def solve(x, y):\n    if x+y < -7:\n        return -7\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R3",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=7",
+      "right_id": "S-clamp_lower-7-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -7:\n        return x + y\n    else:\n        return -7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-1fc03ba27decb03f22ed6911",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=5",
+      "left_id": "S-clamp_lower-5",
+      "left_source": "def solve(x, y):\n    if x+y < -5:\n        return -5\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R3",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=5",
+      "right_id": "S-clamp_lower-5-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -5:\n        return x + y\n    else:\n        return -5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-486bd3093a9d6a9aad02d171",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R3",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1+R3",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "moved_adjacent_return",
+            "rule": "R3",
+            "status": "applied"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 2,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1+R3",
+      "witness": null
+    },
+    {
+      "distance": 26,
+      "hard_negative": false,
+      "id": "P-51932bf3e21e70ad126155ce",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "previous calendar month",
+      "left_id": "C-calendar-_prevmonth",
+      "left_source": "def _prevmonth(year, month):\n    if month == 1:\n        return year-1, 12\n    else:\n        return year, month-1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "R3",
+      "reason": null,
+      "right_contract": "previous calendar month",
+      "right_id": "C-calendar-_prevmonth-R1",
+      "right_source": "def _prevmonth(year, month):\n    if not month == 1:\n        return (year, month - 1)\n    else:\n        return (year - 1, 12)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8790697674418605,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-5fc7e2db9b2a553b5cbfc1a4",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=3",
+      "left_id": "S-clamp_lower-3",
+      "left_source": "def solve(x, y):\n    if x+y < -3:\n        return -3\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R3",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=3",
+      "right_id": "S-clamp_lower-3-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -3:\n        return x + y\n    else:\n        return -3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-7ff4abbefd57a4925d86c5bf",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R3",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    else:\n        return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-978174c5179b41d9be375f58",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=6",
+      "left_id": "S-clamp_lower-6",
+      "left_source": "def solve(x, y):\n    if x+y < -6:\n        return -6\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R3",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=6",
+      "right_id": "S-clamp_lower-6-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -6:\n        return x + y\n    else:\n        return -6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-e4f3c5dd3d41dcff1ee0fb86",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=4",
+      "left_id": "S-clamp_lower-4",
+      "left_source": "def solve(x, y):\n    if x+y < -4:\n        return -4\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "R3",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=4",
+      "right_id": "S-clamp_lower-4-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -4:\n        return x + y\n    else:\n        return -4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 26,
+      "hard_negative": false,
+      "id": "P-e573b0b2f77deae623454cb9",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "next calendar month",
+      "left_id": "C-calendar-_nextmonth",
+      "left_source": "def _nextmonth(year, month):\n    if month == 12:\n        return year+1, 1\n    else:\n        return year, month+1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "R3",
+      "reason": null,
+      "right_contract": "next calendar month",
+      "right_id": "C-calendar-_nextmonth-R1",
+      "right_source": "def _nextmonth(year, month):\n    if not month == 12:\n        return (year, month + 1)\n    else:\n        return (year + 1, 1)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8790697674418605,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-0b25d1a3ef911109f0e97c3a",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=7",
+      "left_id": "S-clamp_lower-7",
+      "left_source": "def solve(x, y):\n    if x+y < -7:\n        return -7\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R1",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=7",
+      "right_id": "S-clamp_lower-7-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -7:\n        return x + y\n    else:\n        return -7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-1fc03ba27decb03f22ed6911",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=5",
+      "left_id": "S-clamp_lower-5",
+      "left_source": "def solve(x, y):\n    if x+y < -5:\n        return -5\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R1",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=5",
+      "right_id": "S-clamp_lower-5-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -5:\n        return x + y\n    else:\n        return -5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-486bd3093a9d6a9aad02d171",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R1",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1+R3",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "not_direct_nested_if",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "moved_adjacent_return",
+            "rule": "R3",
+            "status": "applied"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 2,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 2,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1+R3",
+      "witness": null
+    },
+    {
+      "distance": 26,
+      "hard_negative": false,
+      "id": "P-51932bf3e21e70ad126155ce",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "previous calendar month",
+      "left_id": "C-calendar-_prevmonth",
+      "left_source": "def _prevmonth(year, month):\n    if month == 1:\n        return year-1, 12\n    else:\n        return year, month-1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "No_R1",
+      "reason": null,
+      "right_contract": "previous calendar month",
+      "right_id": "C-calendar-_prevmonth-R1",
+      "right_source": "def _prevmonth(year, month):\n    if not month == 1:\n        return (year, month - 1)\n    else:\n        return (year - 1, 12)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8790697674418605,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-5fc7e2db9b2a553b5cbfc1a4",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=3",
+      "left_id": "S-clamp_lower-3",
+      "left_source": "def solve(x, y):\n    if x+y < -3:\n        return -3\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R1",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=3",
+      "right_id": "S-clamp_lower-3-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -3:\n        return x + y\n    else:\n        return -3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-7ff4abbefd57a4925d86c5bf",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R1",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    else:\n        return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-978174c5179b41d9be375f58",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=6",
+      "left_id": "S-clamp_lower-6",
+      "left_source": "def solve(x, y):\n    if x+y < -6:\n        return -6\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R1",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=6",
+      "right_id": "S-clamp_lower-6-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -6:\n        return x + y\n    else:\n        return -6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-e4f3c5dd3d41dcff1ee0fb86",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=4",
+      "left_id": "S-clamp_lower-4",
+      "left_source": "def solve(x, y):\n    if x+y < -4:\n        return -4\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R1",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=4",
+      "right_id": "S-clamp_lower-4-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -4:\n        return x + y\n    else:\n        return -4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 26,
+      "hard_negative": false,
+      "id": "P-e573b0b2f77deae623454cb9",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "next calendar month",
+      "left_id": "C-calendar-_nextmonth",
+      "left_source": "def _nextmonth(year, month):\n    if month == 12:\n        return year+1, 1\n    else:\n        return year, month+1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "No_R1",
+      "reason": null,
+      "right_contract": "next calendar month",
+      "right_id": "C-calendar-_nextmonth-R1",
+      "right_source": "def _nextmonth(year, month):\n    if not month == 12:\n        return (year, month + 1)\n    else:\n        return (year + 1, 1)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.8790697674418605,
+      "threshold": 0.9357429718875502,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-25b772ea7a640209f16b551d",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "divisibility reward; parameter=6",
+      "left_id": "S-divisibility-6",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 6 == 0:\n        return n // 6\n    else:\n        return n + 6\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=6",
+      "right_id": "S-divisibility-6-R2",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0:\n        if y == 0:\n            return -x\n    if n % 6 == 0:\n        return n // 6\n    else:\n        return n + 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-37743ae2fd53509a66fa66c5",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "bounded additive adjustment; parameter=5",
+      "left_id": "S-bounded_sum-5",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -5 and y > 5:\n        return y - x\n    if total > 5:\n        return total - 5\n    else:\n        return total + 5\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=5",
+      "right_id": "S-bounded_sum-5-R2",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -5:\n        if y > 5:\n            return y - x\n    if total > 5:\n        return total - 5\n    else:\n        return total + 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-40189b6b16f25d4e54de6bc2",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "bounded additive adjustment; parameter=6",
+      "left_id": "S-bounded_sum-6",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -6 and y > 6:\n        return y - x\n    if total > 6:\n        return total - 6\n    else:\n        return total + 6\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=6",
+      "right_id": "S-bounded_sum-6-R2",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -6:\n        if y > 6:\n            return y - x\n    if total > 6:\n        return total - 6\n    else:\n        return total + 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-402226cff83fde3bc2acbfd2",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "divisibility reward; parameter=5",
+      "left_id": "S-divisibility-5",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 5 == 0:\n        return n // 5\n    else:\n        return n + 5\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=5",
+      "right_id": "S-divisibility-5-R2",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0:\n        if y == 0:\n            return -x\n    if n % 5 == 0:\n        return n // 5\n    else:\n        return n + 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-412ee058c2190e9d8261e565",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "bounded additive adjustment; parameter=2",
+      "left_id": "S-bounded_sum-2",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -2 and y > 2:\n        return y - x\n    if total > 2:\n        return total - 2\n    else:\n        return total + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=2",
+      "right_id": "S-bounded_sum-2-R2",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -2:\n        if y > 2:\n            return y - x\n    if total > 2:\n        return total - 2\n    else:\n        return total + 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-4762ac7a6f3ef3ff82f7bbaa",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "divisibility reward; parameter=7",
+      "left_id": "S-divisibility-7",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 7 == 0:\n        return n // 7\n    else:\n        return n + 7\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=7",
+      "right_id": "S-divisibility-7-R2",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0:\n        if y == 0:\n            return -x\n    if n % 7 == 0:\n        return n // 7\n    else:\n        return n + 7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-6606c0243fb54338d3c8a71a",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "divisibility reward; parameter=2",
+      "left_id": "S-divisibility-2",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 2 == 0:\n        return n // 2\n    else:\n        return n + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=2",
+      "right_id": "S-divisibility-2-R1+R2+R3",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0:\n        if y == 0:\n            return -x\n    if not n % 2 == 0:\n        return n + 2\n    return n // 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "moved_adjacent_return",
+            "rule": "R3",
+            "status": "applied"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "inverted_direct_not",
+            "rule": "R1",
+            "status": "applied"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 2,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 2,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 2,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 2,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 2,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 2,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R1+R2+R3",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-72c412d5f3d0441fdc88606f",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "divisibility reward; parameter=4",
+      "left_id": "S-divisibility-4",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 4 == 0:\n        return n // 4\n    else:\n        return n + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=4",
+      "right_id": "S-divisibility-4-R2",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0:\n        if y == 0:\n            return -x\n    if n % 4 == 0:\n        return n // 4\n    else:\n        return n + 4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-8873a4487d36ce1b1fbb7171",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "divisibility reward; parameter=2",
+      "left_id": "S-divisibility-2",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 2 == 0:\n        return n // 2\n    else:\n        return n + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=2",
+      "right_id": "S-divisibility-2-R2",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0:\n        if y == 0:\n            return -x\n    if n % 2 == 0:\n        return n // 2\n    else:\n        return n + 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-a635789f52ef96408a59ee13",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "bounded additive adjustment; parameter=4",
+      "left_id": "S-bounded_sum-4",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -4 and y > 4:\n        return y - x\n    if total > 4:\n        return total - 4\n    else:\n        return total + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=4",
+      "right_id": "S-bounded_sum-4-R2",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -4:\n        if y > 4:\n            return y - x\n    if total > 4:\n        return total - 4\n    else:\n        return total + 4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-b909818543d469db83d994c8",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "bounded additive adjustment; parameter=7",
+      "left_id": "S-bounded_sum-7",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -7 and y > 7:\n        return y - x\n    if total > 7:\n        return total - 7\n    else:\n        return total + 7\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=7",
+      "right_id": "S-bounded_sum-7-R2",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -7:\n        if y > 7:\n            return y - x\n    if total > 7:\n        return total - 7\n    else:\n        return total + 7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-cddaa658f947c6d2f04d923d",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "divisibility reward; parameter=3",
+      "left_id": "S-divisibility-3",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 3 == 0:\n        return n // 3\n    else:\n        return n + 3\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=3",
+      "right_id": "S-divisibility-3-R2",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0:\n        if y == 0:\n            return -x\n    if n % 3 == 0:\n        return n // 3\n    else:\n        return n + 3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-dc6497ca1a05bb76a6246f1c",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "bounded additive adjustment; parameter=3",
+      "left_id": "S-bounded_sum-3",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -3 and y > 3:\n        return y - x\n    if total > 3:\n        return total - 3\n    else:\n        return total + 3\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=3",
+      "right_id": "S-bounded_sum-3-R2",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -3:\n        if y > 3:\n            return y - x\n    if total > 3:\n        return total - 3\n    else:\n        return total + 3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R2",
+      "witness": null
+    },
+    {
+      "distance": 10,
+      "hard_negative": false,
+      "id": "P-dc8e318b21470fd7cc2d30e3",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "bounded additive adjustment; parameter=2",
+      "left_id": "S-bounded_sum-2",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -2 and y > 2:\n        return y - x\n    if total > 2:\n        return total - 2\n    else:\n        return total + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R2",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=2",
+      "right_id": "S-bounded_sum-2-R1+R2+R3",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -2:\n        if y > 2:\n            return y - x\n    if not total > 2:\n        return total + 2\n    return total - 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 5,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "moved_adjacent_return",
+            "rule": "R3",
+            "status": "applied"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 1,
+            "reason": "inverted_direct_not",
+            "rule": "R1",
+            "status": "applied"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 2,
+            "reason": "body_not_single_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 2,
+            "reason": "not_adjacent_return",
+            "rule": "R3",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 2,
+            "reason": "existing_else_return",
+            "rule": "R3",
+            "status": "already_canonical"
+          },
+          {
+            "lineno": 3,
+            "node_path": "body[1]",
+            "pass_index": 2,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 4,
+            "node_path": "body[1].body[0]",
+            "pass_index": 2,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          },
+          {
+            "lineno": 6,
+            "node_path": "body[2]",
+            "pass_index": 2,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ]
+      ],
+      "score": 0.9708454810495627,
+      "threshold": 0.971671388101983,
+      "transformation": "R1+R2+R3",
+      "witness": null
+    },
+    {
+      "distance": 29,
+      "hard_negative": false,
+      "id": "P-486bd3093a9d6a9aad02d171",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "No_R3",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1+R3",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": [
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "outer_else",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "already_canonical",
+            "rule": "R1",
+            "status": "already_canonical"
+          }
+        ],
+        [
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "not_direct_nested_if",
+            "rule": "R2",
+            "status": "skipped"
+          },
+          {
+            "lineno": 2,
+            "node_path": "body[0]",
+            "pass_index": 1,
+            "reason": "missing_else",
+            "rule": "R1",
+            "status": "skipped"
+          }
+        ]
+      ],
+      "score": 0.8512820512820513,
+      "threshold": 0.9196787148594378,
+      "transformation": "R1+R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-076985eee6756e7e3e0819ea",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=5",
+      "right_id": "S-bounded_sum-5-R1",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -5 and y > 5:\n        return y - x\n    if not total > 5:\n        return total + 5\n    else:\n        return total - 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -2
+        },
+        "right_result": {
+          "type": "int",
+          "value": -19
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-0cd86d8f2ab2c428eb6a76a8",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=2",
+      "left_id": "S-bounded_sum-2",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -2 and y > 2:\n        return y - x\n    if total > 2:\n        return total - 2\n    else:\n        return total + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=5",
+      "right_id": "S-divisibility-5-R3",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if n % 5 == 0:\n        return n // 5\n    return n + 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -22
+        },
+        "right_result": {
+          "type": "int",
+          "value": -19
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-102b09c1094e6d6cd3cfa00c",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=3",
+      "left_id": "S-square_energy-3",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 3 * 3:\n        return energy - 3\n    else:\n        return energy + 3\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    else:\n        return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -2
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-18aaf2b4184c297879fddfbf",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "ordered pair numeric encoding; parameter=7",
+      "left_id": "S-pair_encoding-7",
+      "left_source": "def solve(x, y):\n    v = 10*x + y\n    if x > 7:\n        return v+7\n    else:\n        return v-7\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=3",
+      "right_id": "S-bounded_sum-3-R1",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -3 and y > 3:\n        return y - x\n    if not total > 3:\n        return total + 3\n    else:\n        return total - 3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5882352941176471,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -139
+        },
+        "right_result": {
+          "type": "int",
+          "value": -21
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-18b795622f4d354bccc7865e",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=7",
+      "left_id": "S-clamp_lower-7",
+      "left_source": "def solve(x, y):\n    if x+y < -7:\n        return -7\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=2",
+      "right_id": "S-bounded_sum-2-R1",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -2 and y > 2:\n        return y - x\n    if not total > 2:\n        return total + 2\n    else:\n        return total - 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -7
+        },
+        "right_result": {
+          "type": "int",
+          "value": -22
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-1cee0cae51e7e1dea7548135",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "next calendar month",
+      "left_id": "C-calendar-_nextmonth",
+      "left_source": "def _nextmonth(year, month):\n    if month == 12:\n        return year+1, 1\n    else:\n        return year, month+1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "next calendar month",
+      "right_id": "C-calendar-_nextmonth-R3",
+      "right_source": "def _nextmonth(year, month):\n    if month == 12:\n        return (year + 1, 1)\n    return (year, month + 1)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": null,
+      "score": 0.42857142857142855,
+      "threshold": 0.5714285714285714,
+      "transformation": "R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-1ed80bf3b04463bb0bcd9914",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=5",
+      "left_id": "S-bounded_sum-5",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -5 and y > 5:\n        return y - x\n    if total > 5:\n        return total - 5\n    else:\n        return total + 5\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=6",
+      "right_id": "S-divisibility-6-R2",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0:\n        if y == 0:\n            return -x\n    if n % 6 == 0:\n        return n // 6\n    else:\n        return n + 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.8181818181818182,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -19
+        },
+        "right_result": {
+          "type": "int",
+          "value": -4
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-22608a52419bb4721b88363d",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "divisibility reward; parameter=4",
+      "left_id": "S-divisibility-4",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 4 == 0:\n        return n // 4\n    else:\n        return n + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=6",
+      "right_id": "S-square_energy-6-R2",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0:\n        if y < 0:\n            return energy\n    if energy > 6 * 6:\n        return energy - 6\n    else:\n        return energy + 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.8181818181818182,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -6
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-2491dd3b24023720fdf9a3a6",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=2",
+      "left_id": "S-bounded_sum-2",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -2 and y > 2:\n        return y - x\n    if total > 2:\n        return total - 2\n    else:\n        return total + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=4",
+      "right_id": "S-square_energy-4-R1",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0 and y < 0:\n        return energy\n    if not energy > 4 * 4:\n        return energy + 4\n    else:\n        return energy - 4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 1.0,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -22
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-25c9eeecae91a18b4641763e",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=6",
+      "left_id": "S-square_energy-6",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 6 * 6:\n        return energy - 6\n    else:\n        return energy + 6\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=2",
+      "right_id": "S-divisibility-2-R1",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if not n % 2 == 0:\n        return n + 2\n    else:\n        return n // 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 1.0,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -12
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-25d709ce257f185c61a8e4c7",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=3",
+      "left_id": "S-bounded_sum-3",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -3 and y > 3:\n        return y - x\n    if total > 3:\n        return total - 3\n    else:\n        return total + 3\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=2",
+      "right_id": "S-divisibility-2-R3",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if n % 2 == 0:\n        return n // 2\n    return n + 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -21
+        },
+        "right_result": {
+          "type": "int",
+          "value": -12
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-260e2202b1a641dac73f5127",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=2",
+      "right_id": "S-square_energy-2-R1",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0 and y < 0:\n        return energy\n    if not energy > 2 * 2:\n        return energy + 2\n    else:\n        return energy - 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -2
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-291c503512c627c1f7685223",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "divisibility reward; parameter=4",
+      "left_id": "S-divisibility-4",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 4 == 0:\n        return n // 4\n    else:\n        return n + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=5",
+      "right_id": "S-bounded_sum-5-R3",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -5 and y > 5:\n        return y - x\n    if total > 5:\n        return total - 5\n    return total + 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -6
+        },
+        "right_result": {
+          "type": "int",
+          "value": -19
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-328711282d32cc1cb08ff1aa",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=7",
+      "left_id": "S-bounded_sum-7",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -7 and y > 7:\n        return y - x\n    if total > 7:\n        return total - 7\n    else:\n        return total + 7\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=7",
+      "right_id": "S-clamp_lower-7-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -7:\n        return x + y\n    else:\n        return -7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -17
+        },
+        "right_result": {
+          "type": "int",
+          "value": -7
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-3bd151fcdb5a8f5e475e7e9e",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=5",
+      "left_id": "S-clamp_lower-5",
+      "left_source": "def solve(x, y):\n    if x+y < -5:\n        return -5\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=5",
+      "right_id": "S-clamp_lower-5-R3",
+      "right_source": "def solve(x, y):\n    if x + y < -5:\n        return -5\n    return x + y\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5,
+      "threshold": 0.5714285714285714,
+      "transformation": "R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-3e4b91dc4df486c6ba0af6fa",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=7",
+      "left_id": "S-bounded_sum-7",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -7 and y > 7:\n        return y - x\n    if total > 7:\n        return total - 7\n    else:\n        return total + 7\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=6",
+      "right_id": "S-pair_encoding-6-R3",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if x > 6:\n        return v + 6\n    return v - 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5882352941176471,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -17
+        },
+        "right_result": {
+          "type": "int",
+          "value": -138
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-407d47a1720c2c16874af9ee",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=2",
+      "left_id": "S-square_energy-2",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 2 * 2:\n        return energy - 2\n    else:\n        return energy + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=2",
+      "right_id": "S-pair_encoding-2-R1",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if not x > 2:\n        return v - 2\n    else:\n        return v + 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5882352941176471,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -134
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-41b4dd5af4cf231feee3a2b7",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=4",
+      "left_id": "S-bounded_sum-4",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -4 and y > 4:\n        return y - x\n    if total > 4:\n        return total - 4\n    else:\n        return total + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=3",
+      "right_id": "S-divisibility-3-R3",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if n % 3 == 0:\n        return n // 3\n    return n + 3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -20
+        },
+        "right_result": {
+          "type": "int",
+          "value": -8
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-42d6a46c48a8d57d3805e63b",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=6",
+      "left_id": "S-bounded_sum-6",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -6 and y > 6:\n        return y - x\n    if total > 6:\n        return total - 6\n    else:\n        return total + 6\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=5",
+      "right_id": "S-square_energy-5-R3",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 5 * 5:\n        return energy - 5\n    return energy + 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -18
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-475e6938270237c740737646",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=5",
+      "left_id": "S-bounded_sum-5",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -5 and y > 5:\n        return y - x\n    if total > 5:\n        return total - 5\n    else:\n        return total + 5\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=7",
+      "right_id": "S-divisibility-7-R1",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if not n % 7 == 0:\n        return n + 7\n    else:\n        return n // 7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 1.0,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -19
+        },
+        "right_result": {
+          "type": "int",
+          "value": -17
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-4855599bfabf311a2806b456",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=7",
+      "left_id": "S-clamp_lower-7",
+      "left_source": "def solve(x, y):\n    if x+y < -7:\n        return -7\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=7",
+      "right_id": "S-clamp_lower-7-R3",
+      "right_source": "def solve(x, y):\n    if x + y < -7:\n        return -7\n    return x + y\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5,
+      "threshold": 0.5714285714285714,
+      "transformation": "R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-486bd3093a9d6a9aad02d171",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R1+R3",
+      "right_source": "def solve(x, y):\n    if not x + y < -2:\n        return x + y\n    return -2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5,
+      "threshold": 0.5714285714285714,
+      "transformation": "R1+R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-48c81d87eab69f8d545d2530",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "ordered pair numeric encoding; parameter=3",
+      "left_id": "S-pair_encoding-3",
+      "left_source": "def solve(x, y):\n    v = 10*x + y\n    if x > 3:\n        return v+3\n    else:\n        return v-3\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=4",
+      "right_id": "S-clamp_lower-4-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -4:\n        return x + y\n    else:\n        return -4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7692307692307693,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -135
+        },
+        "right_result": {
+          "type": "int",
+          "value": -4
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-4d74aa10bc0e2de757bbfc8c",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "previous calendar month",
+      "left_id": "C-calendar-_prevmonth",
+      "left_source": "def _prevmonth(year, month):\n    if month == 1:\n        return year-1, 12\n    else:\n        return year, month-1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "previous calendar month",
+      "right_id": "C-calendar-_prevmonth-R3",
+      "right_source": "def _prevmonth(year, month):\n    if month == 1:\n        return (year - 1, 12)\n    return (year, month - 1)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": null,
+      "score": 0.42857142857142855,
+      "threshold": 0.5714285714285714,
+      "transformation": "R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-4f5145afed108d9c575049f2",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=4",
+      "left_id": "S-bounded_sum-4",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -4 and y > 4:\n        return y - x\n    if total > 4:\n        return total - 4\n    else:\n        return total + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=6",
+      "right_id": "S-square_energy-6-R3",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 6 * 6:\n        return energy - 6\n    return energy + 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -20
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-510e2fd90b95f3f907b53e42",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "divisibility reward; parameter=4",
+      "left_id": "S-divisibility-4",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 4 == 0:\n        return n // 4\n    else:\n        return n + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=3",
+      "right_id": "S-bounded_sum-3-R3",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -3 and y > 3:\n        return y - x\n    if total > 3:\n        return total - 3\n    return total + 3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -6
+        },
+        "right_result": {
+          "type": "int",
+          "value": -21
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-51932bf3e21e70ad126155ce",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "previous calendar month",
+      "left_id": "C-calendar-_prevmonth",
+      "left_source": "def _prevmonth(year, month):\n    if month == 1:\n        return year-1, 12\n    else:\n        return year, month-1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "previous calendar month",
+      "right_id": "C-calendar-_prevmonth-R1",
+      "right_source": "def _prevmonth(year, month):\n    if not month == 1:\n        return (year, month - 1)\n    else:\n        return (year - 1, 12)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": null,
+      "score": 0.42857142857142855,
+      "threshold": 0.5714285714285714,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-55d9105a81f1c353c5e78325",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=5",
+      "left_id": "S-clamp_lower-5",
+      "left_source": "def solve(x, y):\n    if x+y < -5:\n        return -5\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=5",
+      "right_id": "S-square_energy-5-R1",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0 and y < 0:\n        return energy\n    if not energy > 5 * 5:\n        return energy + 5\n    else:\n        return energy - 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -5
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-579f6b2f31a2c8a03840f407",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=5",
+      "left_id": "S-bounded_sum-5",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -5 and y > 5:\n        return y - x\n    if total > 5:\n        return total - 5\n    else:\n        return total + 5\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=2",
+      "right_id": "S-square_energy-2-R3",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 2 * 2:\n        return energy - 2\n    return energy + 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -19
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-5b4f6860d0d7c9566353ae4a",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=3",
+      "left_id": "S-bounded_sum-3",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -3 and y > 3:\n        return y - x\n    if total > 3:\n        return total - 3\n    else:\n        return total + 3\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=4",
+      "right_id": "S-pair_encoding-4-R1",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if not x > 4:\n        return v - 4\n    else:\n        return v + 4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5882352941176471,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -21
+        },
+        "right_result": {
+          "type": "int",
+          "value": -136
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-5d8298ef81f3aab366c5dbc0",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=2",
+      "left_id": "S-bounded_sum-2",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -2 and y > 2:\n        return y - x\n    if total > 2:\n        return total - 2\n    else:\n        return total + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=3",
+      "right_id": "S-pair_encoding-3-R1",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if not x > 3:\n        return v - 3\n    else:\n        return v + 3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5882352941176471,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -22
+        },
+        "right_result": {
+          "type": "int",
+          "value": -135
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-5f85c4a53aa38e10acd47603",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=4",
+      "left_id": "S-bounded_sum-4",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -4 and y > 4:\n        return y - x\n    if total > 4:\n        return total - 4\n    else:\n        return total + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=7",
+      "right_id": "S-square_energy-7-R1",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0 and y < 0:\n        return energy\n    if not energy > 7 * 7:\n        return energy + 7\n    else:\n        return energy - 7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 1.0,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -20
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-5fb6fc5c0b141a55930bf1e6",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=3",
+      "left_id": "S-clamp_lower-3",
+      "left_source": "def solve(x, y):\n    if x+y < -3:\n        return -3\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=2",
+      "right_id": "S-bounded_sum-2-R1",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -2 and y > 2:\n        return y - x\n    if not total > 2:\n        return total + 2\n    else:\n        return total - 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -3
+        },
+        "right_result": {
+          "type": "int",
+          "value": -22
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-6606c0243fb54338d3c8a71a",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "divisibility reward; parameter=2",
+      "left_id": "S-divisibility-2",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 2 == 0:\n        return n // 2\n    else:\n        return n + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=2",
+      "right_id": "S-divisibility-2-R1+R2+R3",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0:\n        if y == 0:\n            return -x\n    if not n % 2 == 0:\n        return n + 2\n    return n // 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5454545454545454,
+      "threshold": 0.5714285714285714,
+      "transformation": "R1+R2+R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-66c761cbd223a8c67879fe10",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=5",
+      "left_id": "S-clamp_lower-5",
+      "left_source": "def solve(x, y):\n    if x+y < -5:\n        return -5\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=7",
+      "right_id": "S-bounded_sum-7-R1",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -7 and y > 7:\n        return y - x\n    if not total > 7:\n        return total + 7\n    else:\n        return total - 7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -5
+        },
+        "right_result": {
+          "type": "int",
+          "value": -17
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-745a07d33865a15e264ad896",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=3",
+      "left_id": "S-square_energy-3",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 3 * 3:\n        return energy - 3\n    else:\n        return energy + 3\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=4",
+      "right_id": "S-divisibility-4-R3",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if n % 4 == 0:\n        return n // 4\n    return n + 4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -6
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-799c9d1a162bd539496ed3c6",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=3",
+      "left_id": "S-bounded_sum-3",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -3 and y > 3:\n        return y - x\n    if total > 3:\n        return total - 3\n    else:\n        return total + 3\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=6",
+      "right_id": "S-clamp_lower-6-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -6:\n        return x + y\n    else:\n        return -6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -21
+        },
+        "right_result": {
+          "type": "int",
+          "value": -6
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-7c82db42aa15c2c3abea4f29",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=5",
+      "left_id": "S-clamp_lower-5",
+      "left_source": "def solve(x, y):\n    if x+y < -5:\n        return -5\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=6",
+      "right_id": "S-pair_encoding-6-R1",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if not x > 6:\n        return v - 6\n    else:\n        return v + 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7692307692307693,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -5
+        },
+        "right_result": {
+          "type": "int",
+          "value": -138
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-81e22076361ecba0e3fcb184",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=7",
+      "left_id": "S-clamp_lower-7",
+      "left_source": "def solve(x, y):\n    if x+y < -7:\n        return -7\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=6",
+      "right_id": "S-square_energy-6-R1",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0 and y < 0:\n        return energy\n    if not energy > 6 * 6:\n        return energy + 6\n    else:\n        return energy - 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -7
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-934402b32c26b4ae77940171",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=2",
+      "left_id": "S-square_energy-2",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 2 * 2:\n        return energy - 2\n    else:\n        return energy + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=3",
+      "right_id": "S-clamp_lower-3-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -3:\n        return x + y\n    else:\n        return -3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -3
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-93e9a6afae454e2911ce65e8",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "divisibility reward; parameter=7",
+      "left_id": "S-divisibility-7",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 7 == 0:\n        return n // 7\n    else:\n        return n + 7\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=2",
+      "right_id": "S-pair_encoding-2-R1+R3",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if not x > 2:\n        return v - 2\n    return v + 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5882352941176471,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -17
+        },
+        "right_result": {
+          "type": "int",
+          "value": -134
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-a10be85fd03ffd820bdb8154",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "divisibility reward; parameter=4",
+      "left_id": "S-divisibility-4",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 4 == 0:\n        return n // 4\n    else:\n        return n + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=7",
+      "right_id": "S-pair_encoding-7-R3",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if x > 7:\n        return v + 7\n    return v - 7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5882352941176471,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -6
+        },
+        "right_result": {
+          "type": "int",
+          "value": -139
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-a64041939c43389b180934ff",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=2",
+      "left_id": "S-bounded_sum-2",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -2 and y > 2:\n        return y - x\n    if total > 2:\n        return total - 2\n    else:\n        return total + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=6",
+      "right_id": "S-divisibility-6-R3",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if n % 6 == 0:\n        return n // 6\n    return n + 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -22
+        },
+        "right_result": {
+          "type": "int",
+          "value": -4
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-ababcec58bb210eee431fb35",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=6",
+      "left_id": "S-square_energy-6",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 6 * 6:\n        return energy - 6\n    else:\n        return energy + 6\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=4",
+      "right_id": "S-bounded_sum-4-R1",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -4 and y > 4:\n        return y - x\n    if not total > 4:\n        return total + 4\n    else:\n        return total - 4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 1.0,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -20
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-ae8db1a0d6d25405594cae26",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=3",
+      "left_id": "S-clamp_lower-3",
+      "left_source": "def solve(x, y):\n    if x+y < -3:\n        return -3\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=3",
+      "right_id": "S-clamp_lower-3-R3",
+      "right_source": "def solve(x, y):\n    if x + y < -3:\n        return -3\n    return x + y\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5,
+      "threshold": 0.5714285714285714,
+      "transformation": "R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-b5e005215fc69125be99b36d",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=4",
+      "left_id": "S-square_energy-4",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 4 * 4:\n        return energy - 4\n    else:\n        return energy + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=2",
+      "right_id": "S-divisibility-2-R1",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if not n % 2 == 0:\n        return n + 2\n    else:\n        return n // 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 1.0,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -12
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-b7ff860b5b56b55baa845486",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=2",
+      "left_id": "S-square_energy-2",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 2 * 2:\n        return energy - 2\n    else:\n        return energy + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=6",
+      "right_id": "S-bounded_sum-6-R1",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -6 and y > 6:\n        return y - x\n    if not total > 6:\n        return total + 6\n    else:\n        return total - 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 1.0,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -18
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-bbeb45d7eebf5eb621cadb1f",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=5",
+      "left_id": "S-square_energy-5",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 5 * 5:\n        return energy - 5\n    else:\n        return energy + 5\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=6",
+      "right_id": "S-bounded_sum-6-R2",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -6:\n        if y > 6:\n            return y - x\n    if total > 6:\n        return total - 6\n    else:\n        return total + 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.8181818181818182,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -18
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-c43262b3281cf37920c275e1",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=6",
+      "left_id": "S-clamp_lower-6",
+      "left_source": "def solve(x, y):\n    if x+y < -6:\n        return -6\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=7",
+      "right_id": "S-pair_encoding-7-R1",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if not x > 7:\n        return v - 7\n    else:\n        return v + 7\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7692307692307693,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -6
+        },
+        "right_result": {
+          "type": "int",
+          "value": -139
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-c45bee5c4346b5b6edd4a9dd",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "squared-energy adjustment; parameter=2",
+      "left_id": "S-square_energy-2",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 2 * 2:\n        return energy - 2\n    else:\n        return energy + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=2",
+      "right_id": "S-square_energy-2-R1+R2+R3",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0:\n        if y < 0:\n            return energy\n    if not energy > 2 * 2:\n        return energy + 2\n    return energy - 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5454545454545454,
+      "threshold": 0.5714285714285714,
+      "transformation": "R1+R2+R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-c6e43c4849afa812a1818562",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=6",
+      "right_id": "S-divisibility-6-R1",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if not n % 6 == 0:\n        return n + 6\n    else:\n        return n // 6\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -2
+        },
+        "right_result": {
+          "type": "int",
+          "value": -4
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-cacf3fa58cfb65873739c023",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=3",
+      "left_id": "S-clamp_lower-3",
+      "left_source": "def solve(x, y):\n    if x+y < -3:\n        return -3\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=5",
+      "right_id": "S-pair_encoding-5-R1",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if not x > 5:\n        return v - 5\n    else:\n        return v + 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7692307692307693,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -3
+        },
+        "right_result": {
+          "type": "int",
+          "value": -137
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-d42bf77e42d383e644eef274",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=4",
+      "left_id": "S-clamp_lower-4",
+      "left_source": "def solve(x, y):\n    if x+y < -4:\n        return -4\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=3",
+      "right_id": "S-divisibility-3-R1",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if not n % 3 == 0:\n        return n + 3\n    else:\n        return n // 3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -4
+        },
+        "right_result": {
+          "type": "int",
+          "value": -8
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-d7614fe39a02e57e4b0e511d",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "divisibility reward; parameter=4",
+      "left_id": "S-divisibility-4",
+      "left_source": "def solve(x, y):\n    n = x+y\n    if x < 0 and y == 0:\n        return -x\n    if n % 4 == 0:\n        return n // 4\n    else:\n        return n + 4\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=2",
+      "right_id": "S-pair_encoding-2-R3",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if x > 2:\n        return v + 2\n    return v - 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5882352941176471,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -6
+        },
+        "right_result": {
+          "type": "int",
+          "value": -134
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-da88d653acbf002e10de9fcc",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "lower-bound clamp; parameter=6",
+      "left_id": "S-clamp_lower-6",
+      "left_source": "def solve(x, y):\n    if x+y < -6:\n        return -6\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "squared-energy adjustment; parameter=3",
+      "right_id": "S-square_energy-3-R1",
+      "right_source": "def solve(x, y):\n    energy = x * x + y * y\n    if x < 0 and y < 0:\n        return energy\n    if not energy > 3 * 3:\n        return energy + 3\n    else:\n        return energy - 3\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.625,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -6
+        },
+        "right_result": {
+          "type": "int",
+          "value": 288
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-db33bcec4e6f62b7aa921519",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=6",
+      "left_id": "S-clamp_lower-6",
+      "left_source": "def solve(x, y):\n    if x+y < -6:\n        return -6\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=6",
+      "right_id": "S-clamp_lower-6-R3",
+      "right_source": "def solve(x, y):\n    if x + y < -6:\n        return -6\n    return x + y\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5,
+      "threshold": 0.5714285714285714,
+      "transformation": "R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-dbab333654bfe1790e61cad3",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "ordered pair numeric encoding; parameter=6",
+      "left_id": "S-pair_encoding-6",
+      "left_source": "def solve(x, y):\n    v = 10*x + y\n    if x > 6:\n        return v+6\n    else:\n        return v-6\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=5",
+      "right_id": "S-clamp_lower-5-R1",
+      "right_source": "def solve(x, y):\n    if not x + y < -5:\n        return x + y\n    else:\n        return -5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.7692307692307693,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -138
+        },
+        "right_result": {
+          "type": "int",
+          "value": -5
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-dc8e318b21470fd7cc2d30e3",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "bounded additive adjustment; parameter=2",
+      "left_id": "S-bounded_sum-2",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -2 and y > 2:\n        return y - x\n    if total > 2:\n        return total - 2\n    else:\n        return total + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "bounded additive adjustment; parameter=2",
+      "right_id": "S-bounded_sum-2-R1+R2+R3",
+      "right_source": "def solve(x, y):\n    total = x + y\n    if x < -2:\n        if y > 2:\n            return y - x\n    if not total > 2:\n        return total + 2\n    return total - 2\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5454545454545454,
+      "threshold": 0.5714285714285714,
+      "transformation": "R1+R2+R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-e573b0b2f77deae623454cb9",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "next calendar month",
+      "left_id": "C-calendar-_nextmonth",
+      "left_source": "def _nextmonth(year, month):\n    if month == 12:\n        return year+1, 1\n    else:\n        return year, month+1\n",
+      "left_source_kind": "cpython-3.14.7",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "next calendar month",
+      "right_id": "C-calendar-_nextmonth-R1",
+      "right_source": "def _nextmonth(year, month):\n    if not month == 12:\n        return (year, month + 1)\n    else:\n        return (year + 1, 1)\n",
+      "right_source_kind": "cpython-3.14.7",
+      "rule_logs": null,
+      "score": 0.42857142857142855,
+      "threshold": 0.5714285714285714,
+      "transformation": "R1",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-e6f74c50c8657b750ddc2fbb",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=2",
+      "left_id": "S-clamp_lower-2",
+      "left_source": "def solve(x, y):\n    if x+y < -2:\n        return -2\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=2",
+      "right_id": "S-clamp_lower-2-R3",
+      "right_source": "def solve(x, y):\n    if x + y < -2:\n        return -2\n    return x + y\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5,
+      "threshold": 0.5714285714285714,
+      "transformation": "R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": false,
+      "id": "P-eab53849612b61aab3babaf8",
+      "kind": "FN",
+      "label": 1,
+      "left_contract": "lower-bound clamp; parameter=4",
+      "left_id": "S-clamp_lower-4",
+      "left_source": "def solve(x, y):\n    if x+y < -4:\n        return -4\n    else:\n        return x+y\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "lower-bound clamp; parameter=4",
+      "right_id": "S-clamp_lower-4-R3",
+      "right_source": "def solve(x, y):\n    if x + y < -4:\n        return -4\n    return x + y\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5,
+      "threshold": 0.5714285714285714,
+      "transformation": "R3",
+      "witness": null
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-fa29e75941723999d187a909",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=6",
+      "left_id": "S-square_energy-6",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 6 * 6:\n        return energy - 6\n    else:\n        return energy + 6\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=5",
+      "right_id": "S-divisibility-5-R1",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if not n % 5 == 0:\n        return n + 5\n    else:\n        return n // 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 1.0,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -19
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-fdc445621df3096a4229a8c3",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "bounded additive adjustment; parameter=6",
+      "left_id": "S-bounded_sum-6",
+      "left_source": "def solve(x, y):\n    total = x + y\n    if x < -6 and y > 6:\n        return y - x\n    if total > 6:\n        return total - 6\n    else:\n        return total + 6\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "divisibility reward; parameter=4",
+      "right_id": "S-divisibility-4-R1",
+      "right_source": "def solve(x, y):\n    n = x + y\n    if x < 0 and y == 0:\n        return -x\n    if not n % 4 == 0:\n        return n + 4\n    else:\n        return n // 4\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 1.0,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": -18
+        },
+        "right_result": {
+          "type": "int",
+          "value": -6
+        }
+      }
+    },
+    {
+      "distance": null,
+      "hard_negative": true,
+      "id": "P-ff8cd0a82d448c4dc4233e8e",
+      "kind": "FP",
+      "label": 0,
+      "left_contract": "squared-energy adjustment; parameter=2",
+      "left_id": "S-square_energy-2",
+      "left_source": "def solve(x, y):\n    energy = x*x + y*y\n    if x < 0 and y < 0:\n        return energy\n    if energy > 2 * 2:\n        return energy - 2\n    else:\n        return energy + 2\n",
+      "left_source_kind": "project_ai_authored",
+      "method": "JPlag",
+      "reason": null,
+      "right_contract": "ordered pair numeric encoding; parameter=5",
+      "right_id": "S-pair_encoding-5-R3",
+      "right_source": "def solve(x, y):\n    v = 10 * x + y\n    if x > 5:\n        return v + 5\n    return v - 5\n",
+      "right_source_kind": "project_ai_authored",
+      "rule_logs": null,
+      "score": 0.5882352941176471,
+      "threshold": 0.5714285714285714,
+      "transformation": "none",
+      "witness": {
+        "input": [
+          {
+            "type": "int",
+            "value": -12
+          },
+          {
+            "type": "int",
+            "value": -12
+          }
+        ],
+        "left_result": {
+          "type": "int",
+          "value": 288
+        },
+        "right_result": {
+          "type": "int",
+          "value": -137
+        }
+      }
+    }
+  ],
+  "official_sha256": "eaa2247ab099bda10a55d07889b93436c4376834f9eaff2e858b9dc166521209"
+}

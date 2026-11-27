@@ -3,8 +3,8 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 30/40 đầu việc (75% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
-**Mốc bàn giao được xác nhận: 5/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
+**Hoàn thành: 35/40 đầu việc (87% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
+**Mốc bàn giao được xác nhận: 6/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@
 | M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **6/6** | Đã xác nhận |
 | M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **6/6** | Đã xác nhận |
 | M4 — Thực nghiệm sơ bộ và JPlag đối chứng | 03/2027 | Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation. | **5/5** | Đã xác nhận |
-| M5 — Thực nghiệm chính thức và phân tích | 04/2027 | Bảng số liệu tái lập được, đủ chỉ số đánh giá, thời gian chạy, lỗi FP/FN và đóng góp R1–R3. | **0/5** | Chưa đạt |
+| M5 — Thực nghiệm chính thức và phân tích | 04/2027 | Bảng số liệu tái lập được, đủ chỉ số đánh giá, thời gian chạy, lỗi FP/FN và đóng góp R1–R3. | **5/5** | Đã xác nhận |
 | M6 — Hoàn thiện sản phẩm và nghiệm thu | 05/2027 | Repo, hướng dẫn, demo, báo cáo, slide và quy trình tái lập được nhóm tự chạy và giải thích. | **0/5** | Chưa đạt |
 
 ## Quy tắc chống lặp và nghiệm thu
@@ -249,26 +249,33 @@
 - Có phân tích FP/FN, ablation, thời gian chạy và giới hạn kết quả
 - Kết quả/biểu đồ truy ngược được về dữ liệu, seed, phiên bản, commit
 
-- [ ] **M5-01 — Khóa pipeline và chạy tập test độc lập** · Chưa làm · Phụ trách: Cả nhóm + AI
+**Đã xác nhận mốc:** Internal technical acceptance: five tasks completed; frozen M4 lock and 174 test pairs, all nine methods scored; metrics, ablation, FP/FN, uncached timing and charts traceable to raw artifacts; 124/124 tests passed. Independent human label review and full holdout rerun not yet performed; no administrative approval claimed.
+
+- [x] **M5-01 — Khóa pipeline và chạy tập test độc lập** · Đã hoàn thành · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Kết quả chính thức có metadata
   - **Nghiệm thu:** Không chỉnh threshold theo test; lưu hash/phiên bản dữ liệu, seed, Python/APTED/JPlag, Git revision, số cặp và cấu hình; không bịa số liệu thiếu
   - **Điều kiện trước:** M4-05
-- [ ] **M5-02 — Phân tích ablation và Recall từng quy tắc** · Chưa làm · Phụ trách: Tín + AI
+  - **Bằng chứng (2026-11-28T00:19:41+07:00):** 174 held-out pairs 87 positive/87 negative, 9 methods scored 174 each; lock verified before scoring, no retuning; official_results.json SHA256 eaa2247ab099bda10a55d07889b93436c4376834f9eaff2e858b9dc166521209; runner e1c6108, 5 unit tests passed.
+- [x] **M5-02 — Phân tích ablation và Recall từng quy tắc** · Đã hoàn thành · Phụ trách: Tín + AI
   - **Bàn giao:** Bảng so AST gốc/R1/R2/R3/full/leave-one-out/JPlag
   - **Nghiệm thu:** Nêu tác động thực đo; không ép kết quả phải tăng
   - **Điều kiện trước:** M5-01
-- [ ] **M5-03 — Phân tích FP/FN và trường hợp ngoại lệ** · Chưa làm · Phụ trách: Thông + AI
+  - **Bằng chứng (2026-11-28T00:19:59+07:00):** ablation.csv and ablation_contrasts.csv generated from frozen 174 common pairs; all 9 methods, per-rule recall, differences including zero/negative outcomes.
+- [x] **M5-03 — Phân tích FP/FN và trường hợp ngoại lệ** · Đã hoàn thành · Phụ trách: Thông + AI
   - **Bàn giao:** Báo cáo trường hợp phát hiện nhầm và bỏ sót
   - **Nghiệm thu:** Có ví dụ cụ thể, nêu nguyên nhân và giới hạn phương pháp
   - **Điều kiện trước:** M5-01
-- [ ] **M5-04 — Đo thời gian parse/normalize/APTED theo cỡ cây** · Chưa làm · Phụ trách: Huân + AI
+  - **Bằng chứng (2026-11-28T00:20:40+07:00):** error_cases.json contains all FP/FN/missing; PHAN_TICH_LOI.md examines actual AST FN, No_R2 FN, JPlag FP with witness and CPython FN, source strata and caveats; no relabeling.
+- [x] **M5-04 — Đo thời gian parse/normalize/APTED theo cỡ cây** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** Kết quả timing và điều kiện máy
   - **Nghiệm thu:** Đo lặp lại, tách parse/normalize/APTED, lưu cấu hình máy, kích thước AST và thống kê độ biến thiên; không so thời gian thô khi cấu hình khác nhau
   - **Điều kiện trước:** M5-01
-- [ ] **M5-05 — Tạo biểu đồ và thảo luận kết quả** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bằng chứng (2026-11-28T00:21:33+07:00):** 54 uncached serial measurements, 9 size-stratified pairs x 3 repeats x 2 methods, warmup excluded; timing.csv, timing_summary.csv, timing_metadata.json; exact score/TED equality with official rows, machine and phase metrics recorded.
+- [x] **M5-05 — Tạo biểu đồ và thảo luận kết quả** · Đã hoàn thành · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Các biểu đồ có dữ liệu nguồn và thảo luận RQ1–RQ3
   - **Nghiệm thu:** Mỗi nhận định bám bảng số liệu; ghi nhận cả kết quả bất lợi
   - **Điều kiện trước:** M5-02, M5-03, M5-04
+  - **Bằng chứng (2026-11-28T00:23:17+07:00):** docs/THAO_LUAN_KET_QUA.md answers RQ1-RQ3 using frozen test results, ablation, four real error examples and 54 uncached timings; 3 source-derived SVG charts validated as XML; official fingerprint, lock and timing provenance verified; 124/124 tests passed.
 
 ### M6 — Hoàn thiện sản phẩm và nghiệm thu (05/2027)
 

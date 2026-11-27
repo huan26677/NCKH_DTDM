@@ -150,6 +150,31 @@
       "status": "done",
       "at": "2026-11-28T00:15:19+07:00",
       "evidence": "Two full validation runs: all 9 methods score all 156 pairs; exact same score/label/log fingerprint and thresholds/metrics; 117/117 unittest PASS; code, JAR, manifest lock verified. docs/KET_QUA_SO_BO.md and results/m4/reproducibility.json; test not scored; independent team review pending."
+    },
+    "M5-01": {
+      "status": "done",
+      "at": "2026-11-28T00:19:41+07:00",
+      "evidence": "174 held-out pairs 87 positive/87 negative, 9 methods scored 174 each; lock verified before scoring, no retuning; official_results.json SHA256 eaa2247ab099bda10a55d07889b93436c4376834f9eaff2e858b9dc166521209; runner e1c6108, 5 unit tests passed."
+    },
+    "M5-02": {
+      "status": "done",
+      "at": "2026-11-28T00:19:59+07:00",
+      "evidence": "ablation.csv and ablation_contrasts.csv generated from frozen 174 common pairs; all 9 methods, per-rule recall, differences including zero/negative outcomes."
+    },
+    "M5-03": {
+      "status": "done",
+      "at": "2026-11-28T00:20:40+07:00",
+      "evidence": "error_cases.json contains all FP/FN/missing; PHAN_TICH_LOI.md examines actual AST FN, No_R2 FN, JPlag FP with witness and CPython FN, source strata and caveats; no relabeling."
+    },
+    "M5-04": {
+      "status": "done",
+      "at": "2026-11-28T00:21:33+07:00",
+      "evidence": "54 uncached serial measurements, 9 size-stratified pairs x 3 repeats x 2 methods, warmup excluded; timing.csv, timing_summary.csv, timing_metadata.json; exact score/TED equality with official rows, machine and phase metrics recorded."
+    },
+    "M5-05": {
+      "status": "done",
+      "at": "2026-11-28T00:23:17+07:00",
+      "evidence": "docs/THAO_LUAN_KET_QUA.md answers RQ1-RQ3 using frozen test results, ablation, four real error examples and 54 uncached timings; 3 source-derived SVG charts validated as XML; official fingerprint, lock and timing provenance verified; 124/124 tests passed."
     }
   },
   "history": [
@@ -499,6 +524,67 @@
       "event": "milestone_sealed",
       "date": "2026-11-28T00:15:20+07:00",
       "evidence": "Technical acceptance: 5/5 tasks, 8 AST + actual JPlag, validation-only 156 common pairs, 117 tests PASS, repeat identical scores/metrics, frozen threshold_lock.json and code checkpoint 0311357, report and limitations. No test scoring or administrative approval claimed."
+    },
+    {
+      "task": "M5-01",
+      "event": "started",
+      "date": "2026-11-28T00:16:32+07:00"
+    },
+    {
+      "task": "M5-01",
+      "event": "completed",
+      "date": "2026-11-28T00:19:41+07:00",
+      "evidence": "174 held-out pairs 87 positive/87 negative, 9 methods scored 174 each; lock verified before scoring, no retuning; official_results.json SHA256 eaa2247ab099bda10a55d07889b93436c4376834f9eaff2e858b9dc166521209; runner e1c6108, 5 unit tests passed."
+    },
+    {
+      "task": "M5-02",
+      "event": "started",
+      "date": "2026-11-28T00:19:41+07:00"
+    },
+    {
+      "task": "M5-02",
+      "event": "completed",
+      "date": "2026-11-28T00:19:59+07:00",
+      "evidence": "ablation.csv and ablation_contrasts.csv generated from frozen 174 common pairs; all 9 methods, per-rule recall, differences including zero/negative outcomes."
+    },
+    {
+      "task": "M5-03",
+      "event": "started",
+      "date": "2026-11-28T00:19:59+07:00"
+    },
+    {
+      "task": "M5-03",
+      "event": "completed",
+      "date": "2026-11-28T00:20:40+07:00",
+      "evidence": "error_cases.json contains all FP/FN/missing; PHAN_TICH_LOI.md examines actual AST FN, No_R2 FN, JPlag FP with witness and CPython FN, source strata and caveats; no relabeling."
+    },
+    {
+      "task": "M5-04",
+      "event": "started",
+      "date": "2026-11-28T00:20:40+07:00"
+    },
+    {
+      "task": "M5-04",
+      "event": "completed",
+      "date": "2026-11-28T00:21:33+07:00",
+      "evidence": "54 uncached serial measurements, 9 size-stratified pairs x 3 repeats x 2 methods, warmup excluded; timing.csv, timing_summary.csv, timing_metadata.json; exact score/TED equality with official rows, machine and phase metrics recorded."
+    },
+    {
+      "task": "M5-05",
+      "event": "started",
+      "date": "2026-11-28T00:21:33+07:00"
+    },
+    {
+      "task": "M5-05",
+      "event": "completed",
+      "date": "2026-11-28T00:23:17+07:00",
+      "evidence": "docs/THAO_LUAN_KET_QUA.md answers RQ1-RQ3 using frozen test results, ablation, four real error examples and 54 uncached timings; 3 source-derived SVG charts validated as XML; official fingerprint, lock and timing provenance verified; 124/124 tests passed."
+    },
+    {
+      "task": "M5",
+      "event": "milestone_sealed",
+      "date": "2026-11-28T00:23:18+07:00",
+      "evidence": "Internal technical acceptance: five tasks completed; frozen M4 lock and 174 test pairs, all nine methods scored; metrics, ablation, FP/FN, uncached timing and charts traceable to raw artifacts; 124/124 tests passed. Independent human label review and full holdout rerun not yet performed; no administrative approval claimed."
     }
   ],
   "milestones": {
@@ -521,6 +607,10 @@
     "M4": {
       "at": "2026-11-28T00:15:20+07:00",
       "evidence": "Technical acceptance: 5/5 tasks, 8 AST + actual JPlag, validation-only 156 common pairs, 117 tests PASS, repeat identical scores/metrics, frozen threshold_lock.json and code checkpoint 0311357, report and limitations. No test scoring or administrative approval claimed."
+    },
+    "M5": {
+      "at": "2026-11-28T00:23:18+07:00",
+      "evidence": "Internal technical acceptance: five tasks completed; frozen M4 lock and 174 test pairs, all nine methods scored; metrics, ablation, FP/FN, uncached timing and charts traceable to raw artifacts; 124/124 tests passed. Independent human label review and full holdout rerun not yet performed; no administrative approval claimed."
     }
   }
 }

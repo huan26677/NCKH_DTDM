@@ -1,0 +1,70 @@
+{
+  "apted": "1.0.3",
+  "conditions": "serial single process; no distance cache; no concurrent experiment; alternating method order; warmups excluded; OS load not controlled",
+  "dataset_sha256": "b2d332d2be2aad13b93321ab8d9a18efbf886b65753e94ef3149185a9e81e36a",
+  "hardware": {
+    "cpu": {
+      "Name": "Intel(R) Xeon(R) CPU E3-1230 v3 @ 3.30GHz",
+      "NumberOfCores": 4,
+      "NumberOfLogicalProcessors": 8
+    },
+    "platform": "Windows-10-10.0.19044-SP0",
+    "python": "3.14.7",
+    "ram_bytes": 34308403200
+  },
+  "jplag_timing": "official batch only; not comparable to serial per-pair AST",
+  "lock_sha256": "8f40833b7b010c02e3f340ad650242b1f78a1e5ac2b0bdbfe179ef4f49e41e71",
+  "measured_utc": "2026-11-27T17:21:22.070521+00:00",
+  "official_sha256": "eaa2247ab099bda10a55d07889b93436c4376834f9eaff2e858b9dc166521209",
+  "repeats": 3,
+  "sample": [
+    {
+      "id": "P-3bd151fcdb5a8f5e475e7e9e",
+      "raw_nodes_total": 192,
+      "stratum": "small"
+    },
+    {
+      "id": "P-63dda0fe806a69f6c434ffe6",
+      "raw_nodes_total": 246,
+      "stratum": "small"
+    },
+    {
+      "id": "P-18b795622f4d354bccc7865e",
+      "raw_nodes_total": 272,
+      "stratum": "small"
+    },
+    {
+      "id": "P-328711282d32cc1cb08ff1aa",
+      "raw_nodes_total": 272,
+      "stratum": "medium"
+    },
+    {
+      "id": "P-5b4f6860d0d7c9566353ae4a",
+      "raw_nodes_total": 299,
+      "stratum": "medium"
+    },
+    {
+      "id": "P-a64041939c43389b180934ff",
+      "raw_nodes_total": 344,
+      "stratum": "medium"
+    },
+    {
+      "id": "P-a71e991da562f951ac058c10",
+      "raw_nodes_total": 344,
+      "stratum": "large"
+    },
+    {
+      "id": "P-745a07d33865a15e264ad896",
+      "raw_nodes_total": 360,
+      "stratum": "large"
+    },
+    {
+      "id": "P-e12527068975c0e996d8dd46",
+      "raw_nodes_total": 380,
+      "stratum": "large"
+    }
+  ],
+  "scope": "parse=select_function incl compile; normalize=Full normalization+compile (AST no-op); tree=conversion; APTED=compare_trees incl sizes; total sum; no IO or JVM",
+  "selection": "rank raw summed represented nodes then pair ID, three equal-count strata, first/middle/last each",
+  "warmups_per_pair_method": 1
+}
