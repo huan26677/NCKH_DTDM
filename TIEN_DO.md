@@ -3,15 +3,15 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 19/40 đầu việc (47% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
-**Mốc bàn giao được xác nhận: 3/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
+**Hoàn thành: 25/40 đầu việc (62% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
+**Mốc bàn giao được xác nhận: 4/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
 |---|---|---|---|---|
 | M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ, tổng quan tài liệu/nguồn tham khảo; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ. | **8/8** | Đã xác nhận |
 | M1 — Mô đun AST gốc + APTED hoàn chỉnh | 12/2026 | Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn. | **5/5** | Đã xác nhận |
 | M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **6/6** | Đã xác nhận |
-| M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **0/6** | Chưa đạt |
+| M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **6/6** | Đã xác nhận |
 | M4 — Thực nghiệm sơ bộ và JPlag đối chứng | 03/2027 | Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation. | **0/5** | Chưa đạt |
 | M5 — Thực nghiệm chính thức và phân tích | 04/2027 | Bảng số liệu tái lập được, đủ chỉ số đánh giá, thời gian chạy, lỗi FP/FN và đóng góp R1–R3. | **0/5** | Chưa đạt |
 | M6 — Hoàn thiện sản phẩm và nghiệm thu | 05/2027 | Repo, hướng dẫn, demo, báo cáo, slide và quy trình tái lập được nhóm tự chạy và giải thích. | **0/5** | Chưa đạt |
@@ -168,30 +168,38 @@
 - Các gia đình nguồn gốc không xuất hiện chéo train/validation/test; các cặp được đặt trong cùng split
 - Web chạy cục bộ, nhận mã lỗi an toàn và không thực thi mã upload
 
-- [ ] **M3-01 — Định nghĩa lược đồ dữ liệu/nguồn gốc và giấy phép** · Chưa làm · Phụ trách: Tín + AI
+**Đã xác nhận mốc:** Technical acceptance: manifest 152 originals, 396+396 pairs after split, 180 hard negatives, 18/6/6 family split, exact reproducibility and validator PASS; 98/98 tests, Streamlit local HTTP 200 and AppTest PASS. docs/KET_QUA_M3.md; independent human review pending.
+
+- [x] **M3-01 — Định nghĩa lược đồ dữ liệu/nguồn gốc và giấy phép** · Đã hoàn thành · Phụ trách: Tín + AI
   - **Bàn giao:** Quy ước ID nguồn gốc, nhãn, giấy phép
   - **Nghiệm thu:** Schema chứa source_family_id, cặp dương/âm, phép biến đổi, giấy phép/quyền sử dụng, seed, kết quả kiểm thử và split; không dùng dữ liệu sinh viên thật không phép
   - **Điều kiện trước:** M0-05
-- [ ] **M3-02 — Bộ sinh cặp dương R1/R2/R3 và kiểm tra** · Chưa làm · Phụ trách: Thông + AI
+  - **Bằng chứng (2026-11-27T23:56:05+07:00):** docs/DATASET_SCHEMA.md: dataset-v1 defines origin, source_family_id, labels, witnesses, source and AST hashes, licenses, fixed seed, verification, split and no student submissions; proposal section 11.2 checked.
+- [x] **M3-02 — Bộ sinh cặp dương R1/R2/R3 và kiểm tra** · Đã hoàn thành · Phụ trách: Thông + AI
   - **Bàn giao:** Mã tạo biến thể với seed cố định
   - **Nghiệm thu:** Nhận diện được nguồn gốc và kiểu biến đổi; ca không an toàn không được gán dương hợp lệ
   - **Điều kiện trước:** M2-06, M3-01
-- [ ] **M3-03 — Tạo cặp âm gồm cả hard negatives** · Chưa làm · Phụ trách: Tín + AI
+  - **Bằng chứng (2026-11-27T23:57:24+07:00):** experiments/generate_pairs.py and corpus.py: independent guarded transforms, 152 originals, 396 positive pairs, 84 no-eligible-site exclusions, no behavior mismatches; 8/8 exact local CPython excerpts verified; trusted finite behavior observations, no matcher/normalizer used as label oracle.
+- [x] **M3-03 — Tạo cặp âm gồm cả hard negatives** · Đã hoàn thành · Phụ trách: Tín + AI
   - **Bàn giao:** Quy trình lấy cặp âm độc lập nguồn gốc
   - **Nghiệm thu:** Có trường hợp tương đồng cấu trúc cao nhưng khác nguồn, kiểm tra nhãn và nguồn
   - **Điều kiện trước:** M3-01
-- [ ] **M3-04 — Hoàn thiện số lượng và rà soát nhãn** · Chưa làm · Phụ trách: Cả nhóm + AI
+  - **Bằng chứng (2026-11-27T23:58:25+07:00):** docs/NEGATIVE_PAIRS.md and experiments/negative_pairs.py: sampled 396 witnessed negatives; 187 hard by AST-node histogram overlap >=0.94, 4 fallback endpoints; no TED/normalizer labels, no same-family negatives.
+- [x] **M3-04 — Hoàn thiện số lượng và rà soát nhãn** · Đã hoàn thành · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Manifest dataset kèm thống kê và kiểm tra
   - **Nghiệm thu:** Có 120–180 hàm gốc, >=250 cặp dương và >=250 cặp âm có nguồn gốc; kiểm tra thủ công mẫu nhãn/âm khó và ghi các trường hợp không rõ
   - **Điều kiện trước:** M3-02, M3-03
-- [ ] **M3-05 — Chia 60/20/20 theo nhóm nguồn gốc, chống rò rỉ** · Chưa làm · Phụ trách: Tín + AI
+  - **Bằng chứng (2026-11-27T23:59:34+07:00):** Manifest pool and validator PASS: 152 originals, 548 functions, 396 positive/396 negative, 187 hard; all witnesses/provenance/AST hashes checked, 7 direct AI sample reviews in docs/RA_SOAT_NHAN_M3.md; independent human review pending.
+- [x] **M3-05 — Chia 60/20/20 theo nhóm nguồn gốc, chống rò rỉ** · Đã hoàn thành · Phụ trách: Tín + AI
   - **Bàn giao:** Chương trình split và kiểm tra trùng nhóm
   - **Nghiệm thu:** Chia gia đình nguồn gốc 60/20/20 trước khi tạo/giữ cặp trong từng tập; cặp âm chéo tập phải loại hoặc tạo lại; kiểm thử không rò rỉ và rà soát số lượng sau split; chỉ chọn ngưỡng trên validation
   - **Điều kiện trước:** M3-04
-- [ ] **M3-06 — Streamlit nhập mã và hiển thị so khớp** · Chưa làm · Phụ trách: Tín + AI
+  - **Bằng chứng (2026-11-28T00:00:17+07:00):** Final manifest validator PASS, deterministic family split 18/6/6, 89/31/32 originals, 231+231 train, 78+78 validation, 87+87 test, 180 hard negatives; 9 split and integrity tests, 90/90 unittest PASS. No cross-split family/pair or duplicate hashes.
+- [x] **M3-06 — Streamlit nhập mã và hiển thị so khớp** · Đã hoàn thành · Phụ trách: Tín + AI
   - **Bàn giao:** Web chạy cục bộ
   - **Nghiệm thu:** Nhập hai mã hoặc tệp .py; hiển thị hàm, điểm, log quy tắc; tuyệt đối không exec mã upload
   - **Điều kiện trước:** M1-05, M2-05
+  - **Bằng chứng (2026-11-28T00:04:00+07:00):** app.py with real AST/APTED R1-R3 backend; Streamlit 1.67.0 localhost health and app HTTP 200, 8 app/input tests PASS, full 98/98 unittest PASS; source never executed. See docs/KET_QUA_M3.md.
 
 ### M4 — Thực nghiệm sơ bộ và JPlag đối chứng (03/2027)
 

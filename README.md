@@ -55,7 +55,7 @@ tests/              Kiểm thử tự động
 docs/               Kế hoạch và ghi chú nghiên cứu
 ```
 
-Hiện có: parser, chuyển cây AST có thứ tự, APTED unit cost, điểm tương đồng baseline, R1–R3 có điều kiện và CLI. Chưa có: dữ liệu nghiên cứu, JPlag và Streamlit. Tiến độ chính thức xem `TIEN_DO.md`.
+Hiện có: parser, chuyển cây AST có thứ tự, APTED unit cost, điểm tương đồng baseline, R1–R3 có điều kiện, CLI, bộ dữ liệu dataset-v1 và giao diện Streamlit. Chưa có: pipeline thực nghiệm M4, JPlag, ngưỡng phân loại và kết quả test chính thức. Tiến độ chính thức xem `TIEN_DO.md`.
 
 ## Chuẩn hóa M2
 
@@ -67,3 +67,25 @@ Hiện có: parser, chuyển cây AST có thứ tự, APTED unit cost, điểm t
 ```
 
 Demo không truyền tệp mặc định thử từng rule riêng; với hai tệp mặc định bật Full. `--rules` không kèm ID tắt hết; `--left-function`/`--right-function` chọn hàm duy nhất trong tệp. Hiển thị TED và similarity trước/sau, log vị trí và lý do áp dụng/bỏ qua; JSON giữ cả sự kiện already_canonical. Chỉ phân tích cú pháp, không thực thi mã nhập. Tám cấu hình có cùng schema/cost/công thức M1; chuẩn hóa trên bản sao, thứ tự R2 → R3 → R1. Xem [đặc tả rules-v1](docs/DAC_TA_R1_R2_R3.md) mục 11 và [kiểm chứng/giới hạn](docs/GIOI_HAN_QUY_TAC.md). Chưa có ngưỡng phân loại hoặc đánh giá trên dataset. Test hành vi chỉ thực thi fixture tin cậy, cố định trong `tests/test_behavior.py`.
+
+## Bộ dữ liệu M3 và giao diện cục bộ
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m experiments.validate_dataset
+.\.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+Mở http://127.0.0.1:8501 trên máy dự án. Chọn dán mã hoặc tải hai tệp .py, chọn hàm cấp tệp theo tên duy nhất, bật/tắt R1–R3 rồi bấm **So sánh hai hàm**. Demo mặc định dùng cặp fixture R3 từ examples, không lấy tập test. Hai bảng TED/similarity trước/sau và mã/log chuẩn hóa dùng backend thật. App chỉ nghe loopback, tắt telemetry, không thực thi mã nhập và không kết luận đạo văn. Dừng server bằng Ctrl+C.
+
+`data/manifest.json` chứa 152 original, 396 variant, 792 cặp (396 dương/396 âm, 180 hard) và 30 nhóm nguồn gốc. 144 original là mẫu thuật toán có AI hỗ trợ, 8 excerpt CPython 3.14.7 đã đối chiếu nguồn và có giấy phép tại `data/licenses`. Train/validation/test chia nhóm 18/6/6 trước sinh lại cặp âm. Mã tạo dữ liệu ở `experiments/corpus.py`, `experiments/generate_pairs.py`, `experiments/negative_pairs.py`; nhãn không dùng matcher hoặc normalizer. Xem [schema](docs/DATASET_SCHEMA.md), [cặp âm](docs/NEGATIVE_PAIRS.md), [rà soát nhãn](docs/RA_SOAT_NHAN_M3.md).
+
+Để tái tạo mà không thay manifest đã bàn giao, chỉ dùng thư mục tạm:
+
+```powershell
+.\.venv\Scripts\python.exe -m experiments.split_dataset --output "$env:TEMP\nckh_manifest_rebuilt.json"
+.\.venv\Scripts\python.exe -m experiments.validate_dataset --manifest "$env:TEMP\nckh_manifest_rebuilt.json"
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+Không tự tái chia/thay manifest sau khi khóa thí nghiệm. Tập test chỉ dùng M5 sau khi đã khóa ngưỡng theo validation tại M4. Dữ liệu chủ yếu là synthetic; CPython ít, tập test có cặp dương CPython nhưng không có cặp âm tương thích; không suy rộng kết quả sang toàn bộ mã thực tế. Nhóm cần rà soát nhãn độc lập trước công bố.
