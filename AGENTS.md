@@ -5,7 +5,7 @@
 3. Trước khi viết code mới, xác định **task ID**, tiêu chí nghiệm thu và đầu ra. Đánh dấu `start` và cố hoàn thành trọn task (code, kiểm thử, tài liệu) trong lượt làm việc, không chia nhỏ thành nhiều thông điệp nếu có thể hoàn thành.
 4. Sau khi chạy kiểm thử và xác thực tệp sản phẩm, ghi `done --evidence "..."` với bằng chứng cụ thể. Nếu bị chặn, dùng `block --reason "..."`; không tuyên bố hoàn thành khi chưa đủ điều kiện.
 5. `tracking/roadmap.json` chứa kế hoạch và phụ thuộc; `tracking/state.json` chứa trạng thái. `TIEN_DO.md` được tự tạo bởi script, **không sửa bằng tay**.
-6. **Đề cương đang chờ duyệt**; có thể tiếp tục nghiên cứu AST/APTED, nhưng không chốt R1–R3 chính thức khi chưa có phản hồi GVHD (M0-06).
+6. **Kiểm tra trạng thái M0-06 và nhật ký phản hồi GVHD** trước khi chốt R1–R3. Ngày 27/11/2026 người dùng báo GVHD phản hồi “ok”, cho phép tiếp tục; xem `docs/PHAN_HOI_GVHD.md`. Không suy diễn đã duyệt chi tiết kỹ thuật hoặc phê duyệt hành chính; M2-01 phải chốt phạm vi theo đề cương và xác nhận của nhóm, M2-02 cần M1-05.
 7. Phạm vi: phát hiện mã tương đồng **ở mức hàm Python**, chuẩn hóa **R1 đảo nhánh if/else, R2 if lồng nhau/and, R3 return sớm/else**, APTED và JPlag đối chứng. **Tránh trùng Nhóm 23**: không triển khai Winnowing, k-gram, hash token, truy vết commit/tác giả hoặc biến đổi đổi tên biến như đóng góp chính.
 8. Không chạy mã người dùng tải lên. Không đẩy mã lên GitHub, cài đặt toàn máy, gửi dữ liệu lên mạng hoặc xử lý dữ liệu bên thứ ba khi chưa được cho phép.
 9. Với mọi bàn giao, báo ngắn: **đã hoàn thành task nào**, **lệnh kiểm thử và kết quả**, **task tiếp theo**, **vấn đề chưa giải quyết**. Không nhầm % theo số task với % khối lượng; chỉ gọi **mốc đã nghiệm thu** khi mọi task đạt và mốc đã `seal` có bằng chứng.

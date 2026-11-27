@@ -2,6 +2,8 @@
 
 > **Nguồn trạng thái duy nhất:** `tracking/state.json` (sửa qua `python scripts/progress.py`). Kế hoạch/công việc: `tracking/roadmap.json`. Bảng `TIEN_DO.md` là bản xem **tự động sinh** — không sửa bằng tay.
 
+> **Cập nhật 27/11/2026:** Người dùng báo GVHD phản hồi “ok” và yêu cầu tiếp tục; xem `PHAN_HOI_GVHD.md`. Các ghi chú chờ phản hồi tại mốc cơ sở 20/11 bên dưới là lịch sử hoặc điều kiện dự phòng, không phải trạng thái hiện tại. M2-01 vẫn phải chốt chi tiết kỹ thuật; chưa có bằng chứng phê duyệt hành chính riêng.
+
 ## Mục tiêu lớn và hạn chót
 
 | Mốc | Hạn | Sản phẩm có thể kiểm chứng | Điểm cần chốt |

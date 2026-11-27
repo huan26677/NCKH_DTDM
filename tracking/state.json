@@ -22,9 +22,9 @@
       "evidence": "Đã chạy python -m unittest discover -s tests -v hai lần; 5/5 bài kiểm thử parser đạt."
     },
     "M0-06": {
-      "status": "blocked",
-      "at": "2026-11-20T19:57:07+07:00",
-      "reason": "Đề cương đang chờ giảng viên phê duyệt; chưa nhận phản hồi chính thức"
+      "status": "done",
+      "at": "2026-11-27T23:36:51+07:00",
+      "evidence": "Ngay 27/11/2026 nguoi dung bao GVHD phan hoi ok va yeu cau lam tiep; da ghi docs/PHAN_HOI_GVHD.md, quyet dinh giu pham vi de cuong; ngay phan hoi truc tiep va van ban ky duyet chua duoc cung cap."
     },
     "M0-07": {
       "status": "done",
@@ -32,8 +32,14 @@
       "evidence": "Đã tạo commit Git cục bộ 7c6b479, sau 16/16 unittest PASS, kiểm tra tracker PASS và git diff --cached --check PASS; không push GitHub; xem docs/PHIEN_BAN_NEN.md."
     },
     "M0-05": {
-      "status": "doing",
-      "at": "2026-11-27T23:29:11+07:00"
+      "status": "done",
+      "at": "2026-11-27T23:36:50+07:00",
+      "evidence": "Da doi chieu RQ1-RQ3 nguyen van muc 10.2 de cuong DOCX; du tien dieu kien/phan vi du 3 quy tac; 15 fixture parse/compile khong thuc thi, 16/16 unittest PASS; nguoi dung yeu cau tiep tuc 27/11/2026; docs/DAC_TA_R1_R2_R3.md v0.2."
+    },
+    "M0-08": {
+      "status": "done",
+      "at": "2026-11-27T23:37:59+07:00",
+      "evidence": "docs/TONG_QUAN_TAI_LIEU.md: kiem tra 7 nguon nen tang (4 cong trinh, 3 tai lieu ky thuat); DOI/URL, muc do doc, bang doi chieu va khoang trong gan RQ1-RQ3; ghi ro gioi han truy cap va khong tuyen bo tinh moi toan cau. Kiem tra noi dung/dat chi tieu nguon PASS, 16/16 unittest PASS."
     }
   },
   "history": [
@@ -83,6 +89,46 @@
       "task": "M0-05",
       "event": "started",
       "date": "2026-11-27T23:29:11+07:00"
+    },
+    {
+      "task": "M0-05",
+      "event": "completed",
+      "date": "2026-11-27T23:36:50+07:00",
+      "evidence": "Da doi chieu RQ1-RQ3 nguyen van muc 10.2 de cuong DOCX; du tien dieu kien/phan vi du 3 quy tac; 15 fixture parse/compile khong thuc thi, 16/16 unittest PASS; nguoi dung yeu cau tiep tuc 27/11/2026; docs/DAC_TA_R1_R2_R3.md v0.2."
+    },
+    {
+      "task": "M0-06",
+      "event": "resumed",
+      "date": "2026-11-27T23:36:51+07:00"
+    },
+    {
+      "task": "M0-06",
+      "event": "completed",
+      "date": "2026-11-27T23:36:51+07:00",
+      "evidence": "Ngay 27/11/2026 nguoi dung bao GVHD phan hoi ok va yeu cau lam tiep; da ghi docs/PHAN_HOI_GVHD.md, quyet dinh giu pham vi de cuong; ngay phan hoi truc tiep va van ban ky duyet chua duoc cung cap."
+    },
+    {
+      "task": "M0-08",
+      "event": "started",
+      "date": "2026-11-27T23:36:51+07:00"
+    },
+    {
+      "task": "M0-08",
+      "event": "completed",
+      "date": "2026-11-27T23:37:59+07:00",
+      "evidence": "docs/TONG_QUAN_TAI_LIEU.md: kiem tra 7 nguon nen tang (4 cong trinh, 3 tai lieu ky thuat); DOI/URL, muc do doc, bang doi chieu va khoang trong gan RQ1-RQ3; ghi ro gioi han truy cap va khong tuyen bo tinh moi toan cau. Kiem tra noi dung/dat chi tieu nguon PASS, 16/16 unittest PASS."
+    },
+    {
+      "task": "M0",
+      "event": "milestone_sealed",
+      "date": "2026-11-27T23:38:14+07:00",
+      "evidence": "Nghiem thu noi bo: 8/8 task; demo AST chay, 16/16 unittest PASS; dac ta v0.2 khop 3 RQ de cuong va 15 fixture parse/compile; 7 nguon nen tang da kiem tra, co DOI/URL; nguoi dung bao GVHD ok ngay ghi nhan 27/11/2026; co checkpoint Git. Khong phai phe duyet hanh chinh cua Vien."
     }
-  ]
+  ],
+  "milestones": {
+    "M0": {
+      "at": "2026-11-27T23:38:14+07:00",
+      "evidence": "Nghiem thu noi bo: 8/8 task; demo AST chay, 16/16 unittest PASS; dac ta v0.2 khop 3 RQ de cuong va 15 fixture parse/compile; 7 nguon nen tang da kiem tra, co DOI/URL; nguoi dung bao GVHD ok ngay ghi nhan 27/11/2026; co checkpoint Git. Khong phai phe duyet hanh chinh cua Vien."
+    }
+  }
 }

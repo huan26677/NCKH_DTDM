@@ -2,7 +2,7 @@
 
 ## Nguyên tắc
 
-1. Đề cương đang chờ duyệt: không coi các quyết định về R1–R3, dữ liệu, ngưỡng là đã chốt.
+1. Ngày 27/11/2026 người dùng báo GVHD phản hồi “ok”, cho phép tiếp tục theo đề cương; xem `PHAN_HOI_GVHD.md`. Không coi mọi quyết định về R1–R3, dữ liệu, ngưỡng hoặc phê duyệt hành chính là đã chốt. Kiểm tra trạng thái thật qua tracker.
 2. ChatGPT hỗ trợ trực tiếp trong thư mục dự án được cấp quyền: tạo mã, chạy thử, kiểm thử, sửa lỗi, viết hướng dẫn.
 3. Thành viên nhóm xem demo, tự chạy lại, giải thích từng mô đun và phản hồi. Mọi phần được đưa vào báo cáo phải được nhóm kiểm chứng.
 4. Không tự ý đẩy mã lên mạng, cài phần mềm toàn máy, chạy mã không tin cậy hay xử lý dữ liệu riêng tư chưa được phép.

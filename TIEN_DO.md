@@ -3,12 +3,12 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 5/40 đầu việc (12% theo số việc, KHÔNG phải khối lượng).** **Đang làm: M0-05.**
-**Mốc bàn giao được xác nhận: 0/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
+**Hoàn thành: 8/40 đầu việc (20% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
+**Mốc bàn giao được xác nhận: 1/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
 |---|---|---|---|---|
-| M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ, tổng quan tài liệu/nguồn tham khảo; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ. | **5/8** | Chưa đạt |
+| M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ, tổng quan tài liệu/nguồn tham khảo; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ. | **8/8** | Đã xác nhận |
 | M1 — Mô đun AST gốc + APTED hoàn chỉnh | 12/2026 | Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn. | **0/5** | Chưa đạt |
 | M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **0/6** | Chưa đạt |
 | M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **0/6** | Chưa đạt |
@@ -38,6 +38,8 @@
 - Lưu bản gốc trên Git cục bộ; có thể quay lại phiên bản
 - Phản hồi GVHD chưa có thì giữ M0-06 bị chặn, không tự duyệt
 
+**Đã xác nhận mốc:** Nghiem thu noi bo: 8/8 task; demo AST chay, 16/16 unittest PASS; dac ta v0.2 khop 3 RQ de cuong va 15 fixture parse/compile; 7 nguon nen tang da kiem tra, co DOI/URL; nguoi dung bao GVHD ok ngay ghi nhan 27/11/2026; co checkpoint Git. Khong phai phe duyet hanh chinh cua Vien.
+
 - [x] **M0-01 — Kiểm kê môi trường Python, Git, VS Code** · Đã hoàn thành · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Ghi nhận phiên bản công cụ trên máy
   - **Nghiệm thu:** Đã chạy lệnh kiểm tra Python/Git/VS Code; không cài đặt thêm nếu chưa cần
@@ -57,23 +59,25 @@
   - **Nghiệm thu:** Tối thiểu 5 test chạy thành công với unittest; bao gồm trường hợp cú pháp sai và không thực thi mã
   - **Điều kiện trước:** M0-03
   - **Bằng chứng (2026-11-20):** Đã chạy python -m unittest discover -s tests -v hai lần; 5/5 bài kiểm thử parser đạt.
-- [ ] **M0-05 — Viết câu hỏi nghiên cứu và đặc tả R1–R3 sơ bộ** · Đang làm · Phụ trách: Cả nhóm + AI
+- [x] **M0-05 — Viết câu hỏi nghiên cứu và đặc tả R1–R3 sơ bộ** · Đã hoàn thành · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Đặc tả đầu vào, tiền điều kiện, ngoại lệ và dữ liệu minh họa
   - **Nghiệm thu:** Có ví dụ hợp lệ và phản ví dụ cho từng R1/R2/R3; không khẳng định tương đương Python tổng quát
   - **Điều kiện trước:** M0-04
-- [ ] **M0-06 — Ghi nhận phản hồi duyệt đề cương từ giảng viên** · Bị chặn · Phụ trách: Cả nhóm
+  - **Bằng chứng (2026-11-27T23:36:50+07:00):** Da doi chieu RQ1-RQ3 nguyen van muc 10.2 de cuong DOCX; du tien dieu kien/phan vi du 3 quy tac; 15 fixture parse/compile khong thuc thi, 16/16 unittest PASS; nguoi dung yeu cau tiep tuc 27/11/2026; docs/DAC_TA_R1_R2_R3.md v0.2.
+- [x] **M0-06 — Ghi nhận phản hồi duyệt đề cương từ giảng viên** · Đã hoàn thành · Phụ trách: Cả nhóm
   - **Bàn giao:** Nhật ký quyết định duyệt/sửa đề cương
   - **Nghiệm thu:** Có ngày phản hồi, nội dung và quyết định giữ/sửa phạm vi; không đánh dấu khi đang chờ duyệt
-  - **Lý do bị chặn:** Đề cương đang chờ giảng viên phê duyệt; chưa nhận phản hồi chính thức
+  - **Bằng chứng (2026-11-27T23:36:51+07:00):** Ngay 27/11/2026 nguoi dung bao GVHD phan hoi ok va yeu cau lam tiep; da ghi docs/PHAN_HOI_GVHD.md, quyet dinh giu pham vi de cuong; ngay phan hoi truc tiep va van ban ky duyet chua duoc cung cap.
 - [x] **M0-07 — Chốt checkpoint Git đầu tiên và cách khôi phục dự án** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** Commit Git cục bộ và hướng dẫn ghi phiên bản/khôi phục
   - **Nghiệm thu:** Git có HEAD commit, kiểm thử đạt, ghi hash commit và lệnh khôi phục an toàn vào tài liệu; không push GitHub khi chưa được phép
   - **Điều kiện trước:** M0-04
   - **Bằng chứng (2026-11-20T20:22:26+07:00):** Đã tạo commit Git cục bộ 7c6b479, sau 16/16 unittest PASS, kiểm tra tracker PASS và git diff --cached --check PASS; không push GitHub; xem docs/PHIEN_BAN_NEN.md.
-- [ ] **M0-08 — Khảo sát công trình liên quan và lập bảng khoảng trống nghiên cứu** · Chưa làm · Phụ trách: Cả nhóm + AI
+- [x] **M0-08 — Khảo sát công trình liên quan và lập bảng khoảng trống nghiên cứu** · Đã hoàn thành · Phụ trách: Cả nhóm + AI
   - **Bàn giao:** Tổng quan tài liệu khoa học liên kết với RQ1–RQ3 và đóng góp dự kiến
   - **Nghiệm thu:** Tóm tắt và kiểm tra tối thiểu 5 tài liệu nền tảng từ nguồn gốc (code clone, DECKARD, Tree Edit Distance/APTED, JPlag); phân biệt phương pháp sẵn có với đóng góp chuẩn hóa R1–R3; không tuyên bố chưa ai làm khi chưa có bằng chứng
   - **Điều kiện trước:** M0-05
+  - **Bằng chứng (2026-11-27T23:37:59+07:00):** docs/TONG_QUAN_TAI_LIEU.md: kiem tra 7 nguon nen tang (4 cong trinh, 3 tai lieu ky thuat); DOI/URL, muc do doc, bang doi chieu va khoang trong gan RQ1-RQ3; ghi ro gioi han truy cap va khong tuyen bo tinh moi toan cau. Kiem tra noi dung/dat chi tieu nguon PASS, 16/16 unittest PASS.
 
 ### M1 — Mô đun AST gốc + APTED hoàn chỉnh (12/2026)
 

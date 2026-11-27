@@ -1,8 +1,8 @@
 # M0-05 — Câu hỏi nghiên cứu và đặc tả sơ bộ R1–R3
 
-**Phiên bản 0.1 — Bản thảo kỹ thuật để nhóm rà soát, chưa được GVHD duyệt.**
+**Phiên bản 0.2 — Đặc tả sơ bộ đã đối chiếu đề cương, ngày ghi nhận 27/11/2026.**
 
-Căn cứ: roadmap hiện hành `tracking/roadmap.json`, `docs/MUC_TIEU_M0_CHI_TIET.md`, `docs/MUC_TIEU_M2_CHI_TIET.md` và phạm vi parser hiện tại. Bản đề cương gốc chưa tìm thấy trong repo/tệp đính kèm ở lượt soạn này; câu hỏi nghiên cứu, giới hạn và hướng chuẩn hóa dưới đây là **đề xuất kỹ thuật**, không phải trích dẫn nguyên văn đề cương hay quyết định phê duyệt. M0-06 đang chờ phản hồi; M2-01 sẽ chốt phiên bản cuối. M0-05 không cài thuật toán R1–R3.
+Căn cứ: bản DOCX thuyết minh đề cương Nhóm 10 hiện có trong `docs/` (mục 9, 10.2, 11.2–11.4, 12.1), roadmap và parser hiện tại. Ngày 27/11/2026 người dùng thông báo GVHD phản hồi “ok” và yêu cầu tiếp tục. RQ1–RQ3 dưới đây trích đúng mục 10.2; hướng chuẩn hóa và giới hạn kỹ thuật cụ thể vẫn là đề xuất để M2-01 chốt, không suy diễn rằng GVHD đã duyệt từng điều kiện. M0-05 không cài thuật toán R1–R3.
 
 ## 1. Bài toán, mục tiêu và giả thuyết
 
@@ -12,13 +12,13 @@ Căn cứ: roadmap hiện hành `tracking/roadmap.json`, `docs/MUC_TIEU_M0_CHI_T
 
 **Giả thuyết làm việc:** chuẩn hóa phù hợp có thể giảm khác biệt cấu trúc không cần thiết trên cặp dương. Tuy nhiên, chuẩn hóa cũng có thể làm các cặp âm giống nhau hơn và tăng chi phí xử lý. Không giả định trước hiệu quả tăng hay kết quả vượt JPlag.
 
-### Câu hỏi nghiên cứu đề xuất
+### Câu hỏi nghiên cứu theo đề cương (mục 10.2)
 
 | ID | Câu hỏi | Đối chiếu / phương pháp kiểm chứng | Kết quả cần báo |
 |---|---|---|---|
-| RQ1 | Chuẩn hóa kết hợp R1–R3 cải thiện khả năng phát hiện clone do biến đổi điều khiển so với AST gốc và JPlag đến mức nào? | Full so với AST gốc, JPlag, dùng cùng cặp có nhãn và chính sách ngưỡng trên validation; báo coverage JPlag | Precision, Recall, F1, FPR; số cặp được đánh giá và chênh lệch đo được |
-| RQ2 | Quy tắc nào đóng góp vào kết quả và ảnh hưởng ra sao đến bỏ sót/báo nhầm? | R1/R2/R3 riêng; Full so với Full bỏ lần lượt R1/R2/R3; Recall theo loại biến đổi; phân tích FP/FN | Chênh lệch các chỉ số, số mẫu theo nhóm, phản ví dụ, tác động bất lợi nếu có |
-| RQ3 | Chi phí tính toán và giới hạn áp dụng của cách tiếp cận là gì? | Đo lặp parse/normalize/APTED theo kích thước cây; phân tích lỗi và tỷ lệ áp dụng/bỏ qua | Thời gian, độ biến thiên, phạm vi đúng, các ca ngoài phạm vi |
+| RQ1 | Việc áp dụng các quy tắc chuẩn hóa cấu trúc điều khiển có làm thay đổi Recall và F1 so với phương án AST gốc hay không, và mức thay đổi là bao nhiêu? | Full so với AST gốc trên cùng cặp có nhãn; ngưỡng riêng chọn trên validation | Recall, F1 và chênh lệch đo được; kèm Precision/FPR |
+| RQ2 | Mỗi quy tắc R1, R2 và R3 ảnh hưởng như thế nào đến khả năng phát hiện đúng, phát hiện nhầm và bỏ sót trong từng nhóm dữ liệu? | R1/R2/R3 riêng; Full so với Full bỏ lần lượt R1/R2/R3; Recall theo loại biến đổi; phân tích FP/FN | Chênh lệch chỉ số, số mẫu theo nhóm, tác động bất lợi nếu có |
+| RQ3 | Việc chuẩn hóa AST ảnh hưởng như thế nào đến thời gian xử lý và chất lượng nhận diện so với AST gốc và JPlag trong cùng điều kiện thực nghiệm? | Đo lặp parse/normalize/APTED theo cỡ cây, đối chiếu chất lượng và thời gian trên cặp chung có thể đánh giá, báo coverage JPlag | Precision/Recall/F1/FPR, thời gian, độ biến thiên, số ca không đủ điều kiện |
 
 M4 dùng validation để chọn ngưỡng/cấu hình; M5 dùng test độc lập. Không dùng nhãn test để điều chỉnh. Báo riêng kết quả JPlag trên tập cặp có thể đánh giá và độ bao phủ; không điền điểm giả.
 
@@ -290,7 +290,7 @@ Các ca trên là yêu cầu kiểm thử, không phải kết quả kiểm th�
 
 | Nội dung | Đề xuất hiện tại | Trạng thái |
 |---|---|---|
-| RQ1–RQ3 | Hiệu quả, đóng góp/FP-FN, chi phí/giới hạn | Chờ đối chiếu đề cương gốc |
+| RQ1–RQ3 | Nguyên văn mục 10.2 đề cương | Đã đối chiếu ngày 27/11/2026 |
 | Phạm vi cú pháp | Hàm đồng bộ cấp tệp; thân hàm và nhánh if; loại ngữ cảnh phức tạp | Chờ GVHD xác nhận |
 | R1 | Dạng chuẩn không có Not gốc; không thay toán tử | Chờ M2-01 |
 | R2 | Gộp chuỗi if trực tiếp không else; giữ thứ tự, không gộp ngoài predicate | Chờ M2-01 |
@@ -298,11 +298,11 @@ Các ca trên là yêu cầu kiểm thử, không phải kết quả kiểm th�
 | Tổ hợp | R2 → R3 → R1, quét xác định, điều kiện hội tụ/idempotence | Chờ M2-01/M2-05 kiểm chứng |
 | Nhãn, thang điểm và cost APTED | Giữ nhất quán giữa baseline và các biến thể | Chốt M1-01/M1-04 |
 
-**Điều kiện hoàn tất bản thảo M0-05:** có RQ1–RQ3, phạm vi/đầu vào/đầu ra, tiền điều kiện, ví dụ hợp lệ và phản ví dụ từng R, xử lý bỏ qua, kế hoạch kiểm thử, giới hạn, danh sách quyết định cần xác nhận. Nhóm cần rà soát bản thảo; không tự ghi đã có phê duyệt của GVHD. M0-06 và M2-01 giữ nguyên phụ thuộc. M0-08 sẽ khảo sát công trình gốc và đối chiếu RQ/khoảng trống nghiên cứu sau khi M0-05 đủ điều kiện done.
+**Điều kiện hoàn tất M0-05:** đủ RQ1–RQ3 theo đề cương, phạm vi/đầu vào/đầu ra, tiền điều kiện, ví dụ hợp lệ và phản ví dụ từng R, xử lý bỏ qua, kế hoạch kiểm thử, giới hạn. Người dùng đã yêu cầu tiếp tục sau phản hồi “ok” của GVHD; ghi nhận đồng ý tiếp tục công việc, không ghi thay xác nhận của từng thành viên. M2-01 vẫn phải xác nhận thiết kế kỹ thuật cuối. Chuỗi if dài hơn hai chỉ là khả năng mở rộng cần duyệt, không phải yêu cầu cốt lõi. Mục 11.4 đề cương nêu pytest; bộ unittest hiện có vẫn được giữ, bổ sung/kiểm tra pytest trong môi trường riêng ở giai đoạn triển khai, không cài toàn máy ở M0.
 
 ## 10. Bằng chứng rà soát kỹ thuật bản thảo
 
 - Đã đối chiếu nội dung với roadmap và kế hoạch chi tiết M0/M2: đủ RQ1–RQ3, ba quy tắc có mẫu đúng và phản ví dụ, danh mục kiểm thử và giới hạn; không có tuyên bố kết quả thực nghiệm đã đo.
 - Đã trích chính xác 15 khối `fixture` (theo ID trong tài liệu), kiểm tra ID không trùng, từng khối có đúng một `FunctionDef` cấp tệp, `ast.parse` và `compile` đều thành công. Chỉ phân tích/biên dịch, không thực thi các fixture. Lần kiểm tra đầu đặt nhầm số lượng 14; đã sửa điều kiện đếm thành danh sách đủ 15 ID và chạy lại thành công.
 - `python -m unittest discover -s tests -v`: 16/16 kiểm thử nền đạt (5 parser, 11 tracker). `python scripts/progress.py check`: đạt; 40 task, không lỗi ID/phụ thuộc vòng. Chưa có triển khai hoặc test thuật toán R1–R3.
-- Bản thảo kỹ thuật đã sẵn sàng bàn giao để nhóm đọc và xác nhận. Chưa có xác nhận rà soát từ nhóm, chưa có đề cương gốc để đối chiếu trực tiếp và chưa có phản hồi GVHD. Không ghi nhận các xác nhận này thay cho nhóm/GVHD; chưa chốt đặc tả M2-01.
+- Cập nhật 27/11/2026: đã đọc DOCX đề cương có trong docs, đối chiếu mục 10.2 và 11.2–11.4; sửa RQ đúng nguyên văn. Người dùng báo GVHD “ok” và yêu cầu làm tiếp. Chưa có biên bản/ký duyệt của đơn vị quản lý hoặc xác nhận riêng từng chi tiết kỹ thuật; chưa chốt M2-01.
