@@ -9,3 +9,5 @@ build/
 *.egg-info/
 data/positive_pool.json
 data/candidate_pool.json
+.local-tools/
+results/m4/repeat/
