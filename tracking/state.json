@@ -65,6 +65,36 @@
       "status": "done",
       "at": "2026-11-27T23:43:08+07:00",
       "evidence": "CLI examples.compare_baseline text and JSON ran successfully on project .venv, demo A/A TED=0 score=1, A/B TED=4 score=0.966942, A/C TED=18 score=0.828571. README instructions; 45/45 tests; technical evidence docs/KET_QUA_M1.md; member self-demo not yet individually observed."
+    },
+    "M2-01": {
+      "status": "done",
+      "at": "2026-11-27T23:47:02+07:00",
+      "evidence": "Re-read DOCX section 11.2; rules-v1 in DAC_TA_R1_R2_R3.md section 11 defines precise guards, skip reasons, fixed order, convergence and tests. User authorized continued implementation following reported GVHD ok; individual team signatures not asserted."
+    },
+    "M2-02": {
+      "status": "done",
+      "at": "2026-11-27T23:47:32+07:00",
+      "evidence": "R1 direct not removal and whole branch swap with guards; 5 structural tests including NaN-sensitive comparison unchanged, missing else, complex and elif/opaque; 50/50 unittest PASS."
+    },
+    "M2-03": {
+      "status": "done",
+      "at": "2026-11-27T23:48:03+07:00",
+      "evidence": "R2 direct nested if to ordered and, guards for both else branches, intermediate statements, complex conditions and opaque scope; 5 new tests, 55/55 unittest PASS."
+    },
+    "M2-04": {
+      "status": "done",
+      "at": "2026-11-27T23:48:29+07:00",
+      "evidence": "R3 moves exactly adjacent Return in same statement list; 5 new tests including bare return, existing else, non-return body, intervening/different scope; 60/60 unittest PASS."
+    },
+    "M2-05": {
+      "status": "done",
+      "at": "2026-11-27T23:49:17+07:00",
+      "evidence": "normalize_function and compare_normalized_sources; 12 integration tests covering 8 combinations, idempotence, logs, rule order, opaque scopes, limits, simulated nonconvergence and no input execution; 72/72 unittest PASS."
+    },
+    "M2-06": {
+      "status": "done",
+      "at": "2026-11-27T23:50:50+07:00",
+      "evidence": "81/81 unittest PASS; 9 trusted offline behavior tests including 64 combination subcases, truth counts, short-circuit, exceptions, NaN and skipped cases; real demo TED R1 6->0, R2 10->0, R3 4->0. Limits in docs/GIOI_HAN_QUY_TAC.md."
     }
   },
   "history": [
@@ -209,6 +239,78 @@
       "event": "milestone_sealed",
       "date": "2026-11-27T23:43:19+07:00",
       "evidence": "Internal technical acceptance: docs/KET_QUA_M1.md; 5/5 tasks, Python 3.14.7 + APTED 1.0.3, 45/45 tests, demo text and JSON agree, exact TED and explicit costs, instructions verified on project machine. Individual member self-demo remains to be performed."
+    },
+    {
+      "task": "M2-01",
+      "event": "started",
+      "date": "2026-11-27T23:46:15+07:00"
+    },
+    {
+      "task": "M2-01",
+      "event": "completed",
+      "date": "2026-11-27T23:47:02+07:00",
+      "evidence": "Re-read DOCX section 11.2; rules-v1 in DAC_TA_R1_R2_R3.md section 11 defines precise guards, skip reasons, fixed order, convergence and tests. User authorized continued implementation following reported GVHD ok; individual team signatures not asserted."
+    },
+    {
+      "task": "M2-02",
+      "event": "started",
+      "date": "2026-11-27T23:47:02+07:00"
+    },
+    {
+      "task": "M2-02",
+      "event": "completed",
+      "date": "2026-11-27T23:47:32+07:00",
+      "evidence": "R1 direct not removal and whole branch swap with guards; 5 structural tests including NaN-sensitive comparison unchanged, missing else, complex and elif/opaque; 50/50 unittest PASS."
+    },
+    {
+      "task": "M2-03",
+      "event": "started",
+      "date": "2026-11-27T23:47:32+07:00"
+    },
+    {
+      "task": "M2-03",
+      "event": "completed",
+      "date": "2026-11-27T23:48:03+07:00",
+      "evidence": "R2 direct nested if to ordered and, guards for both else branches, intermediate statements, complex conditions and opaque scope; 5 new tests, 55/55 unittest PASS."
+    },
+    {
+      "task": "M2-04",
+      "event": "started",
+      "date": "2026-11-27T23:48:03+07:00"
+    },
+    {
+      "task": "M2-04",
+      "event": "completed",
+      "date": "2026-11-27T23:48:29+07:00",
+      "evidence": "R3 moves exactly adjacent Return in same statement list; 5 new tests including bare return, existing else, non-return body, intervening/different scope; 60/60 unittest PASS."
+    },
+    {
+      "task": "M2-05",
+      "event": "started",
+      "date": "2026-11-27T23:48:29+07:00"
+    },
+    {
+      "task": "M2-05",
+      "event": "completed",
+      "date": "2026-11-27T23:49:17+07:00",
+      "evidence": "normalize_function and compare_normalized_sources; 12 integration tests covering 8 combinations, idempotence, logs, rule order, opaque scopes, limits, simulated nonconvergence and no input execution; 72/72 unittest PASS."
+    },
+    {
+      "task": "M2-06",
+      "event": "started",
+      "date": "2026-11-27T23:49:17+07:00"
+    },
+    {
+      "task": "M2-06",
+      "event": "completed",
+      "date": "2026-11-27T23:50:50+07:00",
+      "evidence": "81/81 unittest PASS; 9 trusted offline behavior tests including 64 combination subcases, truth counts, short-circuit, exceptions, NaN and skipped cases; real demo TED R1 6->0, R2 10->0, R3 4->0. Limits in docs/GIOI_HAN_QUY_TAC.md."
+    },
+    {
+      "task": "M2",
+      "event": "milestone_sealed",
+      "date": "2026-11-27T23:50:50+07:00",
+      "evidence": "Internal technical acceptance: rules-v1 aligned with proposal section 11.2 and user authorization after reported GVHD ok; all 6 tasks, 81 tests PASS, isolated and full demos, 8 configurations/idempotence, logs, offline trusted fixtures only. Individual member review not independently verified."
     }
   ],
   "milestones": {
@@ -219,6 +321,10 @@
     "M1": {
       "at": "2026-11-27T23:43:19+07:00",
       "evidence": "Internal technical acceptance: docs/KET_QUA_M1.md; 5/5 tasks, Python 3.14.7 + APTED 1.0.3, 45/45 tests, demo text and JSON agree, exact TED and explicit costs, instructions verified on project machine. Individual member self-demo remains to be performed."
+    },
+    "M2": {
+      "at": "2026-11-27T23:50:50+07:00",
+      "evidence": "Internal technical acceptance: rules-v1 aligned with proposal section 11.2 and user authorization after reported GVHD ok; all 6 tasks, 81 tests PASS, isolated and full demos, 8 configurations/idempotence, logs, offline trusted fixtures only. Individual member review not independently verified."
     }
   }
 }

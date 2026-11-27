@@ -55,4 +55,15 @@ tests/              Kiểm thử tự động
 docs/               Kế hoạch và ghi chú nghiên cứu
 ```
 
-Hiện có: parser, chuyển cây AST có thứ tự, APTED unit cost, điểm tương đồng baseline và CLI. Chưa có: R1–R3, dữ liệu nghiên cứu, JPlag và Streamlit. Tiến độ chính thức xem `TIEN_DO.md`.
+Hiện có: parser, chuyển cây AST có thứ tự, APTED unit cost, điểm tương đồng baseline, R1–R3 có điều kiện và CLI. Chưa có: dữ liệu nghiên cứu, JPlag và Streamlit. Tiến độ chính thức xem `TIEN_DO.md`.
+
+## Chuẩn hóa M2
+
+```powershell
+.\.venv\Scripts\python.exe -m examples.compare_normalized
+.\.venv\Scripts\python.exe -m examples.compare_normalized --rules R1 R2 R3
+.\.venv\Scripts\python.exe -m examples.compare_normalized A.py B.py --rules R3 --json
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+Demo không truyền tệp mặc định thử từng rule riêng; với hai tệp mặc định bật Full. `--rules` không kèm ID tắt hết; `--left-function`/`--right-function` chọn hàm duy nhất trong tệp. Hiển thị TED và similarity trước/sau, log vị trí và lý do áp dụng/bỏ qua; JSON giữ cả sự kiện already_canonical. Chỉ phân tích cú pháp, không thực thi mã nhập. Tám cấu hình có cùng schema/cost/công thức M1; chuẩn hóa trên bản sao, thứ tự R2 → R3 → R1. Xem [đặc tả rules-v1](docs/DAC_TA_R1_R2_R3.md) mục 11 và [kiểm chứng/giới hạn](docs/GIOI_HAN_QUY_TAC.md). Chưa có ngưỡng phân loại hoặc đánh giá trên dataset. Test hành vi chỉ thực thi fixture tin cậy, cố định trong `tests/test_behavior.py`.

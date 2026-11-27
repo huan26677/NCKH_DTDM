@@ -1,6 +1,6 @@
-# M0-05 — Câu hỏi nghiên cứu và đặc tả sơ bộ R1–R3
+# M0-05 / M2-01 — Câu hỏi nghiên cứu và đặc tả R1–R3
 
-**Phiên bản 0.2 — Đặc tả sơ bộ đã đối chiếu đề cương, ngày ghi nhận 27/11/2026.**
+**Phiên bản 1.0 (rules-v1) — Đặc tả kỹ thuật dùng cho triển khai M2.** Mục 11 là quyết định triển khai hiện hành, thay thế các lựa chọn còn mở trong bản v0.2 bên dưới. Người dùng đã báo GVHD “ok” và yêu cầu triển khai tiếp; ghi nhận phạm vi triển khai theo yêu cầu đó, không ghi thay chữ ký/ý kiến riêng của từng thành viên.
 
 Căn cứ: bản DOCX thuyết minh đề cương Nhóm 10 hiện có trong `docs/` (mục 9, 10.2, 11.2–11.4, 12.1), roadmap và parser hiện tại. Ngày 27/11/2026 người dùng thông báo GVHD phản hồi “ok” và yêu cầu tiếp tục. RQ1–RQ3 dưới đây trích đúng mục 10.2; hướng chuẩn hóa và giới hạn kỹ thuật cụ thể vẫn là đề xuất để M2-01 chốt, không suy diễn rằng GVHD đã duyệt từng điều kiện. M0-05 không cài thuật toán R1–R3.
 
@@ -306,3 +306,21 @@ Các ca trên là yêu cầu kiểm thử, không phải kết quả kiểm th�
 - Đã trích chính xác 15 khối `fixture` (theo ID trong tài liệu), kiểm tra ID không trùng, từng khối có đúng một `FunctionDef` cấp tệp, `ast.parse` và `compile` đều thành công. Chỉ phân tích/biên dịch, không thực thi các fixture. Lần kiểm tra đầu đặt nhầm số lượng 14; đã sửa điều kiện đếm thành danh sách đủ 15 ID và chạy lại thành công.
 - `python -m unittest discover -s tests -v`: 16/16 kiểm thử nền đạt (5 parser, 11 tracker). `python scripts/progress.py check`: đạt; 40 task, không lỗi ID/phụ thuộc vòng. Chưa có triển khai hoặc test thuật toán R1–R3.
 - Cập nhật 27/11/2026: đã đọc DOCX đề cương có trong docs, đối chiếu mục 10.2 và 11.2–11.4; sửa RQ đúng nguyên văn. Người dùng báo GVHD “ok” và yêu cầu làm tiếp. Chưa có biên bản/ký duyệt của đơn vị quản lý hoặc xác nhận riêng từng chi tiết kỹ thuật; chưa chốt M2-01.
+
+## 11. M2-01 — Chốt hợp đồng triển khai rules-v1
+
+Đã đọc lại mục 11.2 của DOCX đề cương và nhật ký phản hồi GVHD. Ba hướng biến đổi đúng đề cương, không mở rộng sang phép đổi tên, phủ định toán tử, hoặc tương đương tổng quát. Baseline M1 giữ nguyên schema ast-fields-v1, unit cost và công thức điểm. Các lựa chọn dưới đây do AI triển khai bảo thủ theo yêu cầu tiếp tục của người dùng; nhóm cần tự rà soát khi bàn giao, không suy diễn GVHD đã phê duyệt từng predicate.
+
+**Phạm vi:** FunctionDef đồng bộ, không chứa Yield/YieldFrom (bảo thủ kể cả trong hàm lồng). Chỉ duyệt danh sách statement thân hàm và các nhánh If; loop, try/try-star, with, match, class, hàm lồng là khối không duyệt. Không chuẩn hóa decorator, default, annotation hay biểu thức độc lập. Không di chuyển nhánh chứa các khối không duyệt ở R1/R2. Giữ nguyên AsyncFunctionDef. API nhận AST đã hợp lệ do select_function cung cấp; dùng giới hạn nguồn/cây của M1. Không thực thi mã người dùng. AST là biểu diễn nghiên cứu, không tự sửa tệp nguồn.
+
+**Điều kiện đơn giản P(C):** gốc Name, Constant, Compare hoặc Call; bên trong không có BoolOp, IfExp, NamedExpr, Await, Yield/YieldFrom, Lambda, comprehension/generator expression. Không tự đánh giá biểu thức. R2 chấp nhận thêm một Not trực tiếp trên P(C). Không tuyên bố Call thuần khiết; bảo toàn thứ tự và số lần kiểm tra chân trị trong ngữ cảnh if, kiểm thử với đối tượng __bool__, hàm gọi, ngoại lệ.
+
+| Quy tắc | Predicate và dạng chuẩn | Trường hợp bỏ qua |
+|---|---|---|
+| R1 | If hai nhánh không rỗng; test là Not(C) với P(C); không có nhánh chỉ chứa một If; không chứa khối không duyệt trong hai nhánh. Loại Not và đổi nguyên vẹn body/orelse. | Thiếu else, elif/else:if mơ hồ (kể cả nhánh body chỉ có If), not lồng/điều kiện ngoài P, khối phức tạp; dạng không có Not giữ nguyên. |
+| R2 | If ngoài chỉ có một If trong; cả hai không else; A/B thỏa P hoặc một Not trực tiếp trên P; thân If trong không chứa khối không duyệt. Thay test bằng And(A,B), lấy nguyên thân trong. | Else ở một trong hai If, statement xen, điều kiện phức tạp; không làm phẳng chuỗi >2 thành and nhiều toán hạng. Nếu có chuỗi dài, có thể áp dụng cặp cục bộ đúng mẫu, kết quả còn if lồng và and, không gộp tiếp với BoolOp sẵn có. |
+| R3 | If không else, thân đúng một Return, statement kế tiếp là Return cùng danh sách; chuyển nguyên Return kế tiếp thành orelse. Return None/return trống được chấp nhận; giữ nguyên test và cả hai biểu thức trả về, kể cả BoolOp từ R2. | Có else, thân khác mẫu, có lệnh xen, khác khối, generator/async hoặc vị trí không duyệt. |
+
+**Tổ hợp:** deep copy; duyệt tiền thứ tự, danh sách statement từ trái sang phải, xử lý các rule bật theo R2 → R3 → R1, lặp lượt nếu còn phép biến đổi. Mỗi phép R2 giảm số If, R3 giảm một Return ở danh sách ngoài bằng cách chuyển vào else (không giảm tổng Return, nhưng tăng số If có else), R1 giảm một Not; không có rule tạo If hoặc Not mới, R3 không xóa else, R2 chỉ bỏ If trong không else. Tổng số bước hữu hạn: R2 tối đa số If ban đầu, R3 tối đa số If ban đầu, R1 tối đa số Not ban đầu. Dùng giới hạn lượt dựa số nút AST ban đầu (3*n+1), lỗi rõ khi không hội tụ; không trả điểm trên kết quả lỗi. Kiểm tra cây đầu vào/đầu ra theo giới hạn M1, fix_missing_locations chỉ cho AST mới; compile kiểm tra cú pháp trong API so nguồn, không exec. Log rule/status/reason/node_path/pass_index/lineno; rule tắt không có log; scope bị chặn ghi skipped ở biên khối. So sánh lần 2 phải cùng AST bỏ vị trí; log có thể khác.
+
+**Ca nghiệm thu:** toàn bộ mẫu §7 áp dụng theo giới hạn mới; R2-E02 kiểm tra ghép cục bộ chứ không and phẳng; R3-E01 kiểm tra return trống, tác dụng phụ; tổ hợp R2 mở cơ hội R3, R3 mở cơ hội R1; 8 cấu hình, lỗi input, giữ nguyên AST gốc, kiểm thử hành vi offline chỉ trên fixture do nhóm/AI viết. Xem báo cáo giới hạn và test M2-06 sau triển khai.

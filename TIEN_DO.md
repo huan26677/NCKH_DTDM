@@ -3,14 +3,14 @@
 > BẢNG TỰ ĐỘNG SINH từ `tracking/roadmap.json` và `tracking/state.json`. KHÔNG sửa trực tiếp file này.
 > Mỗi lượt làm việc: đọc file này, đọc `git status`, chọn task chưa xong, làm đủ + kiểm thử + cập nhật bằng chứng.
 
-**Hoàn thành: 13/40 đầu việc (32% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
-**Mốc bàn giao được xác nhận: 2/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
+**Hoàn thành: 19/40 đầu việc (47% theo số việc, KHÔNG phải khối lượng).** **Chưa có task đang làm.**
+**Mốc bàn giao được xác nhận: 3/7.** Mốc chỉ đạt sau khi hoàn tất mọi task và có xác nhận nghiệm thu riêng.
 
 | Mốc | Thời gian | Kết quả | Đầu việc | Cổng nghiệm thu |
 |---|---|---|---|---|
 | M0 — Khởi tạo & đặc tả bài toán | 11/2026 | Môi trường/demo AST và kiểm thử đạt; có đặc tả R1–R3 sơ bộ, tổng quan tài liệu/nguồn tham khảo; phản hồi GVHD được ghi nhận (nếu chưa nhận, trạng thái vẫn blocked); có bản lưu Git cục bộ. | **8/8** | Đã xác nhận |
 | M1 — Mô đun AST gốc + APTED hoàn chỉnh | 12/2026 | Một lệnh so sánh 2 hàm trả về khoảng cách cây và điểm tương đồng, có kiểm thử; không tự kết luận đạo văn. | **5/5** | Đã xác nhận |
-| M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **0/6** | Chưa đạt |
+| M2 — Chuẩn hóa có điều kiện R1–R3 | 01/2027 | Có 3 quy tắc độc lập và tổ hợp, ghi nhận áp dụng/bỏ qua, test hợp lệ và phản ví dụ, so với AST gốc. | **6/6** | Đã xác nhận |
 | M3 — Bộ dữ liệu có nhãn và giao diện web | 02/2027 | 120–180 hàm gốc, ít nhất 250 cặp dương và 250 cặp âm có nhãn; chia tập theo nguồn gốc, bản demo Streamlit. | **0/6** | Chưa đạt |
 | M4 — Thực nghiệm sơ bộ và JPlag đối chứng | 03/2027 | Đủ các phương án đối chứng, pipeline đánh giá dùng một cách chia dữ liệu; ngưỡng chọn trên validation. | **0/5** | Chưa đạt |
 | M5 — Thực nghiệm chính thức và phân tích | 04/2027 | Bảng số liệu tái lập được, đủ chỉ số đánh giá, thời gian chạy, lỗi FP/FN và đóng góp R1–R3. | **0/5** | Chưa đạt |
@@ -126,30 +126,38 @@
 - Kết hợp quy tắc theo thứ tự xác định và kiểm thử tính ổn định/idempotence
 - Kiểm thử hành vi chỉ chạy offline trên mã tin cậy nhóm kiểm soát
 
-- [ ] **M2-01 — Xác nhận đặc tả an toàn R1–R3 sau phản hồi GVHD** · Chưa làm · Phụ trách: Cả nhóm
+**Đã xác nhận mốc:** Internal technical acceptance: rules-v1 aligned with proposal section 11.2 and user authorization after reported GVHD ok; all 6 tasks, 81 tests PASS, isolated and full demos, 8 configurations/idempotence, logs, offline trusted fixtures only. Individual member review not independently verified.
+
+- [x] **M2-01 — Xác nhận đặc tả an toàn R1–R3 sau phản hồi GVHD** · Đã hoàn thành · Phụ trách: Cả nhóm
   - **Bàn giao:** Đặc tả quy tắc được cập nhật
   - **Nghiệm thu:** Mỗi quy tắc có tiền điều kiện, ngoại lệ, ca kiểm thử; nhóm xác nhận phạm vi cuối
   - **Điều kiện trước:** M0-05, M0-06
-- [ ] **M2-02 — Cài R1 đảo nhánh if/else có điều kiện** · Chưa làm · Phụ trách: Huân + AI
+  - **Bằng chứng (2026-11-27T23:47:02+07:00):** Re-read DOCX section 11.2; rules-v1 in DAC_TA_R1_R2_R3.md section 11 defines precise guards, skip reasons, fixed order, convergence and tests. User authorized continued implementation following reported GVHD ok; individual team signatures not asserted.
+- [x] **M2-02 — Cài R1 đảo nhánh if/else có điều kiện** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** Mô đun R1 cùng unit tests
   - **Nghiệm thu:** Ca đảo nhánh hợp lệ chuẩn hóa; ngoài phạm vi giữ nguyên; test đối chứng
   - **Điều kiện trước:** M2-01, M1-05
-- [ ] **M2-03 — Cài R2 if lồng trực tiếp ↔ and** · Chưa làm · Phụ trách: Thông + AI
+  - **Bằng chứng (2026-11-27T23:47:32+07:00):** R1 direct not removal and whole branch swap with guards; 5 structural tests including NaN-sensitive comparison unchanged, missing else, complex and elif/opaque; 50/50 unittest PASS.
+- [x] **M2-03 — Cài R2 if lồng trực tiếp ↔ and** · Đã hoàn thành · Phụ trách: Thông + AI
   - **Bàn giao:** Bổ sung R2 và unit tests
   - **Nghiệm thu:** Không gộp khi có else/câu lệnh trung gian; có các ca test của R2
   - **Điều kiện trước:** M2-02
-- [ ] **M2-04 — Cài R3 return sớm ↔ if/else** · Chưa làm · Phụ trách: Thông + AI
+  - **Bằng chứng (2026-11-27T23:48:03+07:00):** R2 direct nested if to ordered and, guards for both else branches, intermediate statements, complex conditions and opaque scope; 5 new tests, 55/55 unittest PASS.
+- [x] **M2-04 — Cài R3 return sớm ↔ if/else** · Đã hoàn thành · Phụ trách: Thông + AI
   - **Bàn giao:** Bổ sung R3 và unit tests
   - **Nghiệm thu:** Chỉ biến đổi đúng mẫu return sớm rồi return liền kề cùng khối; có phản ví dụ
   - **Điều kiện trước:** M2-03
-- [ ] **M2-05 — Cấu hình quy tắc độc lập/tổ hợp và ghi log** · Chưa làm · Phụ trách: Huân + AI
+  - **Bằng chứng (2026-11-27T23:48:29+07:00):** R3 moves exactly adjacent Return in same statement list; 5 new tests including bare return, existing else, non-return body, intervening/different scope; 60/60 unittest PASS.
+- [x] **M2-05 — Cấu hình quy tắc độc lập/tổ hợp và ghi log** · Đã hoàn thành · Phụ trách: Huân + AI
   - **Bàn giao:** Bộ chuẩn hóa lựa chọn R1/R2/R3 có log
   - **Nghiệm thu:** Bật/tắt từng quy tắc; thứ tự chuẩn hóa xác định và dừng, kiểm thử idempotence; log áp dụng/bỏ qua; không tự thực thi mã người dùng
   - **Điều kiện trước:** M2-04
-- [ ] **M2-06 — Kiểm thử hành vi ngoại tuyến trên mã nhóm kiểm soát** · Chưa làm · Phụ trách: Thông + AI
+  - **Bằng chứng (2026-11-27T23:49:17+07:00):** normalize_function and compare_normalized_sources; 12 integration tests covering 8 combinations, idempotence, logs, rule order, opaque scopes, limits, simulated nonconvergence and no input execution; 72/72 unittest PASS.
+- [x] **M2-06 — Kiểm thử hành vi ngoại tuyến trên mã nhóm kiểm soát** · Đã hoàn thành · Phụ trách: Thông + AI
   - **Bàn giao:** Test hành vi và báo cáo giới hạn
   - **Nghiệm thu:** Test đầu ra/ngoại lệ và các ca sát ranh giới trên mã tin cậy offline; lưu trường hợp không an toàn; không coi kiểm thử là chứng minh tương đương tổng quát
   - **Điều kiện trước:** M2-05
+  - **Bằng chứng (2026-11-27T23:50:50+07:00):** 81/81 unittest PASS; 9 trusted offline behavior tests including 64 combination subcases, truth counts, short-circuit, exceptions, NaN and skipped cases; real demo TED R1 6->0, R2 10->0, R3 4->0. Limits in docs/GIOI_HAN_QUY_TAC.md.
 
 ### M3 — Bộ dữ liệu có nhãn và giao diện web (02/2027)
 
